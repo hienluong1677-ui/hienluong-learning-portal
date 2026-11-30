@@ -1,0 +1,7 @@
+name = "hienluong-learning-portal"
+compatibility_date = "2026-11-30"
+pages_build_output_dir = "./dist"
+
+[vars]
+PORTAL_NAME = "NGUYỄN THỊ HIỀN LƯƠNG"
+TOTAL_QUESTIONS = "1500"

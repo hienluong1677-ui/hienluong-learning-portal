@@ -1,0 +1,287 @@
+[
+  {
+    "id": "microeconomics",
+    "name": "Kinh tế vi mô",
+    "code": "ECO201",
+    "credits": 3,
+    "description": "Nghiên cứu hành vi của các tác nhân kinh tế cá nhân (người tiêu dùng, doanh nghiệp) và cách thức các thị trường hoạt động.",
+    "icon": "TrendingUp",
+    "color": "blue",
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Chương 1: Tổng quan về Kinh tế học vi mô và Các nguyên lý cơ bản",
+        "topic": "Khái niệm, đường giới hạn khả năng sản xuất (PPF), chi phí cơ hội"
+      },
+      {
+        "id": 2,
+        "title": "Chương 2: Lý thuyết Cung - Cầu và Cơ chế thị trường",
+        "topic": "Luật cung, luật cầu, điểm cân bằng, giá trần, giá sàn, thặng dư"
+      },
+      {
+        "id": 3,
+        "title": "Chương 3: Độ co giãn của Cung và Cầu",
+        "topic": "Co giãn của cầu theo giá, theo thu nhập, co giãn chéo, ứng dụng chính sách"
+      },
+      {
+        "id": 4,
+        "title": "Chương 4: Lý thuyết Hành vi Người tiêu dùng",
+        "topic": "Lợi ích (Utility), quy luật lợi ích cận biên giảm dần, đường bàng quan, đường ngân sách"
+      },
+      {
+        "id": 5,
+        "title": "Chương 5: Lý thuyết Sản xuất và Chi phí",
+        "topic": "Hàm sản xuất, năng suất cận biên, chi phí ngắn hạn (FC, VC, TC, MC, ATC), chi phí dài hạn (LAC)"
+      },
+      {
+        "id": 6,
+        "title": "Chương 6: Thị trường Cạnh tranh hoàn hảo",
+        "topic": "Đặc điểm thị trường, tối đa hóa lợi nhuận P=MC, điểm hòa vốn, điểm đóng cửa"
+      },
+      {
+        "id": 7,
+        "title": "Chương 7: Thị trường Độc quyền thuần túy",
+        "topic": "Nguyên nhân độc quyền, tối đa hóa lợi nhuận MR=MC, phân biệt giá, mất không xã hội (DWL)"
+      },
+      {
+        "id": 8,
+        "title": "Chương 8: Cạnh tranh độc quyền và Độc quyền tập đoàn",
+        "topic": "Phân biệt sản phẩm, cân bằng dài hạn, mô hình Cournot, thế lưỡng nan của tù nhân"
+      },
+      {
+        "id": 9,
+        "title": "Chương 9: Thị trường Yếu tố sản xuất và Thất bại thị trường",
+        "topic": "Cầu lao động (VMPL), ngoại tác (Externality), hàng hóa công cộng, thông tin bất đối xứng"
+      }
+    ],
+    "reference": "Giáo trình Kinh tế vi mô - ĐH Kinh tế Quốc dân / Mankiw Principles of Microeconomics"
+  },
+  {
+    "id": "strategic-management",
+    "name": "Quản trị chiến lược",
+    "code": "MGT301",
+    "credits": 3,
+    "description": "Nghiên cứu quá trình phân tích môi trường, hoạch định, thực thi và kiểm soát các chiến lược phát triển bền vững của doanh nghiệp.",
+    "icon": "Compass",
+    "color": "emerald",
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Chương 1: Tổng quan về Quản trị chiến lược",
+        "topic": "Tầm nhìn, sứ mệnh, mục tiêu chiến lược, các cấp chiến lược"
+      },
+      {
+        "id": 2,
+        "title": "Chương 2: Phân tích Môi trường vĩ mô (PESTEL)",
+        "topic": "Chính trị, kinh tế, xã hội, công nghệ, môi trường, pháp lý"
+      },
+      {
+        "id": 3,
+        "title": "Chương 3: Phân tích Môi trường ngành (Mô hình 5 áp lực cạnh tranh)",
+        "topic": "Áp lực đối thủ hiện tại, người gia nhập mới, sản phẩm thay thế, khách hàng, nhà cung ứng"
+      },
+      {
+        "id": 4,
+        "title": "Chương 4: Phân tích Môi trường nội bộ và Chuỗi giá trị",
+        "topic": "Năng lực cốt lõi (VRIO), chuỗi giá trị Porter, phân tích tài chính & tổ chức"
+      },
+      {
+        "id": 5,
+        "title": "Chương 5: Các công cụ xây dựng và lựa chọn chiến lược",
+        "topic": "Ma trận SWOT, ma trận BCG, ma trận IE, ma trận SPACE, ma trận QSPM"
+      },
+      {
+        "id": 6,
+        "title": "Chương 6: Chiến lược cấp công ty (Corporate Strategy)",
+        "topic": "Tăng trưởng tập trung, đa dạng hóa (liên quan/không liên quan), tích hợp (dọc/ngang), liên minh"
+      },
+      {
+        "id": 7,
+        "title": "Chương 7: Chiến lược cấp kinh doanh (Business Strategy)",
+        "topic": "Dẫn đầu về chi phí, khác biệt hóa sản phẩm, tập trung hóa"
+      },
+      {
+        "id": 8,
+        "title": "Chương 8: Thực thi chiến lược và Cấu trúc tổ chức",
+        "topic": "Cơ cấu tổ chức thích ứng, văn hóa doanh nghiệp, phân bổ nguồn lực, quản trị thay đổi"
+      },
+      {
+        "id": 9,
+        "title": "Chương 9: Đánh giá và Kiểm soát chiến lược",
+        "topic": "Thẻ điểm cân bằng (Balanced Scorecard - BSC), KPI, kiểm toán chiến lược"
+      }
+    ],
+    "reference": "Giáo trình Quản trị chiến lược - Fred R. David / ĐH Ngoại Thương"
+  },
+  {
+    "id": "operations-management",
+    "name": "Quản trị sản xuất",
+    "code": "OPS302",
+    "credits": 3,
+    "description": "Trang bị kiến thức và kỹ năng thiết kế hệ thống, hoạch định năng lực, kiểm soát tiến độ và chất lượng trong sản xuất công nghiệp.",
+    "icon": "Cpu",
+    "color": "blue",
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Chương 1: Tổng quan về Quản trị sản xuất",
+        "topic": "Khái niệm hệ thống sản xuất, vai trò của giám đốc sản xuất, xu hướng tự động hóa"
+      },
+      {
+        "id": 2,
+        "title": "Chương 2: Dự báo nhu cầu sản xuất",
+        "topic": "Phương pháp định tính, chuỗi thời gian (trung bình trượt, san bằng số mũ), hồi quy tuyến tính, sai số MAD/MSE/MAPE"
+      },
+      {
+        "id": 3,
+        "title": "Chương 3: Hoạch định năng lực sản xuất (Capacity Planning)",
+        "topic": "Năng lực thiết kế, hiệu quả sử dụng, phân tích điểm hòa vốn công suất, cây quyết định"
+      },
+      {
+        "id": 4,
+        "title": "Chương 4: Định vị doanh nghiệp và Bố trí mặt bằng",
+        "topic": "Phương pháp trọng số nhân tố, tọa độ trung tâm, bố trí theo sản phẩm/quy trình/vị trí cố định"
+      },
+      {
+        "id": 5,
+        "title": "Chương 5: Hoạch định tổng hợp (Aggregate Planning)",
+        "topic": "Chiến lược đuổi theo nhu cầu, chiến lược mức sản xuất bằng phẳng, bài toán tối ưu chi phí"
+      },
+      {
+        "id": 6,
+        "title": "Chương 6: Hoạch định nhu cầu nguyên vật liệu (MRP & ERP)",
+        "topic": "Cây kết cấu sản phẩm BOM, lịch sản xuất tổng thể MPS, tính nhu cầu thực tế và thời điểm phát đơn"
+      },
+      {
+        "id": 7,
+        "title": "Chương 7: Quản trị hàng tồn kho (Inventory Management)",
+        "topic": "Mô hình EOQ, mô hình POQ, chiết khấu theo số lượng, điểm đặt hàng lại ROP, tồn kho an toàn SS"
+      },
+      {
+        "id": 8,
+        "title": "Chương 8: Điều độ và Kiểm soát tiến độ sản xuất",
+        "topic": "Quy tắc ưu tiên (FCFS, SPT, EDD), sơ đồ Gantt, phương pháp Johnson cho 2 máy"
+      },
+      {
+        "id": 9,
+        "title": "Chương 9: Quản lý chất lượng toàn diện (TQM) và Six Sigma",
+        "topic": "Triết lý Deming, 7 công cụ kiểm soát chất lượng, chu trình PDCA, DMAIC"
+      }
+    ],
+    "reference": "Giáo trình Quản trị sản xuất và tác nghiệp - ĐH Kinh tế Quốc dân / Jay Heizer Operations Management"
+  },
+  {
+    "id": "management-principles",
+    "name": "Quản trị học",
+    "code": "MGT101",
+    "credits": 3,
+    "description": "Nền tảng các nguyên lý quản trị hiện đại: 4 chức năng cốt lõi Hoạch định, Tổ chức, Lãnh đạo và Kiểm tra trong tổ chức.",
+    "icon": "Users",
+    "color": "cyan",
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Chương 1: Đại cương về Quản trị và Nhà quản trị",
+        "topic": "Khái niệm tổ chức, hiệu quả & hiệu suất, 3 cấp quản trị, 3 kỹ năng cốt lõi (Katz)"
+      },
+      {
+        "id": 2,
+        "title": "Chương 2: Lịch sử các học thuyết quản trị",
+        "topic": "Trường phái cổ điển (Taylor, Fayol, Weber), tâm lý xã hội (Mayo, Maslow), hiện đại"
+      },
+      {
+        "id": 3,
+        "title": "Chương 3: Môi trường quản trị và Đạo đức kinh doanh",
+        "topic": "Môi trường vĩ mô, vi mô, văn hóa tổ chức, trách nhiệm xã hội của doanh nghiệp (CSR)"
+      },
+      {
+        "id": 4,
+        "title": "Chương 4: Chức năng Hoạch định",
+        "topic": "Quy trình hoạch định, quản trị theo mục tiêu (MBO), mục tiêu SMART, ma trận rủi ro"
+      },
+      {
+        "id": 5,
+        "title": "Chương 5: Chức năng Tổ chức",
+        "topic": "Tầm hạn quản trị, phân quyền & ủy quyền, các mô hình cơ cấu tổ chức (chức năng, sản phẩm, ma trận)"
+      },
+      {
+        "id": 6,
+        "title": "Chương 6: Quản trị nguồn nhân lực trong tổ chức",
+        "topic": "Thu hút, tuyển chọn, đào tạo phát triển, đánh giá thành tích nhân viên"
+      },
+      {
+        "id": 7,
+        "title": "Chương 7: Chức năng Lãnh đạo",
+        "topic": "Phong cách lãnh đạo (độc đoán, dân chủ, tự do), mô hình Lưới quản trị Blake & Mouton, lãnh đạo tình huống"
+      },
+      {
+        "id": 8,
+        "title": "Chương 8: Động viên nhân viên và Truyền thông",
+        "topic": "Thuyết phân cấp nhu cầu Maslow, thuyết 2 nhân tố Herzberg, thuyết kỳ vọng Vroom, kênh giao tiếp"
+      },
+      {
+        "id": 9,
+        "title": "Chương 9: Chức năng Kiểm tra",
+        "topic": "Quy trình kiểm tra 4 bước, kiểm tra trước/trong/sau hoạt động, hệ thống phản hồi thông tin"
+      }
+    ],
+    "reference": "Giáo trình Quản trị học - Stephen P. Robbins / ĐH Kinh tế TP.HCM"
+  },
+  {
+    "id": "production-and-service",
+    "name": "Quản trị sản xuất và dịch vụ",
+    "code": "OPS401",
+    "credits": 3,
+    "description": "Mở rộng và chuyên sâu về tối ưu hóa hệ thống sản xuất kết hợp quản trị dịch vụ hiện đại, trải nghiệm khách hàng và chuỗi cung ứng số.",
+    "icon": "Layers",
+    "color": "teal",
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Chương 1: Bản chất và Đặc thù của Quản trị Dịch vụ",
+        "topic": "Tính vô hình, không đồng nhất, không thể tách rời, dễ hỏng của dịch vụ"
+      },
+      {
+        "id": 2,
+        "title": "Chương 2: Thiết kế Quy trình dịch vụ và Sơ đồ dịch vụ (Service Blueprinting)",
+        "topic": "Dòng tương tác, đường nhìn thấy (line of visibility), điểm tiếp xúc khách hàng, fail-safing (Poka-yoke)"
+      },
+      {
+        "id": 3,
+        "title": "Chương 3: Đo lường và Đánh giá Chất lượng dịch vụ",
+        "topic": "Mô hình 5 khoảng cách GAP, thang đo SERVQUAL (tin cậy, đáp ứng, đảm bảo, thấu cảm, hữu hình)"
+      },
+      {
+        "id": 4,
+        "title": "Chương 4: Quản lý Công suất và Nhu cầu dịch vụ",
+        "topic": "Chiến lược quản lý năng suất (Yield/Revenue Management), định giá linh hoạt, đặt trước Overbooking"
+      },
+      {
+        "id": 5,
+        "title": "Chương 5: Quản trị Hàng chờ (Queueing Theory)",
+        "topic": "Cấu trúc hệ thống chờ (M/M/1, M/M/s), tâm lý học chờ đợi, tối ưu thời gian chờ"
+      },
+      {
+        "id": 6,
+        "title": "Chương 6: Tinh gọn trong Sản xuất và Dịch vụ (Lean & JIT)",
+        "topic": "Loại bỏ 7 lãng phí (Muda), hệ thống kéo Kanban, chuyển đổi nhanh SMED, chuẩn hóa công việc"
+      },
+      {
+        "id": 7,
+        "title": "Chương 7: Phương pháp 5S và Cải tiến liên tục Kaizen",
+        "topic": "Seiri (Sàng lọc), Seiton (Sắp xếp), Seiso (Sạch sẽ), Seiketsu (Săn sóc), Shitsuke (Sẵn sàng)"
+      },
+      {
+        "id": 8,
+        "title": "Chương 8: Quản trị Chuỗi cung ứng tích hợp (SCM)",
+        "topic": "Hiệu ứng Bullwhip, quản trị nhà cung ứng, logistics ngược, chuỗi cung ứng xanh"
+      },
+      {
+        "id": 9,
+        "title": "Chương 9: Chuyển đổi số và Tự động hóa trong Dịch vụ & Sản xuất",
+        "topic": "Internet vạn vật (IoT), AI trong dự báo, tự động hóa quy trình nghiệp vụ RPA, Omnichannel"
+      }
+    ],
+    "reference": "Giáo trình Quản trị Dịch vụ & Sản xuất - Fitzsimmons Service Management / ĐH Quốc gia"
+  }
+]
