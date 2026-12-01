@@ -127,7 +127,7 @@ export default function Navbar({ currentTab, setCurrentTab, onOpenLogin, subject
               }`}
             >
               <CheckCircle2 className="w-4 h-4 text-emerald-500" />
-              <span>Luyện thi 1.500 câu</span>
+              <span>Luyện thi trắc nghiệm</span>
             </button>
 
             <button
@@ -219,7 +219,7 @@ export default function Navbar({ currentTab, setCurrentTab, onOpenLogin, subject
             onClick={() => handleNavClick('quiz')}
             className="w-full text-left px-4 py-2.5 rounded-xl text-base font-semibold text-blue-700 bg-blue-50"
           >
-            Luyện thi 1.500 câu hỏi
+            Luyện thi trắc nghiệm (450 câu)
           </button>
 
           <button
