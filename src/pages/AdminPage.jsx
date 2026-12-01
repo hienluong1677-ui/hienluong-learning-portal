@@ -31,6 +31,7 @@ export default function AdminPage({ onOpenLogin }) {
   const [subjects, setSubjects] = useState([]);
   const [selectedSubjectId, setSelectedSubjectId] = useState('all');
   const [selectedLevel, setSelectedLevel] = useState('all');
+  const [selectedStatus, setSelectedStatus] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
   
   // Data states
@@ -70,7 +71,7 @@ export default function AdminPage({ onOpenLogin }) {
     if (isAdmin) {
       loadAdminData();
     }
-  }, [isAdmin, selectedSubjectId, selectedLevel, searchQuery]);
+  }, [isAdmin, selectedSubjectId, selectedLevel, selectedStatus, searchQuery]);
 
   const loadAdminData = async () => {
     const subs = await dbService.getSubjects();
@@ -79,6 +80,7 @@ export default function AdminPage({ onOpenLogin }) {
     const qs = await dbService.getQuestions({
       subjectId: selectedSubjectId === 'all' ? null : selectedSubjectId,
       level: selectedLevel,
+      status: selectedStatus,
       search: searchQuery
     });
     setQuestions(qs);
@@ -91,6 +93,12 @@ export default function AdminPage({ onOpenLogin }) {
 
     const atts = await dbService.getExamAttempts();
     setAttempts(atts);
+  };
+
+  const handleToggleStatus = async (qId, nextStatus) => {
+    await dbService.updateQuestionStatus(qId, nextStatus);
+    showNotification(`Đã chuyển trạng thái câu hỏi ${qId} thành: ${nextStatus === 'approved' ? 'Đã duyệt' : nextStatus === 'pending' ? 'Chờ duyệt' : 'Tạm ẩn'}`);
+    loadAdminData();
   };
 
   const showNotification = (msg) => {
@@ -192,7 +200,7 @@ export default function AdminPage({ onOpenLogin }) {
     const worksheet = XLSX.utils.json_to_sheet(exportData);
     const workbook = XLSX.utils.book_new();
     XLSX.utils.book_append_sheet(workbook, worksheet, 'NganHangCauHoi');
-    XLSX.writeFile(workbook, `Ngan_Hang_1500_Cau_HienLuong_${new Date().toISOString().split('T')[0]}.xlsx`);
+    XLSX.writeFile(workbook, `Ngan_Hang_450_Cau_Chuan_Hoa_HienLuong_${new Date().toISOString().split('T')[0]}.xlsx`);
     showNotification('Đã xuất file Excel ngân hàng câu hỏi thành công!');
   };
 
@@ -352,10 +360,10 @@ export default function AdminPage({ onOpenLogin }) {
         <div className="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
           <span className="text-xs font-bold text-slate-500 uppercase">Tổng câu hỏi</span>
           <span className="text-2xl sm:text-3xl font-extrabold text-blue-600 block mt-1">
-            {stats?.total || 1500}
+            {stats?.total || 450}
           </span>
           <span className="text-[11px] text-emerald-600 font-semibold mt-1 block">
-            ✓ Đủ 300 câu/môn
+            ✓ 90 câu/môn ({stats?.approvedCount || 450} đã duyệt)
           </span>
         </div>
 
@@ -433,7 +441,7 @@ export default function AdminPage({ onOpenLogin }) {
               : 'border-transparent text-slate-500 hover:text-slate-900'
           }`}
         >
-          Sao lưu & Khôi phục D1
+          Sao lưu và Khôi phục D1
         </button>
       </div>
 
@@ -478,6 +486,19 @@ export default function AdminPage({ onOpenLogin }) {
                 <option value="Nhận biết">Nhận biết</option>
                 <option value="Thông hiểu">Thông hiểu</option>
                 <option value="Vận dụng">Vận dụng</option>
+                <option value="Vận dụng cao">Vận dụng cao</option>
+              </select>
+
+              {/* Status filter */}
+              <select
+                value={selectedStatus}
+                onChange={(e) => setSelectedStatus(e.target.value)}
+                className="px-3 py-2 rounded-xl border border-slate-200 text-xs font-semibold outline-none focus:border-blue-600"
+              >
+                <option value="all">Tất cả trạng thái</option>
+                <option value="approved">Đã duyệt (Approved)</option>
+                <option value="pending">Chờ duyệt (Pending)</option>
+                <option value="hidden">Tạm ẩn (Hidden)</option>
               </select>
             </div>
 
@@ -498,8 +519,9 @@ export default function AdminPage({ onOpenLogin }) {
                     <th className="py-3.5 px-4 w-12">STT</th>
                     <th className="py-3.5 px-4 w-32">Môn học</th>
                     <th className="py-3.5 px-4">Nội dung câu hỏi</th>
-                    <th className="py-3.5 px-4 w-20">Mức độ</th>
-                    <th className="py-3.5 px-4 w-20 text-center">Đáp án</th>
+                    <th className="py-3.5 px-4 w-24">Mức độ</th>
+                    <th className="py-3.5 px-4 w-28">Trạng thái</th>
+                    <th className="py-3.5 px-4 w-16 text-center">Đáp án</th>
                     <th className="py-3.5 px-4 w-28 text-right">Thao tác</th>
                   </tr>
                 </thead>
@@ -516,10 +538,29 @@ export default function AdminPage({ onOpenLogin }) {
                       <td className="py-3 px-4">
                         <span className={`px-2 py-0.5 rounded-md text-[10px] font-bold whitespace-nowrap ${
                           q.level === 'Nhận biết' ? 'bg-slate-100 text-slate-700' :
-                          q.level === 'Thông hiểu' ? 'bg-blue-100 text-blue-700' : 'bg-emerald-100 text-emerald-700'
+                          q.level === 'Thông hiểu' ? 'bg-blue-100 text-blue-700' :
+                          q.level === 'Vận dụng' ? 'bg-emerald-100 text-emerald-700' :
+                          'bg-purple-100 text-purple-700'
                         }`}>
                           {q.level}
                         </span>
+                      </td>
+                      <td className="py-3 px-4">
+                        <select
+                          value={q.status || 'approved'}
+                          onChange={(e) => handleToggleStatus(q.id, e.target.value)}
+                          className={`px-2 py-1 rounded-md text-[11px] font-bold outline-none cursor-pointer border ${
+                            (q.status || 'approved') === 'approved'
+                              ? 'bg-emerald-50 text-emerald-800 border-emerald-200'
+                              : q.status === 'pending'
+                                ? 'bg-amber-50 text-amber-800 border-amber-200'
+                                : 'bg-slate-100 text-slate-600 border-slate-200'
+                          }`}
+                        >
+                          <option value="approved">Đã duyệt</option>
+                          <option value="pending">Chờ duyệt</option>
+                          <option value="hidden">Tạm ẩn</option>
+                        </select>
                       </td>
                       <td className="py-3 px-4 text-center font-extrabold text-blue-600">
                         {q.correctAnswer}
@@ -560,7 +601,7 @@ export default function AdminPage({ onOpenLogin }) {
       {activeTab === 'stats' && stats && (
         <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
           <h3 className="text-lg font-bold text-slate-900">
-            Bảng Kiểm Tra Số Lượng Câu Hỏi Thực Tế Từng Môn & Chương
+            Bảng Kiểm Tra Số Lượng Câu Hỏi Thực Tế Từng Môn và Chương
           </h3>
 
           <div className="overflow-x-auto">
@@ -620,13 +661,13 @@ export default function AdminPage({ onOpenLogin }) {
         </div>
       )}
 
-      {/* TAB 4: DATABASE & D1 */}
+      {/* TAB 4: DATABASE và D1 */}
       {activeTab === 'database' && (
         <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
           <div>
             <h3 className="text-lg font-bold text-slate-900 flex items-center space-x-2">
               <Database className="w-5 h-5 text-blue-600" />
-              <span>Cơ sở dữ liệu Cloudflare D1 & IndexedDB</span>
+              <span>Cơ sở dữ liệu Cloudflare D1 và IndexedDB</span>
             </h3>
             <p className="text-xs text-slate-500 mt-1">
               Schema D1 và dữ liệu 1.500 câu hỏi được đồng bộ hoàn toàn.

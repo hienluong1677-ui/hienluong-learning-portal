@@ -148,7 +148,7 @@ export default function MaterialsPage() {
             <span>Thư viện số hóa</span>
           </div>
           <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-            Kho Giáo Trình & Tài Liệu Học Tập
+            Kho Giáo Trình và Tài Liệu Học Tập
           </h1>
           <p className="text-slate-500 text-xs sm:text-sm mt-1">
             Hỗ trợ toàn bộ chuẩn định dạng học thuật: PDF, Word (DOC, DOCX), PowerPoint (PPT, PPTX), Excel (XLS, XLSX).
@@ -281,7 +281,7 @@ export default function MaterialsPage() {
         </div>
       )}
 
-      {/* MODAL: UPLOAD TÀI LIỆU MỚI (CÓ KIỂM TRA ĐỊNH DẠNG & DUNG LƯỢNG) */}
+      {/* MODAL: UPLOAD TÀI LIỆU MỚI (CÓ KIỂM TRA ĐỊNH DẠNG và DUNG LƯỢNG) */}
       {uploadModalOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm animate-in fade-in duration-200">
           <div className="bg-white w-full max-w-lg rounded-3xl shadow-2xl border border-slate-100 overflow-hidden">
@@ -337,7 +337,7 @@ export default function MaterialsPage() {
                   required
                   value={uploadTitle}
                   onChange={(e) => setUploadTitle(e.target.value)}
-                  placeholder="vd: Bài tập tính điểm hòa vốn & Chuỗi cung ứng"
+                  placeholder="vd: Bài tập tính điểm hòa vốn và Chuỗi cung ứng"
                   className="w-full px-3 py-2.5 rounded-xl border border-slate-200 text-sm outline-none focus:border-blue-600"
                 />
               </div>

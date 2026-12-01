@@ -1,0 +1,460 @@
+{
+  "subjectId": "operations-management",
+  "subjectName": "Quản trị sản xuất",
+  "code": "OPS302",
+  "approvalNotice": "Khung đề cương 9 chương giữ nguyên theo cấu trúc gốc. Phần nội dung học thuật chi tiết, công thức và ví dụ là tài liệu nghiên cứu bổ sung đang chờ giảng viên phê duyệt trước khi công nhận là giáo trình chính thức.",
+  "chapters": [
+    {
+      "chapterId": 1,
+      "title": "Chương 1: Tổng quan về Quản trị sản xuất",
+      "syllabusScope": "Khái niệm hệ thống sản xuất, quá trình chuyển hóa đầu vào - đầu ra, 10 quyết định chiến lược của quản trị sản xuất và đo lường năng suất.",
+      "learningObjectives": [
+        "Giải thích bản chất hệ thống chuyển hóa đầu vào thành đầu ra và vai trò tạo giá trị của chức năng sản xuất.",
+        "Trình bày 10 quyết định chiến lược cốt lõi trong quản trị sản xuất và tác nghiệp.",
+        "Tính toán và phân tích chỉ tiêu năng suất đơn yếu tố và năng suất đa yếu tố."
+      ],
+      "sections": [
+        {
+          "heading": "1.1. Bản chất Quản trị sản xuất và Quá trình chuyển hóa",
+          "content": "Quản trị sản xuất (Operations Management) là tập hợp các hoạt động thiết kế, vận hành và cải tiến hệ thống chuyển hóa các nguồn lực đầu vào (nguyên vật liệu, lao động, máy móc, năng lượng, thông tin) thành các sản phẩm vật chất hoặc dịch vụ đầu ra có giá trị gia tăng cao hơn cho khách hàng. Cùng với Marketing (tạo cầu) và Tài chính (huy động, theo dõi vốn), Sản xuất là một trong ba chức năng cốt lõi của mọi tổ chức."
+        },
+        {
+          "heading": "1.2. Đo lường Năng suất (Productivity)",
+          "content": "Năng suất là tỷ số giữa đầu ra (hàng hóa, dịch vụ sản xuất được) và đầu vào (các nguồn lực sử dụng). Năng suất đơn yếu tố = Đầu ra / Một loại đầu vào (ví dụ sản phẩm trên mỗi giờ công). Năng suất đa yếu tố = Đầu ra / (Lao động + Nguyên vật liệu + Năng lượng + Vốn + Chi phí khác), tất cả quy về cùng đơn vị tiền tệ. Nâng cao năng suất là động lực nền tảng giúp giảm giá thành, tăng năng lực cạnh tranh và cải thiện mức sống xã hội."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Nguồn lực đầu vào", "detail": "Lao động, vốn, nguyên liệu, máy móc và thông tin" },
+        { "step": "2. Quá trình chuyển hóa", "detail": "Gia công, lắp ráp, kiểm định và tối ưu quy trình" },
+        { "step": "3. Sản phẩm đầu ra", "detail": "Hàng hóa đạt chuẩn chất lượng và đúng tiến độ" },
+        { "step": "4. Vòng phản hồi", "detail": "Đo lường năng suất và cải tiến liên tục" }
+      ],
+      "comparisonTable": {
+        "title": "Phân biệt Hiệu suất (Efficiency) và Hiệu quả (Effectiveness) trong sản xuất",
+        "headers": ["Tiêu chí", "Hiệu suất (Efficiency)", "Hiệu quả (Effectiveness)"],
+        "rows": [
+          ["Trọng tâm", "Làm việc đúng cách (tiết kiệm tối đa đầu vào)", "Làm đúng việc (đạt mục tiêu chất lượng, tiến độ khách hàng cần)"],
+          ["Thước đo tiêu biểu", "Tỷ lệ sử dụng máy, chi phí trên 1 đơn vị sản phẩm", "Tỷ lệ đơn hàng đúng hẹn, mức độ thỏa mãn khách hàng"]
+        ]
+      },
+      "caseExample": "Một phân xưởng sản xuất 1.000 sản phẩm trong 250 giờ công lao động, năng suất lao động là 1.000 / 250 = 4 sản phẩm/giờ công. Sau khi áp dụng đồ gá định vị mới, phân xưởng sản xuất 1.200 sản phẩm vẫn trong 250 giờ công, năng suất đạt 4,8 sản phẩm/giờ công — tăng 20% năng suất lao động.",
+      "commonMisconceptions": [
+        { "misconception": "Tăng sản lượng đồng nghĩa chắc chắn với tăng năng suất.", "clarification": "Sai. Nếu sản lượng tăng 10% nhưng lượng lao động và nguyên liệu đầu vào tăng 15% thì năng suất thực tế đang GIẢM." }
+      ],
+      "glossary": [
+        { "term": "Năng suất đa yếu tố", "definition": "Tỷ số giữa tổng giá trị đầu ra trên tổng chi phí tất cả các yếu tố đầu vào phối hợp." },
+        { "term": "Hệ thống sản xuất", "definition": "Mạng lưới thiết bị, con người và quy trình thực hiện biến đổi đầu vào thành đầu ra." }
+      ],
+      "reviewQuestions": [
+        "Liệt kê 10 quyết định chiến lược của quản trị sản xuất theo Jay Heizer và Barry Render.",
+        "Phân tích 3 biến số năng suất chính (Lao động, Vốn và Quản trị) tác động đến tăng trưởng năng suất quốc gia."
+      ],
+      "references": [
+        "Jay Heizer, Barry Render và Chuck Munson, Operations Management: Sustainability and Supply Chain Management, Pearson.",
+        "Giáo trình Quản trị sản xuất và tác nghiệp, Trường Đại học Kinh tế Quốc dân."
+      ]
+    },
+    {
+      "chapterId": 2,
+      "title": "Chương 2: Dự báo nhu cầu sản xuất",
+      "syllabusScope": "Phương pháp dự báo định tính (Delphi, khảo sát), mô hình chuỗi thời gian (bình quân di động, san bằng số mũ), hồi quy tuyến tính và đo lường sai số MAD, MSE, MAPE.",
+      "learningObjectives": [
+        "Lựa chọn phương pháp dự báo định tính hay định lượng phù hợp với chu kỳ sống sản phẩm và tầm nhìn thời gian.",
+        "Tính toán dự báo bằng phương pháp bình quân di động, bình quân di động có trọng số và san bằng số mũ giản đơn.",
+        "Đánh giá độ chính xác của mô hình dự báo thông qua các chỉ số MAD, MSE, MAPE và tín hiệu theo dõi (Tracking Signal)."
+      ],
+      "sections": [
+        {
+          "heading": "2.1. Phân loại các phương pháp dự báo",
+          "content": "Dự báo định tính (lấy ý kiến ban điều hành, phương pháp chuyên gia Delphi, tổng hợp ý kiến lực lượng bán hàng, khảo sát thị trường) hữu ích khi tung sản phẩm mới chưa có số liệu lịch sử. Dự báo định lượng gồm mô hình chuỗi thời gian (phân tích xu hướng, tính mùa vụ, chu kỳ và biến động ngẫu nhiên từ dữ liệu quá khứ) và mô hình nhân quả (hồi quy tuyến tính Y = a + bX liên kết nhu cầu với các biến độc lập như thu nhập, ngân sách quảng cáo)."
+        },
+        {
+          "heading": "2.2. San bằng số mũ và Đo lường sai số dự báo",
+          "content": "Công thức san bằng số mũ giản đơn: Ft = F(t-1) + alpha * [A(t-1) - F(t-1)], trong đó alpha nằm từ 0 đến 1 là hệ số san bằng. Hệ số alpha nhỏ (ví dụ 0,1 đến 0,2) làm mượt dữ liệu và ít bị nhiễu bởi biến động bất thường; alpha lớn (0,6 đến 0,8) phản ứng nhanh khi nhu cầu thực tế dịch chuyển đột ngột. Độ chính xác dự báo được đo bằng: MAD (Độ lệch tuyệt đối trung bình = tổng |At - Ft| / n), MSE (Sai số bình phương trung bình) và MAPE (Phần trăm sai số tuyệt đối trung bình)."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Xác định mục tiêu", "detail": "Dự báo ngắn hạn, trung hạn hay dài hạn?" },
+        { "step": "2. Thu thập dữ liệu", "detail": "Làm sạch dữ liệu lịch sử bán hàng và biến ngoại lai" },
+        { "step": "3. Chọn và chạy mô hình", "detail": "Bình quân di động, san bằng số mũ hoặc hồi quy" },
+        { "step": "4. Kiểm định sai số", "detail": "So sánh MAD, MAPE và hiệu chỉnh hệ số alpha" }
+      ],
+      "comparisonTable": {
+        "title": "So sánh các chỉ tiêu đánh giá sai số dự báo",
+        "headers": ["Chỉ tiêu", "Công thức", "Ưu điểm nổi bật"],
+        "rows": [
+          ["MAD", "Tổng |Thực tế - Dự báo| / n", "Dễ hiểu, giữ nguyên đơn vị đo của sản phẩm"],
+          ["MSE", "Tổng (Thực tế - Dự báo)^2 / n", "Phạt nặng các sai số lớn nhờ phép bình phương"],
+          ["MAPE", "Trung bình (|Thực tế - Dự báo| / Thực tế) x 100%", "Không phụ thuộc quy mô số liệu, dễ so sánh giữa nhiều sản phẩm"]
+        ]
+      },
+      "caseExample": "Một nhà máy có dự báo tháng 1 là 200 sản phẩm, nhu cầu thực tế tháng 1 đạt 220 sản phẩm. Với hệ số san bằng số mũ alpha = 0,3, dự báo cho tháng 2 là: F2 = 200 + 0,3 x (220 - 200) = 206 sản phẩm. Nếu chọn alpha = 0,7 để bám sát đà tăng, F2 = 200 + 0,7 x 20 = 214 sản phẩm.",
+      "commonMisconceptions": [
+        { "misconception": "Hệ số san bằng số mũ alpha càng lớn thì mô hình dự báo càng chính xác.", "clarification": "Sai. Alpha lớn chỉ phản ứng nhanh hơn với kỳ gần nhất; nếu nhu cầu biến động ngẫu nhiên mạnh thì alpha lớn sẽ khuếch đại sai số. Cần chọn alpha tối thiểu hóa MAD hoặc MSE." }
+      ],
+      "glossary": [
+        { "term": "Phương pháp Delphi", "definition": "Kỹ thuật dự báo định tính lấy ý kiến ẩn danh nhiều vòng từ hội đồng chuyên gia để đạt đồng thuận." },
+        { "term": "Tính mùa vụ (Seasonality)", "definition": "Mô hình biến động lặp lại đều đặn theo chu kỳ thời gian cố định (tuần, tháng, quý, dịp lễ Tết)." }
+      ],
+      "reviewQuestions": [
+        "So sánh ưu và nhược điểm giữa bình quân di động giản đơn và san bằng số mũ.",
+        "Trình bày ý nghĩa của hệ số tương quan r và hệ số xác định R^2 trong mô hình hồi quy tuyến tính dự báo nhu cầu."
+      ],
+      "references": [
+        "Jay Heizer, Barry Render và Chuck Munson, Operations Management, Pearson."
+      ]
+    },
+    {
+      "chapterId": 3,
+      "title": "Chương 3: Hoạch định năng lực sản xuất (Capacity Planning)",
+      "syllabusScope": "Công suất thiết kế, công suất hiệu quả, hệ số sử dụng và hiệu quả công suất, phân tích điểm hòa vốn đa sản phẩm và cây quyết định mở rộng công suất.",
+      "learningObjectives": [
+        "Phân biệt Công suất thiết kế (Design Capacity), Công suất hiệu quả (Effective Capacity) và Sản lượng thực tế.",
+        "Tính toán điểm hòa vốn theo sản lượng và doanh thu cho một hoặc nhiều mặt hàng.",
+        "Vận dụng cây quyết định và giá trị tiền tệ kỳ vọng (EMV) để lựa chọn phương án đầu tư công suất dưới điều kiện rủi ro."
+      ],
+      "sections": [
+        {
+          "heading": "3.1. Các thước đo Công suất và Điểm nghẽn (Bottleneck)",
+          "content": "Công suất thiết kế là sản lượng tối đa lý thuyết hệ thống đạt được trong điều kiện lý tưởng. Công suất hiệu quả là công suất kỳ vọng thực tế sau khi trừ thời gian bảo trì, chuyển đổi mẫu mã và lập lịch. Hai chỉ số đo lường cốt lõi là: Mức độ sử dụng (Utilization) = Sản lượng thực tế / Công suất thiết kế; Hiệu quả (Efficiency) = Sản lượng thực tế / Công suất hiệu quả. Công suất toàn dây chuyền luôn bị giới hạn bởi trạm làm việc có thời gian chu kỳ dài nhất (Điểm nghẽn cổ chai - Bottleneck)."
+        },
+        {
+          "heading": "3.2. Phân tích Điểm hòa vốn và Cây quyết định",
+          "content": "Điểm hòa vốn đơn sản phẩm về sản lượng được tính bằng: Q_BEP = FC / (P - V), trong đó FC là chi phí cố định, P là giá bán đơn vị và V là chi phí biến đổi đơn vị (P - V là số dư đảm phí đơn vị). Đối với bài toán đầu tư mở rộng nhà máy (quy mô lớn, trung bình hay nhỏ) trước các kịch bản cầu thị trường có xác suất khác nhau, nhà quản trị dùng Cây quyết định tính Giá trị tiền tệ kỳ vọng EMV = Tổng (Xác suất x Lợi ích kịch bản) để chọn phương án tối ưu."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Dự báo nhu cầu dài hạn", "detail": "Ước lượng sản lượng cần đáp ứng trong 3 đến 5 năm" },
+        { "step": "2. Xác định khoảng trống công suất", "detail": "So sánh công suất hiệu quả hiện tại với nhu cầu dự báo" },
+        { "step": "3. Đánh giá phương án mở rộng", "detail": "Dùng điểm hòa vốn và cây quyết định EMV" },
+        { "step": "4. Giải phóng điểm nghẽn", "detail": "Cân bằng công suất các công đoạn trên dây chuyền" }
+      ],
+      "comparisonTable": {
+        "title": "Phân biệt 3 khái niệm Công suất cốt lõi",
+        "headers": ["Chỉ tiêu", "Định nghĩa", "Công thức liên quan"],
+        "rows": [
+          ["Công suất thiết kế", "Mức sản lượng tối đa trong điều kiện lý tưởng", "Mẫu số của chỉ số Mức độ sử dụng (Utilization)"],
+          ["Công suất hiệu quả", "Mức sản lượng thực tế kỳ vọng dưới ràng buộc vận hành", "Mẫu số của chỉ số Hiệu quả (Efficiency)"],
+          ["Sản lượng kỳ vọng", "Sản lượng dự kiến đạt được thực tế", "Công suất hiệu quả x Hiệu quả dự kiến"]
+        ]
+      },
+      "caseExample": "Một xưởng bánh có công suất thiết kế 1.200 hộp/tuần, công suất hiệu quả 1.000 hộp/tuần và sản lượng thực tế 850 hộp/tuần. Ta có: Mức độ sử dụng = 850 / 1.200 = 70,83%; Hiệu quả = 850 / 1.000 = 85%. Nếu xưởng muốn đạt sản lượng 935 hộp/tuần với hiệu quả 85%, cần nâng công suất hiệu quả lên 935 / 0,85 = 1.100 hộp/tuần.",
+      "commonMisconceptions": [
+        { "misconception": "Cải thiện tốc độ ở một công đoạn không phải điểm nghẽn sẽ giúp tăng công suất toàn nhà máy.", "clarification": "Sai theo Lý thuyết điểm nghẽn (TOC). Cải thiện trạm không phải cổ chai chỉ làm tăng tồn kho bán thành phẩm trước điểm nghẽn mà không làm tăng sản lượng đầu ra chung." }
+      ],
+      "glossary": [
+        { "term": "Điểm nghẽn (Bottleneck)", "definition": "Công đoạn có công suất nhỏ nhất, quyết định nhịp sản lượng tối đa của toàn hệ thống." },
+        { "term": "Số dư đảm phí đơn vị", "definition": "Phần chênh lệch giữa giá bán và chi phí biến đổi đơn vị (P - V) dùng để trang trải chi phí cố định và tạo lãi." }
+      ],
+      "reviewQuestions": [
+        "Phân biệt chiến lược mở rộng công suất đi trước nhu cầu, đi sau nhu cầu và bám sát trung bình nhu cầu.",
+        "Trình bày cách tính doanh thu hòa vốn cho doanh nghiệp sản xuất nhiều dòng sản phẩm có tỷ trọng doanh thu khác nhau."
+      ],
+      "references": [
+        "Jay Heizer, Barry Render và Chuck Munson, Operations Management, Pearson."
+      ]
+    },
+    {
+      "chapterId": 4,
+      "title": "Chương 4: Định vị doanh nghiệp và Bố trí mặt bằng",
+      "syllabusScope": "Các nhân tố định vị, phương pháp trọng số nhân tố, phương pháp tọa độ trung tâm, phân tích hòa vốn địa điểm và các loại hình bố trí mặt bằng sản xuất.",
+      "learningObjectives": [
+        "Áp dụng phương pháp trọng số nhân tố và phương pháp tọa độ trung tâm để chọn vị trí đặt nhà máy hoặc kho phân phối.",
+        "Phân biệt đặc trưng, ưu nhược điểm của 4 kiểu bố trí mặt bằng: theo quy trình, theo sản phẩm, theo vị trí cố định và theo nhóm công nghệ (tế bào).",
+        "Thực hiện cân bằng dây chuyền lắp ráp (Assembly Line Balancing) để tối thiểu hóa thời gian nhàn rỗi."
+      ],
+      "sections": [
+        {
+          "heading": "4.1. Các phương pháp định vị doanh nghiệp",
+          "content": "Quyết định chọn địa điểm mang tính chiến lược dài hạn vì ảnh hưởng lớn đến chi phí vận chuyển, nguồn lao động, ưu đãi thuế và khả năng tiếp cận khách hàng. Phương pháp Trọng số nhân tố cho phép tích hợp cả yếu tố định lượng và định tính bằng cách tính tổng tích trọng số với điểm đánh giá từng địa điểm. Phương pháp Tọa độ trung tâm (Center-of-Gravity) tìm vị trí trung tâm phân phối tối thiểu hóa chi phí vận tải dựa trên tọa độ (x, y) và khối lượng hàng hóa Q vận chuyển tới các điểm tiêu thụ."
+        },
+        {
+          "heading": "4.2. Các loại hình bố trí mặt bằng và Cân bằng dây chuyền",
+          "content": "Bố trí theo quy trình (Process Layout - ví dụ bệnh viện, xưởng cơ khí đa năng) gom các máy cùng chức năng lại với nhau, rất linh hoạt cho sản xuất đơn chiếc nhưng chi phí di chuyển vật liệu cao. Bố trí theo sản phẩm (Product Layout - dây chuyền lắp ráp ô tô, điện tử) sắp xếp thiết bị theo trình tự gia công liên tục cho sản lượng lớn với chi phí đơn vị thấp. Bố trí theo vị trí cố định dùng cho sản phẩm khổng lồ (đóng tàu, xây cầu). Trong cân bằng dây chuyền, Thời gian chu kỳ (Cycle Time) = Thời gian sản xuất khả dụng / Sản lượng yêu cầu; Số trạm tối thiểu lý thuyết = Tổng thời gian các công việc / Thời gian chu kỳ."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Xác định tiêu chí định vị", "detail": "Chi phí đất, lao động, logistics, hạ tầng và chính sách" },
+        { "step": "2. Chọn vị trí tối ưu", "detail": "Dùng Trọng số nhân tố, Tọa độ trung tâm hoặc Hòa vốn" },
+        { "step": "3. Chọn kiểu bố trí", "detail": "Theo quy trình, theo sản phẩm, tế bào hay vị trí cố định" },
+        { "step": "4. Cân bằng dây chuyền", "detail": "Phân bổ công việc vào các trạm để đạt hiệu suất cao nhất" }
+      ],
+      "comparisonTable": {
+        "title": "So sánh Bố trí theo Quy trình và Bố trí theo Sản phẩm",
+        "headers": ["Đặc điểm", "Bố trí theo Quy trình", "Bố trí theo Sản phẩm (Dây chuyền)"],
+        "rows": [
+          ["Quy mô và chủng loại", "Sản lượng nhỏ, chủng loại rất đa dạng", "Sản lượng rất lớn, sản phẩm chuẩn hóa cao"],
+          ["Tính linh hoạt", "Rất cao, dễ thích ứng đơn hàng riêng", "Thấp, khó thay đổi khi đổi mẫu mã"],
+          ["Chi phí đầu tư và biến đổi", "Đầu tư máy đa năng thấp, chi phí biến đổi cao", "Đầu tư dây chuyền chuyên dụng cao, chi phí biến đổi rất thấp"],
+          ["Rủi ro dừng máy", "Thấp, một máy hỏng ít làm dừng toàn xưởng", "Cao, một trạm trục trặc có thể dừng cả dây chuyền"]
+        ]
+      },
+      "caseExample": "Một dây chuyền lắp ráp thiết bị điện gia dụng hoạt động 480 phút/ngày để sản xuất 240 sản phẩm. Thời gian chu kỳ cần thiết là C = 480 / 240 = 2 phút/sản phẩm. Biết tổng thời gian lắp ráp tất cả các nguyên công là 9 phút, số trạm làm việc tối thiểu lý thuyết là 9 / 2 = 4,5, làm tròn lên 5 trạm. Hiệu suất cân bằng tối đa đạt 9 / (5 x 2) = 90%.",
+      "commonMisconceptions": [
+        { "misconception": "Định vị doanh nghiệp dịch vụ cũng ưu tiên giảm chi phí vận chuyển như nhà máy công nghiệp.", "clarification": "Sai. Nhà máy công nghiệp chú trọng tối thiểu hóa chi phí (vận tải, lao động, năng lượng), còn doanh nghiệp dịch vụ bán lẻ chú trọng tối đa hóa DOANH THU (lưu lượng khách, tầm nhìn, chỗ đỗ xe, sức mua khu vực)." }
+      ],
+      "glossary": [
+        { "term": "Bố trí tế bào (Work Cell)", "definition": "Sắp xếp máy móc khác loại theo hình chữ U để gia công trọn vẹn một họ chi tiết tương tự." },
+        { "term": "Thời gian chu kỳ (Cycle Time)", "definition": "Khoảng thời gian tối đa một sản phẩm được phép lưu lại tại mỗi trạm trên dây chuyền." }
+      ],
+      "reviewQuestions": [
+        "Giải thích lý do bố trí tế bào hình chữ U giúp tăng năng suất và giảm tồn kho bán thành phẩm so với bố trí theo quy trình.",
+        "Trình bày sự khác biệt trong tiêu chí định vị giữa một nhà máy sản xuất linh kiện và một phòng khám đa khoa."
+      ],
+      "references": [
+        "Jay Heizer, Barry Render và Chuck Munson, Operations Management, Pearson."
+      ]
+    },
+    {
+      "chapterId": 5,
+      "title": "Chương 5: Hoạch định tổng hợp (Aggregate Planning)",
+      "syllabusScope": "Mục tiêu hoạch định trung hạn (3 đến 18 tháng), các lựa chọn điều chỉnh năng lực và nhu cầu, chiến lược đuổi theo nhu cầu, chiến lược mức sản xuất bằng phẳng và bài toán tối ưu chi phí.",
+      "learningObjectives": [
+        "Hiểu vai trò kết nối của hoạch định tổng hợp giữa kế hoạch dài hạn và lịch sản xuất tổng thể MPS.",
+        "So sánh chi phí và tác động nhân sự của chiến lược đuổi theo nhu cầu với chiến lược ổn định mức sản xuất.",
+        "Lập bảng tính tổng chi phí kế hoạch tổng hợp gồm lương chính giờ, tăng ca, thuê ngoài, tuyển dụng, sa thải và tồn kho."
+      ],
+      "sections": [
+        {
+          "heading": "5.1. Bản chất Hoạch định tổng hợp và Các biến điều chỉnh",
+          "content": "Hoạch định tổng hợp xác định mức sản lượng, quy mô nhân công, tồn kho và thầu phụ tối ưu trong trung hạn (thường 3 đến 18 tháng) trên đơn vị sản phẩm tổng hợp chung. Doanh nghiệp có hai nhóm lựa chọn: (1) Điều chỉnh Công suất (thay đổi mức tồn kho, tuyển mới/sa thải nhân công, làm thêm giờ/giảm giờ làm, thuê gia công ngoài, sử dụng lao động bán thời gian); (2) Điều chỉnh Nhu cầu (khuyến mãi giá trái mùa, nhận đơn đặt hàng chờ giao sau, sản xuất kết hợp sản phẩm có tính mùa vụ trái ngược nhau như máy sưởi và điều hòa)."
+        },
+        {
+          "heading": "5.2. Hai chiến lược thuần túy và Chiến lược hỗn hợp",
+          "content": "Chiến lược đuổi theo nhu cầu (Chase Strategy) điều chỉnh sản lượng từng tháng khớp đúng với dự báo nhu cầu bằng cách tăng giảm nhân công hoặc tăng ca; ưu điểm là tồn kho rất thấp nhưng nhược điểm là chi phí tuyển dụng/sa thải lớn và ảnh hưởng tâm lý lao động. Chiến lược mức sản xuất bằng phẳng (Level Strategy) giữ nguyên nhân công và tốc độ sản xuất ổn định hàng tháng, dùng tồn kho mùa thấp điểm bù cho mùa cao điểm; ưu điểm là ổn định chất lượng và nhân sự nhưng chi phí lưu kho lớn. Thực tế doanh nghiệp thường áp dụng Chiến lược hỗn hợp (Mixed Strategy) để tối thiểu hóa tổng chi phí."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Dự báo cầu theo tháng", "detail": "Xác định nhu cầu tổng hợp và số ngày làm việc từng kỳ" },
+        { "step": "2. Lập các phương án", "detail": "Thiết kế phương án đuổi theo, bằng phẳng và hỗn hợp" },
+        { "step": "3. Tính tổng chi phí", "detail": "Cộng chi phí lao động, tồn kho, thiếu hàng và thuê ngoài" },
+        { "step": "4. Chuyển sang MPS", "detail": "Phân rã kế hoạch tổng hợp thành từng mã sản phẩm cụ thể" }
+      ],
+      "comparisonTable": {
+        "title": "So sánh Chiến lược Đuổi theo nhu cầu và Chiến lược Bằng phẳng",
+        "headers": ["Tiêu chí", "Chiến lược Đuổi theo (Chase)", "Chiến lược Bằng phẳng (Level)"],
+        "rows": [
+          ["Chi phí tồn kho", "Rất thấp", "Cao vào mùa thấp điểm"],
+          ["Ổn định nhân sự", "Thấp (dễ biến động tuyển và cắt giảm)", "Rất cao, giữ chân được thợ tay nghề giỏi"],
+          ["Áp dụng phù hợp", "Ngành dịch vụ không thể lưu kho (nhà hàng, khách sạn)", "Ngành sản xuất sản phẩm chuẩn hóa, tay nghề kỹ thuật cao"]
+        ]
+      },
+      "caseExample": "Một nhà máy sản xuất áo khoác có nhu cầu cao vào Quý 4 và thấp vào Quý 2. Bằng cách kết hợp chiến lược hỗn hợp: giữ đội ngũ thợ may nòng cốt ổn định quanh năm (Level), sản xuất dự trữ một phần vào Quý 2 và 3, đồng thời thuê thêm gia công ngoài tối đa 15% vào tháng 10 và 11, nhà máy giảm được 18% tổng chi phí so với chỉ chạy một chiến lược thuần túy.",
+      "commonMisconceptions": [
+        { "misconception": "Chiến lược mức sản xuất bằng phẳng có thể áp dụng dễ dàng cho ngành dịch vụ.", "clarification": "Sai. Vì dịch vụ không thể sản xuất trước rồi cất vào kho cho mùa cao điểm, ngành dịch vụ chủ yếu phải kết hợp đuổi theo nhu cầu (nhân viên thời vụ) với quản trị nhu cầu (định giá linh hoạt)." }
+      ],
+      "glossary": [
+        { "term": "Thầu phụ (Subcontracting)", "definition": "Thuê đơn vị bên ngoài gia công một phần sản lượng vào giai đoạn cao điểm vượt công suất." },
+        { "term": "Đơn hàng chờ (Backorder)", "definition": "Đơn hàng khách chấp nhận chờ giao sau khi tạm thời hết tồn kho." }
+      ],
+      "reviewQuestions": [
+        "Phân tích ưu nhược điểm của 5 lựa chọn điều chỉnh công suất trong hoạch định tổng hợp.",
+        "Trình bày cách doanh nghiệp sản xuất sản phẩm mang tính mùa vụ mạnh tận dụng sản phẩm bổ trợ trái mùa để ổn định dây chuyền."
+      ],
+      "references": [
+        "Jay Heizer, Barry Render và Chuck Munson, Operations Management, Pearson."
+      ]
+    },
+    {
+      "chapterId": 6,
+      "title": "Chương 6: Hoạch định nhu cầu nguyên vật liệu (MRP và ERP)",
+      "syllabusScope": "Nhu cầu độc lập và nhu cầu phụ thuộc, cấu trúc hệ thống MRP (MPS, BOM, Hồ sơ tồn kho), kỹ thuật tính nhu cầu thực và mở rộng sang hoạch định nguồn lực doanh nghiệp ERP.",
+      "learningObjectives": [
+        "Phân biệt nhu cầu độc lập (thành phẩm) với nhu cầu phụ thuộc (linh kiện, bán thành phẩm).",
+        "Xây dựng cây kết cấu sản phẩm (BOM) theo cấp bậc và lập bảng tính MRP xác định thời điểm phát lệnh sản xuất/mua hàng.",
+        "Hiểu quá trình tiến hóa từ MRP lên MRP II và hệ thống hoạch định nguồn lực doanh nghiệp tổng thể ERP."
+      ],
+      "sections": [
+        {
+          "heading": "6.1. Ba đầu vào cốt lõi của hệ thống MRP",
+          "content": "Hệ thống MRP (Material Requirements Planning) quản trị các mặt hàng có nhu cầu phụ thuộc (nhu cầu linh kiện suy ra trực tiếp từ kế hoạch sản xuất thành phẩm). MRP đòi hỏi chính xác tuyệt đối 3 đầu vào: (1) Lịch sản xuất tổng thể (MPS - cho biết cần bao nhiêu thành phẩm và vào tuần nào); (2) Bảng cấu trúc sản phẩm (BOM - sơ đồ phân rã từng bộ phận cấu thành thành phẩm kèm hệ số nhân); (3) Hồ sơ tồn kho chính xác (tồn kho hiện có, hàng đang về theo lịch nhận, thời gian chờ mua/sản xuất - Lead Time và kích cỡ lô đặt hàng)."
+        },
+        {
+          "heading": "6.2. Từ MRP đến hệ thống ERP tích hợp",
+          "content": "MRP tính toán từ trên xuống (cấp 0 là thành phẩm xuống cấp 1, cấp 2...) theo công thức: Nhu cầu thực = Tổng nhu cầu - Lượng nhận theo lịch - Tồn kho kỳ trước, sau đó lùi thời gian đúng bằng Lead Time để xác định thời điểm phát đơn hàng theo kế hoạch. Hệ thống ERP (Enterprise Resource Planning) mở rộng tư duy MRP kết nối toàn bộ dữ liệu sản xuất, mua hàng, tồn kho, bán hàng, kế toán tài chính và nhân sự trên một cơ sở dữ liệu dùng chung theo thời gian thực."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Lịch MPS cấp 0", "detail": "Xác định số lượng và tuần giao thành phẩm cuối" },
+        { "step": "2. Phân rã cây BOM", "detail": "Tính tổng nhu cầu từng cụm linh kiện theo hệ số" },
+        { "step": "3. Đối chiếu tồn kho", "detail": "Trừ tồn hiện có và hàng đang về để ra nhu cầu thực" },
+        { "step": "4. Lùi thời gian Lead Time", "detail": "Phát lệnh mua hoặc lệnh sản xuất đúng thời điểm" }
+      ],
+      "comparisonTable": {
+        "title": "Phân biệt Nhu cầu độc lập và Nhu cầu phụ thuộc",
+        "headers": ["Tiêu chí", "Nhu cầu độc lập", "Nhu cầu phụ thuộc"],
+        "rows": [
+          ["Đối tượng áp dụng", "Thành phẩm hoàn chỉnh bán ra thị trường", "Nguyên vật liệu, phụ tùng, bán thành phẩm lắp ráp"],
+          ["Cách xác định", "Phải dự báo từ nhu cầu khách hàng bên ngoài", "Tính toán chính xác từ lịch MPS và cây cấu trúc BOM"],
+          ["Mô hình quản trị", "Mô hình tồn kho EOQ, POQ, ROP", "Hệ thống hoạch định nhu cầu vật tư MRP"]
+        ]
+      },
+      "caseExample": "Một chiếc xe đạp (cấp 0) cần 1 khung xe và 2 bánh xe (cấp 1); mỗi bánh xe lại cần 1 vành và 36 nan hoa (cấp 2). Nếu MPS yêu cầu hoàn thành 100 xe đạp vào Tuần 6 (Lead Time lắp ráp 1 tuần), nhà máy cần phát lệnh lắp 100 xe vào Tuần 5, từ đó phát sinh tổng nhu cầu 200 bánh xe vào Tuần 5 và 7.200 nan hoa trước đó tùy theo Lead Time cung ứng của từng bộ phận.",
+      "commonMisconceptions": [
+        { "misconception": "Triển khai phần mềm ERP là giải pháp công nghệ thông tin thuần túy, chỉ cần giao cho phòng IT.", "clarification": "Sai. ERP thất bại chủ yếu do quy trình nghiệp vụ chưa chuẩn hóa và sự thiếu đồng bộ giữa các phòng ban; cần cam kết cao nhất từ ban giám đốc và chuẩn hóa dữ liệu đầu vào (độ chính xác tồn kho phải đạt trên 98%)." }
+      ],
+      "glossary": [
+        { "term": "Cây cấu trúc sản phẩm (BOM)", "definition": "Danh mục phân cấp toàn bộ nguyên liệu, cụm lắp ráp và số lượng cần để làm ra một đơn vị thành phẩm." },
+        { "term": "Thời gian chờ (Lead Time)", "definition": "Khoảng thời gian từ lúc phát đơn đặt hàng hoặc lệnh sản xuất đến khi hàng sẵn sàng đưa vào sử dụng." }
+      ],
+      "reviewQuestions": [
+        "Giải thích khái niệm 'Mã cấp thấp nhất' (Low-level Coding) trong cây BOM và tại sao nó cần thiết cho thuật toán MRP.",
+        "So sánh 3 kỹ thuật định cỡ lô trong MRP: Lô-theo-lô (Lot-for-Lot), EOQ và POQ."
+      ],
+      "references": [
+        "Jay Heizer, Barry Render và Chuck Munson, Operations Management, Pearson."
+      ]
+    },
+    {
+      "chapterId": 7,
+      "title": "Chương 7: Quản trị hàng tồn kho (Inventory Management)",
+      "syllabusScope": "Phân tích phân loại ABC, các chi phí tồn kho, mô hình lượng đặt hàng kinh tế EOQ, mô hình sản xuất theo lô POQ, chiết khấu số lượng, điểm đặt hàng lại ROP và tồn kho an toàn.",
+      "learningObjectives": [
+        "Vận dụng quy tắc Pareto phân loại hàng tồn kho theo nhóm A, B, C để tập trung nguồn lực kiểm soát.",
+        "Tính toán lượng đặt hàng tối ưu EOQ, POQ, tổng chi phí tồn kho và điểm đặt hàng lại ROP.",
+        "Xác định mức tồn kho an toàn (Safety Stock) khi nhu cầu trong thời gian chờ có biến động ngẫu nhiên."
+      ],
+      "sections": [
+        {
+          "heading": "7.1. Phân loại ABC và Các loại chi phí tồn kho",
+          "content": "Phân tích ABC chia mặt hàng tồn kho theo giá trị sử dụng hàng năm: nhóm A chiếm khoảng 15% đến 20% số lượng mặt hàng nhưng chiếm tới 70% đến 80% tổng giá trị (cần kiểm soát cực chặt); nhóm B ở mức trung bình; nhóm C chiếm phần lớn số mã hàng nhưng chỉ chiếm khoảng 5% giá trị. Quản trị tồn kho cân bằng giữa 3 loại chi phí: chi phí đặt hàng (S), chi phí lưu giữ tồn kho (H - kho bãi, bảo hiểm, vốn giam, hư hỏng) và chi phí thiếu hụt hàng."
+        },
+        {
+          "heading": "7.2. Mô hình EOQ, POQ và Điểm đặt hàng lại ROP",
+          "content": "Mô hình lượng đặt hàng kinh tế cơ bản EOQ = căn bậc hai của [(2 x D x S) / H], tại điểm tối ưu này tổng chi phí đặt hàng hàng năm đúng bằng tổng chi phí lưu kho hàng năm. Khi hàng hóa được sản xuất và nhập kho dần theo tốc độ p lớn hơn tốc độ tiêu thụ d, ta dùng mô hình POQ = căn bậc hai của [(2 x D x S) / (H x (1 - d/p))]. Điểm đặt hàng lại ROP = d x L (nhu cầu mỗi ngày nhân thời gian chờ giao hàng); khi cầu biến động theo phân phối chuẩn, ta cộng thêm Tồn kho an toàn SS = Z x độ lệch chuẩn nhu cầu trong thời gian chờ."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Phân loại ABC", "detail": "Xếp hạng mặt hàng theo giá trị tiêu thụ năm" },
+        { "step": "2. Chọn mô hình định lượng", "detail": "EOQ (nhập 1 lần), POQ (nhập dần) hay Chiết khấu" },
+        { "step": "3. Xác định điểm ROP", "detail": "Tính tồn kho kích hoạt đặt hàng kèm tồn kho an toàn SS" },
+        { "step": "4. Kiểm kê chu kỳ", "detail": "Kiểm đếm luân phiên đảm bảo sổ sách khớp thực tế" }
+      ],
+      "comparisonTable": {
+        "title": "So sánh Mô hình EOQ và Mô hình POQ",
+        "headers": ["Đặc điểm", "Mô hình EOQ cơ bản", "Mô hình POQ (Sản xuất theo lô)"],
+        "rows": [
+          ["Cách thức nhận hàng", "Nhận toàn bộ lô hàng cùng một thời điểm", "Hàng sản xuất và nhập dần với tốc độ p > d"],
+          ["Tồn kho tối đa", "Bằng đúng lượng đặt hàng Q*", "Nhỏ hơn Q*, bằng Q* x (1 - d/p)"],
+          ["Công thức tính Q*", "căn[(2DS) / H]", "căn[(2DS) / (H x (1 - d/p))]"]
+        ]
+      },
+      "caseExample": "Một công ty có nhu cầu hàng năm D = 10.000 linh kiện, chi phí đặt hàng S = 500.000đ/lần và chi phí lưu kho H = 25.000đ/chiếc/năm. Áp dụng công thức EOQ: Q* = căn[(2 x 10.000 x 500.000) / 25.000] = căn(400.000) xấp xỉ 632 linh kiện/đơn hàng. Số lần đặt hàng tối ưu trong năm là 10.000 / 632 xấp xỉ 16 lần.",
+      "commonMisconceptions": [
+        { "misconception": "Mục tiêu của quản trị tồn kho là đưa hàng tồn kho về bằng 0 càng nhiều càng tốt.", "clarification": "Sai. Tồn kho hợp lý đóng vai trò vùng đệm chống đứt gãy dây chuyền và biến động cầu; mục tiêu đúng là TỐI THIỂU HÓA TỔNG CHI PHÍ (lưu kho, đặt hàng và thiếu hàng)." }
+      ],
+      "glossary": [
+        { "term": "Điểm đặt hàng lại (ROP)", "definition": "Mức tồn kho báo hiệu thời điểm cần phát đơn hàng mới để hàng kịp về trước khi hết kho." },
+        { "term": "Tồn kho an toàn (Safety Stock)", "definition": "Lượng hàng dự trữ bổ sung nhằm phòng ngừa rủi ro cầu tăng đột biến hoặc nhà cung cấp giao chậm." }
+      ],
+      "reviewQuestions": [
+        "Liệt kê các giả định cốt lõi của mô hình EOQ cơ bản và điều gì xảy ra khi có chiết khấu theo số lượng.",
+        "Giải thích mối quan hệ đánh đổi giữa mức độ phục vụ (Service Level) và chi phí lưu giữ tồn kho an toàn."
+      ],
+      "references": [
+        "Jay Heizer, Barry Render và Chuck Munson, Operations Management, Pearson."
+      ]
+    },
+    {
+      "chapterId": 8,
+      "title": "Chương 8: Điều độ và Kiểm soát tiến độ sản xuất",
+      "syllabusScope": "Mục tiêu điều độ ngắn hạn, các quy tắc ưu tiên sắp xếp công việc (FCFS, SPT, EDD, CR), sơ đồ Gantt và thuật toán Johnson cho hai máy nối tiếp.",
+      "learningObjectives": [
+        "Phân biệt 4 quy tắc ưu tiên sắp xếp thứ tự công việc trên 1 máy (FCFS, SPT, EDD, LPT) và đánh giá theo thời gian hoàn thành, trễ hạn.",
+        "Áp dụng chính xác Thuật toán Johnson để tối thiểu hóa tổng thời gian hoàn thành (Makespan) qua 2 trạm làm việc liên tiếp.",
+        "Sử dụng sơ đồ Gantt để trực quan hóa tiến độ phân tải và giám sát thực hiện tại phân xưởng."
+      ],
+      "sections": [
+        {
+          "heading": "8.1. Các quy tắc ưu tiên điều độ trên một trạm máy",
+          "content": "Điều độ ngắn hạn chuyển hóa kế hoạch thành phân công cụ thể hàng ngày/hàng giờ cho từng máy và công nhân nhằm tối thiểu hóa thời gian hoàn thành, tối thiểu hóa hàng dở dang (WIP) và giảm tối đa sự chậm trễ giao hàng. Các quy tắc kinh điển gồm: FCFS (đến trước làm trước - công bằng trong dịch vụ), SPT (thời gian gia công ngắn nhất trước - luôn tối ưu thời gian lưu trung bình và số công việc trung bình trong hệ thống), EDD (hạn giao sớm nhất trước - tối thiểu hóa độ trễ cực đại) và Tỷ số tới hạn CR (thời gian còn lại chia thời gian gia công còn lại)."
+        },
+        {
+          "heading": "8.2. Thuật toán Johnson cho bài toán n công việc qua 2 máy",
+          "content": "Khi n đơn hàng phải đi qua Máy 1 trước rồi mới sang Máy 2, Thuật toán Johnson tìm ra trình tự tối ưu giúp tổng thời gian hoàn thành toàn bộ (Makespan) là ngắn nhất qua 4 bước: (1) Tìm thời gian gia công nhỏ nhất trong toàn bộ bảng; (2) Nếu thời gian nhỏ nhất nằm ở Máy 1, xếp công việc đó lên đầu dãy còn trống; nếu nằm ở Máy 2, xếp xuống cuối dãy còn trống; (3) Loại bỏ công việc đã xếp và lặp lại cho đến hết."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Tập hợp đơn hàng", "detail": "Ghi nhận thời gian gia công và hạn giao từng lệnh" },
+        { "step": "2. Chọn quy tắc ưu tiên", "detail": "SPT giảm chờ trung bình; EDD giảm trễ hạn tối đa" },
+        { "step": "3. Lập lịch 2 máy Johnson", "detail": "Tối thiểu hóa tổng thời gian nhàn rỗi và Makespan" },
+        { "step": "4. Giám sát trên Gantt", "detail": "Theo dõi thực tế và xử lý nút thắt phát sinh" }
+      ],
+      "comparisonTable": {
+        "title": "Hiệu quả của các Quy tắc ưu tiên điều độ",
+        "headers": ["Quy tắc", "Nguyên tắc sắp xếp", "Ưu điểm tối ưu hóa toán học"],
+        "rows": [
+          ["FCFS", "Đơn đến trước xử lý trước", "Tạo cảm giác công bằng cao, phổ biến trong dịch vụ"],
+          ["SPT", "Thời gian gia công ngắn nhất trước", "Tối ưu thời gian lưu hệ thống trung bình và giảm WIP thấp nhất"],
+          ["EDD", "Ngày giao hàng sớm nhất trước", "Giảm thiểu mức độ trễ hạn tối đa của bất kỳ đơn hàng nào"]
+        ]
+      },
+      "caseExample": "Có 4 đơn hàng A, B, C, D qua Máy 1 (cắt) và Máy 2 (hàn) với thời gian (M1, M2) lần lượt là A(5,2), B(3,6), C(8,4), D(2,7). Theo thuật toán Johnson: nhỏ nhất là 2 của D ở M1 (xếp D đầu) và A ở M2 (xếp A cuối); tiếp đến là 3 của B ở M1 (xếp B vị trí thứ 2); còn lại C ở vị trí thứ 3. Trình tự tối ưu là D -> B -> C -> A, giúp Máy 2 chờ ít nhất và rút ngắn tổng thời gian xuất xưởng.",
+      "commonMisconceptions": [
+        { "misconception": "Quy tắc SPT luôn là lựa chọn tốt nhất cho mọi nhà máy.", "clarification": "Sai. Nhược điểm của SPT là các đơn hàng lớn có thời gian gia công dài liên tục bị đẩy xuống sau cùng, dễ gây trễ hạn nghiêm trọng với khách hàng lớn." }
+      ],
+      "glossary": [
+        { "term": "Makespan", "definition": "Tổng thời gian tính từ lúc bắt đầu công việc đầu tiên cho đến khi hoàn tất công việc cuối cùng." },
+        { "term": "Sơ đồ Gantt", "definition": "Biểu đồ thanh ngang hiển thị lịch trình thực hiện công việc theo trục thời gian." }
+      ],
+      "reviewQuestions": [
+        "So sánh hiệu quả của quy tắc SPT và EDD khi mục tiêu hàng đầu của công ty là tránh phạt hợp đồng giao trễ.",
+        "Trình bày khái niệm Tỷ số tới hạn (Critical Ratio) và cách xử lý khi CR nhỏ hơn 1."
+      ],
+      "references": [
+        "Jay Heizer, Barry Render và Chuck Munson, Operations Management, Pearson."
+      ]
+    },
+    {
+      "chapterId": 9,
+      "title": "Chương 9: Quản lý chất lượng toàn diện (TQM) và Six Sigma",
+      "syllabusScope": "Triết lý chất lượng Deming, 4 nhóm chi phí chất lượng, 7 công cụ kiểm soát chất lượng (QC), chu trình PDCA, phương pháp Six Sigma DMAIC và chuẩn mực ISO 9001.",
+      "learningObjectives": [
+        "Phân loại 4 nhóm chi phí chất lượng (Phòng ngừa, Đánh giá, Sai lỗi nội bộ, Sai lỗi bên ngoài).",
+        "Sử dụng thành thạo 7 công cụ kiểm soát chất lượng cơ bản (Biểu đồ xương cá, Pareto, Biểu đồ kiểm soát SPC...).",
+        "Giải thích chu trình cải tiến liên tục PDCA và 5 bước của Six Sigma (DMAIC)."
+      ],
+      "sections": [
+        {
+          "heading": "9.1. TQM và Chi phí chất lượng (COQ)",
+          "content": "Quản lý chất lượng toàn diện (TQM) huy động toàn bộ tổ chức từ nhà cung cấp đến khách hàng cùng hướng tới cải tiến liên tục nhằm đáp ứng vượt mong đợi khách hàng. Chi phí chất lượng gồm 4 nhóm: (1) Chi phí phòng ngừa (đào tạo, thiết kế chuẩn); (2) Chi phí thẩm định đánh giá (kiểm tra, thử nghiệm); (3) Chi phí sai lỗi nội bộ (phế phẩm, làm lại trước khi giao); (4) Chi phí sai lỗi bên ngoài (bảo hành, thu hồi sản phẩm, mất uy tín — đây là khoản chi phí đắt đỏ nhất). Đầu tư phòng ngừa ngay từ đầu giúp giảm mạnh tổng chi phí chất lượng."
+        },
+        {
+          "heading": "9.2. Bảy công cụ QC và Six Sigma (DMAIC)",
+          "content": "Bảy công cụ kiểm soát chất lượng kinh điển gồm: Phiếu kiểm tra (Check Sheet), Biểu đồ phân tán (Scatter Diagram), Biểu đồ nhân quả - Xương cá (Ishikawa), Biểu đồ Pareto (quy tắc 80/20 tìm nguyên nhân trọng yếu), Lưu đồ quy trình (Flowchart), Biểu đồ tần suất (Histogram) và Biểu đồ kiểm soát quá trình thống kê (SPC). Six Sigma đặt mục tiêu chất lượng 99,99966% không lỗi (không quá 3,4 lỗi trên một triệu cơ hội - DPMO) thông qua lộ trình 5 bước DMAIC: Xác định (Define), Đo lường (Measure), Phân tích (Analyze), Cải tiến (Improve) và Kiểm soát (Control)."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Define (Xác định)", "detail": "Xác định vấn đề chất lượng và yêu cầu khách hàng CTQ" },
+        { "step": "2. Measure (Đo lường)", "detail": "Thu thập dữ liệu năng lực quy trình hiện tại" },
+        { "step": "3. Analyze (Phân tích)", "detail": "Dùng biểu đồ Pareto và Xương cá tìm nguyên nhân gốc" },
+        { "step": "4. Improve và Control", "detail": "Triển khai giải pháp và duy trì bằng biểu đồ SPC" }
+      ],
+      "comparisonTable": {
+        "title": "Ứng dụng của các Công cụ Kiểm soát Chất lượng (7 QC Tools)",
+        "headers": ["Công cụ", "Mục đích sử dụng chính"],
+        "rows": [
+          ["Biểu đồ Pareto", "Phân tách 20% nguyên nhân trọng yếu gây ra 80% số lượng lỗi"],
+          ["Biểu đồ Xương cá (Ishikawa)", "Truy tìm nguyên nhân gốc rễ theo nhóm 4M/6M (Con người, Máy, Vật liệu, Phương pháp...)"],
+          ["Biểu đồ kiểm soát (SPC)", "Phân biệt biến động tự nhiên với biến động bất thường để can thiệp kịp thời"]
+        ]
+      },
+      "caseExample": "Một dây chuyền đóng chai nước giải khát gặp tỷ lệ lỗi nắp hở cao. Nhóm cải tiến sử dụng Biểu đồ Pareto phát hiện 78% lỗi xảy ra tại máy siết nắp số 2, sau đó vẽ Biểu đồ Xương cá xác định nguyên nhân gốc là lực mô-men xoắn không ổn định và thiếu bảo dưỡng định kỳ. Sau khi hiệu chuẩn cảm biến lực và lập biểu đồ SPC giám sát theo ca, tỷ lệ lỗi giảm từ 2,4% xuống còn 0,08%.",
+      "commonMisconceptions": [
+        { "misconception": "Muốn nâng cao chất lượng sản phẩm thì chỉ cần tăng cường số lượng nhân viên KCS kiểm tra ở cuối dây chuyền.", "clarification": "Sai theo triết lý Deming. Kiểm tra cuối chuyền chỉ phát hiện phế phẩm đã lỡ làm ra (tốn kém); chất lượng phải được XÂY DỰNG ngay từ khâu thiết kế và kiểm soát trong từng công đoạn." }
+      ],
+      "glossary": [
+        { "term": "Chu trình PDCA", "definition": "Vòng tròn cải tiến liên tục gồm 4 bước: Lập kế hoạch (Plan), Thực hiện (Do), Kiểm tra (Check) và Hành động chuẩn hóa (Act)." },
+        { "term": "DPMO", "definition": "Số khuyết tật phát sinh trên mỗi một triệu cơ hội sai hỏng." }
+      ],
+      "reviewQuestions": [
+        "Phân tích mối quan hệ giữa chi phí phòng ngừa và chi phí sai lỗi bên ngoài trong mô hình Chi phí chất lượng.",
+        "Phân biệt biến động do nguyên nhân tự nhiên (Common Cause) và nguyên nhân đặc biệt (Assignable Cause) trên biểu đồ kiểm soát SPC."
+      ],
+      "references": [
+        "Jay Heizer, Barry Render và Chuck Munson, Operations Management, Pearson.",
+        "W. Edwards Deming, Out of the Crisis, MIT Press."
+      ]
+    }
+  ]
+}

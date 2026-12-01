@@ -12,7 +12,7 @@ import { dbService } from './services/db';
 export default function App() {
   const [currentTab, setCurrentTab] = useState('home'); // 'home' | 'subject' | 'materials' | 'quiz' | 'admin'
   const [activeSubjectId, setActiveSubjectId] = useState('microeconomics');
-  const [quizParams, setQuizParams] = useState({ subjectId: 'microeconomics', chapterId: 'all', mode: 'PRACTICE' });
+  const [quizParams, setQuizParams] = useState({ subjectId: 'microeconomics', chapterId: 1, mode: 'CHAPTER_PRACTICE' });
   const [isLoginModalOpen, setIsLoginModalOpen] = useState(false);
   const [subjects, setSubjects] = useState([]);
   const [isLoading, setIsLoading] = useState(true);
@@ -39,7 +39,7 @@ export default function App() {
       setActiveSubjectId(subId);
     }
     if (tab === 'quiz' && subId) {
-      setQuizParams({ subjectId: subId, chapterId: 'all', mode: 'PRACTICE' });
+      setQuizParams({ subjectId: subId, chapterId: 1, mode: 'CHAPTER_PRACTICE' });
     }
     setCurrentTab(tab);
   };

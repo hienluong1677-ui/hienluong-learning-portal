@@ -1,0 +1,537 @@
+{
+  "subjectId": "microeconomics",
+  "subjectName": "Kinh tế vi mô",
+  "code": "ECO201",
+  "approvalNotice": "Khung đề cương 9 chương giữ nguyên theo cấu trúc gốc. Phần nội dung học thuật chi tiết, ví dụ và bảng so sánh là tài liệu nghiên cứu bổ sung đang chờ giảng viên phê duyệt trước khi công nhận là giáo trình chính thức.",
+  "chapters": [
+    {
+      "chapterId": 1,
+      "title": "Chương 1: Tổng quan về Kinh tế học vi mô và Các nguyên lý cơ bản",
+      "syllabusScope": "Khái niệm kinh tế học, khan hiếm nguồn lực, đường giới hạn khả năng sản xuất (PPF), chi phí cơ hội và ba vấn đề kinh tế cơ bản.",
+      "learningObjectives": [
+        "Giải thích bản chất của sự khan hiếm và lý do con người, doanh nghiệp phải đối mặt với sự đánh đổi.",
+        "Phân biệt kinh tế học vi mô với kinh tế học vĩ mô, kinh tế học thực chứng với kinh tế học chuẩn tắc.",
+        "Vận dụng đường giới hạn khả năng sản xuất (PPF) để phân tích hiệu quả phân bổ, chi phí cơ hội và tăng trưởng kinh tế."
+      ],
+      "sections": [
+        {
+          "heading": "1.1. Khái niệm kinh tế học vi mô và bài toán khan hiếm",
+          "content": "Kinh tế học (Economics) là môn khoa học xã hội nghiên cứu cách thức xã hội quản lý các nguồn lực khan hiếm nhằm thỏa mãn nhu cầu vô hạn của con người. Trong đó, Kinh tế học vi mô (Microeconomics) đi sâu phân tích hành vi ra quyết định của từng chủ thể kinh tế riêng lẻ như hộ gia đình, người tiêu dùng, doanh nghiệp và cách thức họ tương tác trên từng thị trường cụ thể để hình thành giá cả và sản lượng. Ba vấn đề kinh tế cơ bản mà mọi nền kinh tế phải trả lời là: Sản xuất cái gì? Sản xuất như thế nào? và Sản xuất cho ai?"
+        },
+        {
+          "heading": "1.2. Chi phí cơ hội và Tư duy cận biên",
+          "content": "Chi phí cơ hội (Opportunity Cost) của một lựa chọn là giá trị của phương án thay thế tốt nhất bị bỏ qua khi đưa ra quyết định đó. Khác với chi phí kế toán chỉ ghi nhận các khoản chi bằng tiền trực tiếp, chi phí kinh tế bao gồm cả chi phí hiện và chi phí ẩn (chi phí cơ hội của vốn tự có, thời gian của chủ sở hữu). Người ra quyết định duy lý luôn suy nghĩ tại điểm cận biên: một hành động chỉ nên thực hiện khi lợi ích cận biên (MB) lớn hơn hoặc bằng chi phí cận biên (MC)."
+        },
+        {
+          "heading": "1.3. Đường giới hạn khả năng sản xuất (PPF)",
+          "content": "Đường PPF biểu thị các tổ hợp sản lượng tối đa của hai loại hàng hóa mà nền kinh tế có thể sản xuất khi sử dụng toàn bộ nguồn lực hiện có một cách hiệu quả với trình độ công nghệ nhất định. Các điểm nằm trên đường PPF thể hiện trạng thái hiệu quả sản xuất; điểm nằm bên trong phản ánh nguồn lực chưa được sử dụng hết (thất nghiệp hoặc lãng phí); điểm nằm bên ngoài là bất khả thi trong ngắn hạn. Đường PPF thường cong lõm về phía gốc tọa độ do quy luật chi phí cơ hội ngày càng tăng vì các yếu tố sản xuất không hoàn toàn phù hợp như nhau cho mọi ngành."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Nguồn lực khan hiếm", "detail": "Lao động, vốn, đất đai và công nghệ có giới hạn" },
+        { "step": "2. Sự đánh đổi", "detail": "Không thể đáp ứng cùng lúc mọi nhu cầu vô hạn" },
+        { "step": "3. Chi phí cơ hội", "detail": "Giá trị của phương án tốt nhất bị hy sinh" },
+        { "step": "4. Ra quyết định duy lý", "detail": "So sánh lợi ích cận biên (MB) với chi phí cận biên (MC)" }
+      ],
+      "comparisonTable": {
+        "title": "Phân biệt Kinh tế học thực chứng và Kinh tế học chuẩn tắc",
+        "headers": ["Tiêu chí", "Kinh tế học thực chứng (Positive)", "Kinh tế học chuẩn tắc (Normative)"],
+        "rows": [
+          ["Bản chất", "Mô tả, giải thích thế giới kinh tế đang vận hành như thế nào", "Đưa ra khuyến nghị thế giới kinh tế nên vận hành như thế nào"],
+          ["Tính kiểm chứng", "Có thể kiểm chứng đúng hoặc sai bằng số liệu thực nghiệm", "Không thể kiểm chứng thuần túy bằng số liệu vì chứa đựng phán xét giá trị"],
+          ["Ví dụ minh họa", "Tăng thuế tiêu thụ đặc biệt đối với thuốc lá làm giảm lượng tiêu thụ 10%", "Chính phủ nên tăng thuế thuốc lá để bảo vệ sức khỏe cộng đồng"]
+        ]
+      },
+      "caseExample": "Một sinh viên đại học năm 3 cân nhắc giữa việc học tiếp 1 năm để hoàn thành cử nhân (học phí 25 triệu đồng, sách vở 5 triệu đồng) hay đi làm toàn thời gian ngay với mức lương 120 triệu đồng/năm. Chi phí kế toán là 30 triệu đồng, nhưng chi phí cơ hội thực sự của năm học đó là 150 triệu đồng (30 triệu chi phí trực tiếp cộng 120 triệu thu nhập bị bỏ qua). Chi phí ăn ở nếu đi học hay đi làm đều phải chi như nhau thì không tính vào chi phí cơ hội chênh lệch.",
+      "commonMisconceptions": [
+        { "misconception": "Chi phí cơ hội là tổng giá trị của tất cả các phương án bị bỏ qua.", "clarification": "Sai. Chi phí cơ hội chỉ là giá trị của DUY NHẤT phương án thay thế tốt nhất kế tiếp bị hy sinh." },
+        { "misconception": "Đường PPF dịch chuyển ra ngoài chỉ khi nền kinh tế giảm thất nghiệp.", "clarification": "Sai. Giảm thất nghiệp chỉ làm nền kinh tế di chuyển từ một điểm bên trong tiến ra sát đường PPF. Đường PPF chỉ dịch chuyển ra ngoài khi gia tăng nguồn lực hoặc tiến bộ công nghệ." }
+      ],
+      "glossary": [
+        { "term": "Khan hiếm (Scarcity)", "definition": "Tình trạng nguồn lực xã hội có hạn không đủ thỏa mãn toàn bộ mong muốn của con người." },
+        { "term": "Chi phí cơ hội (Opportunity Cost)", "definition": "Giá trị của phương án thay thế tốt nhất phải từ bỏ khi chọn một hành động." },
+        { "term": "Thay đổi cận biên (Marginal Change)", "definition": "Sự điều chỉnh gia tăng nhỏ đối với một kế hoạch hành động hiện có." },
+        { "term": "Đường PPF", "definition": "Đồ thị biểu diễn các kết hợp sản lượng tối đa có thể sản xuất với nguồn lực và công nghệ cho trước." }
+      ],
+      "reviewQuestions": [
+        "Phân tích tại sao đường giới hạn khả năng sản xuất (PPF) thường có dạng cong lồi ra ngoài gốc tọa độ thay vì là một đường thẳng?",
+        "Nêu 2 ví dụ về nhận định kinh tế thực chứng và 2 ví dụ về nhận định kinh tế chuẩn tắc trong bối cảnh kinh tế Việt Nam hiện nay.",
+        "Trình bày nguyên lý so sánh lợi ích cận biên và chi phí cận biên trong quyết định mở rộng ca sản xuất của doanh nghiệp."
+      ],
+      "references": [
+        "N. Gregory Mankiw, Principles of Microeconomics (Kinh tế học vi mô), Cengage Learning.",
+        "Giáo trình Kinh tế học vi mô, Trường Đại học Kinh tế Quốc dân, Nhà xuất bản Đại học Kinh tế Quốc dân."
+      ]
+    },
+    {
+      "chapterId": 2,
+      "title": "Chương 2: Lý thuyết Cung - Cầu và Cơ chế thị trường",
+      "syllabusScope": "Luật cung, luật cầu, các yếu tố làm dịch chuyển đường cung và đường cầu, trạng thái cân bằng thị trường, giá trần, giá sàn và thặng dư.",
+      "learningObjectives": [
+        "Phân biệt chính xác sự trượt dọc theo đường cung/cầu với sự dịch chuyển của toàn bộ đường cung/cầu.",
+        "Xác định giá và sản lượng cân bằng thị trường bằng cả phương pháp đồ thị và phương trình đại số.",
+        "Đánh giá tác động của chính sách kiểm soát giá (giá trần, giá sàn) và thuế đến thặng dư tiêu dùng và thặng dư sản xuất."
+      ],
+      "sections": [
+        {
+          "heading": "2.1. Cầu (Demand) và Luật cầu",
+          "content": "Cầu biểu thị số lượng hàng hóa hay dịch vụ mà người mua có khả năng và sẵn sàng mua tại các mức giá khác nhau trong một khoảng thời gian nhất định (giả định các yếu tố khác không đổi - ceteris paribus). Luật cầu khẳng định mối quan hệ nghịch biến giữa giá và lượng cầu: khi giá tăng thì lượng cầu giảm và ngược lại. Các yếu tố ngoài giá làm dịch chuyển toàn bộ đường cầu bao gồm: thu nhập người tiêu dùng (hàng thông thường so với hàng thứ cấp), giá hàng hóa liên quan (thay thế và bổ sung), thị hiếu, kỳ vọng tương lai và quy mô số lượng người mua."
+        },
+        {
+          "heading": "2.2. Cung (Supply) và Luật cung",
+          "content": "Cung biểu thị số lượng hàng hóa hay dịch vụ mà người bán có khả năng và sẵn sàng bán tại các mức giá khác nhau trong một khoảng thời gian xác định. Theo luật cung, giá và lượng cung có mối quan hệ đồng biến vì mức giá cao hơn tạo động lực mở rộng sản xuất và bù đắp chi phí biên tăng thêm. Các yếu tố làm dịch chuyển đường cung gồm: giá yếu tố đầu vào, công nghệ sản xuất, chính sách thuế và trợ cấp, kỳ vọng giá tương lai, số lượng người bán trên thị trường và điều kiện tự nhiên."
+        },
+        {
+          "heading": "2.3. Cân bằng thị trường và Can thiệp giá của Chính phủ",
+          "content": "Thị trường đạt cân bằng tại giao điểm giữa đường cung và đường cầu (Qd = Qs), xác lập mức giá cân bằng Pe và sản lượng cân bằng Qe. Khi Chính phủ quy định giá trần (mức giá tối đa thấp hơn Pe) nhằm bảo vệ người mua, thị trường sẽ xuất hiện tình trạng thiếu hụt hàng hóa (Qd > Qs) và nguy cơ chợ đen. Ngược lại, khi quy định giá sàn (mức giá tối thiểu cao hơn Pe) nhằm hỗ trợ người sản xuất hoặc người lao động, thị trường sẽ xuất hiện dư thừa (Qs > Qd)."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Xác định biến cố", "detail": "Sự kiện tác động đến đường cung, đường cầu hay cả hai?" },
+        { "step": "2. Xác định chiều dịch chuyển", "detail": "Dịch sang phải (tăng) hay dịch sang trái (giảm)?" },
+        { "step": "3. Tìm giao điểm mới", "detail": "So sánh trạng thái cân bằng mới (Pe2, Qe2) với ban đầu" },
+        { "step": "4. Đánh giá phúc lợi", "detail": "Phân tích biến động thặng dư tiêu dùng (CS) và sản xuất (PS)" }
+      ],
+      "comparisonTable": {
+        "title": "So sánh chính sách Giá trần và Giá sàn có hiệu lực",
+        "headers": ["Đặc điểm", "Giá trần có hiệu lực (Price Ceiling)", "Giá sàn có hiệu lực (Price Floor)"],
+        "rows": [
+          ["Vị trí so với giá cân bằng Pe", "Đặt THẤP HƠN mức giá cân bằng (Pc < Pe)", "Đặt CAO HƠN mức giá cân bằng (Pf > Pe)"],
+          ["Trạng thái thị trường", "Thiếu hụt hàng hóa (Qd > Qs)", "Dư thừa hàng hóa hoặc thất nghiệp (Qs > Qd)"],
+          ["Ví dụ điển hình", "Kiểm soát giá thuê nhà, giá xăng dầu bình ổn", "Lương tối thiểu vùng, giá thu mua lúa gạo tối thiểu"]
+        ]
+      },
+      "caseExample": "Trên thị trường cà phê trong nước có hàm cầu Qd = 100 - 2P và hàm cung Qs = 20 + 2P (P tính bằng nghìn đồng/kg, Q tính bằng tấn). Điểm cân bằng xảy ra khi 100 - 2P = 20 + 2P, suy ra Pe = 20 nghìn đồng/kg và Qe = 60 tấn. Nếu Chính phủ áp giá sàn 25 nghìn đồng/kg để hỗ trợ nông dân, lượng cung tăng lên 70 tấn trong khi lượng cầu giảm còn 50 tấn, dẫn đến dư thừa 20 tấn cà phê cần cơ chế thu mua dự trữ.",
+      "commonMisconceptions": [
+        { "misconception": "Khi giá hàng hóa giảm, đường cầu dịch chuyển sang phải.", "clarification": "Sai. Thay đổi giá của chính hàng hóa đó chỉ gây ra sự DI CHUYỂN DỌC theo đường cầu (làm tăng lượng cầu), không làm dịch chuyển đường cầu." },
+        { "misconception": "Mọi mức giá trần đều gây ra khan hiếm hàng hóa.", "clarification": "Sai. Giá trần chỉ có hiệu lực và gây thiếu hụt khi được đặt thấp hơn giá cân bằng thị trường; nếu đặt cao hơn giá cân bằng thì không có tác động ràng buộc." }
+      ],
+      "glossary": [
+        { "term": "Thặng dư tiêu dùng (CS)", "definition": "Chênh lệch giữa mức giá tối đa người mua sẵn lòng trả và mức giá thực tế phải trả." },
+        { "term": "Thặng dư sản xuất (PS)", "definition": "Chênh lệch giữa mức giá người bán nhận được và chi phí cận biên tối thiểu để sản xuất." },
+        { "term": "Hàng hóa thay thế", "definition": "Hai hàng hóa mà khi giá hàng này tăng sẽ làm tăng cầu đối với hàng kia." },
+        { "term": "Hàng hóa bổ sung", "definition": "Hai hàng hóa thường tiêu dùng cùng nhau, giá hàng này tăng làm giảm cầu hàng kia." }
+      ],
+      "reviewQuestions": [
+        "Phân tích sự thay đổi của giá và sản lượng cân bằng thị trường xe máy điện khi giá pin lithium giảm mạnh đồng thời giá xăng tăng cao.",
+        "Trình bày cơ chế phân chia gánh nặng thuế giữa người mua và người bán; thuế đánh vào bên bán có đồng nghĩa người bán chịu 100% thuế không?",
+        "Đánh giá ưu và nhược điểm của chính sách tiền lương tối thiểu đối với thị trường lao động phổ thông."
+      ],
+      "references": [
+        "N. Gregory Mankiw, Principles of Microeconomics, Cengage Learning.",
+        "Robert S. Pindyck và Daniel L. Rubinfeld, Microeconomics, Pearson."
+      ]
+    },
+    {
+      "chapterId": 3,
+      "title": "Chương 3: Độ co giãn của Cung và Cầu",
+      "syllabusScope": "Độ co giãn của cầu theo giá, co giãn theo thu nhập, co giãn chéo, độ co giãn của cung và ứng dụng vào quyết định định giá, doanh thu.",
+      "learningObjectives": [
+        "Tính toán chính xác hệ số co giãn điểm và co giãn khoảng (phương pháp trung điểm) của cung và cầu.",
+        "Vận dụng mối quan hệ giữa độ co giãn của cầu theo giá và tổng doanh thu (TR) để hoạch định chiến lược giá.",
+        "Phân loại hàng hóa dựa trên hệ số co giãn theo thu nhập (EI) và co giãn chéo (EXY)."
+      ],
+      "sections": [
+        {
+          "heading": "3.1. Độ co giãn của cầu theo giá (Price Elasticity of Demand)",
+          "content": "Độ co giãn của cầu theo giá (Ed) đo lường mức độ phản ứng theo phần trăm của lượng cầu khi giá thay đổi 1%: Ed = (% thay đổi Q) / (% thay đổi P). Vì giá và lượng cầu biến thiên ngược chiều, Ed thường mang dấu âm và người ta xét trị tuyệt đối |Ed|. Cầu co giãn nhiều khi |Ed| > 1, co giãn đơn vị khi |Ed| = 1, co giãn ít khi |Ed| < 1, hoàn toàn không co giãn khi Ed = 0 và co giãn hoàn toàn khi |Ed| tiến tới vô cùng. Các nhân tố chi phối gồm: mức độ sẵn có của hàng thay thế, tính thiết yếu hay xa xỉ, tỷ trọng chi tiêu trong ngân sách và khoảng thời gian điều chỉnh."
+        },
+        {
+          "heading": "3.2. Mối quan hệ giữa Độ co giãn và Tổng doanh thu (TR = P x Q)",
+          "content": "Đây là ứng dụng cốt lõi cho nhà quản trị kinh doanh. Khi cầu co giãn nhiều (|Ed| > 1), giảm giá sẽ làm lượng bán tăng mạnh hơn tỷ lệ giảm giá nên tổng doanh thu tăng. Ngược lại, khi cầu co giãn ít (|Ed| < 1), tăng giá sẽ làm tổng doanh thu tăng vì lượng cầu giảm không đáng kể. Tổng doanh thu đạt giá trị cực đại đúng tại điểm có độ co giãn đơn vị |Ed| = 1."
+        },
+        {
+          "heading": "3.3. Độ co giãn theo thu nhập (EI) và Độ co giãn chéo (EXY)",
+          "content": "Hệ số co giãn theo thu nhập EI = (% thay đổi Q) / (% thay đổi I) giúp phân biệt: hàng hóa thứ cấp (EI < 0), hàng hóa thiết yếu (0 < EI < 1) và hàng hóa xa xỉ (EI > 1). Hệ số co giãn chéo EXY = (% thay đổi Qx) / (% thay đổi Py) cho biết quan hệ giữa hai hàng hóa: hàng thay thế khi EXY > 0, hàng bổ sung khi EXY < 0 và hàng độc lập khi EXY = 0."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Đo lường |Ed|", "detail": "Tính tỷ lệ biến động lượng cầu trên tỷ lệ biến động giá" },
+        { "step": "2. Phân loại cầu", "detail": "Co giãn nhiều (>1), đơn vị (=1) hay co giãn ít (<1)" },
+        { "step": "3. Quyết định giá", "detail": "Tăng giá nếu |Ed| < 1; Giảm giá khuyến mãi nếu |Ed| > 1" },
+        { "step": "4. Đánh giá thuế", "detail": "Bên nào có độ co giãn ít hơn sẽ chịu phần lớn gánh nặng thuế" }
+      ],
+      "comparisonTable": {
+        "title": "Quy tắc ra quyết định giá theo Độ co giãn của cầu",
+        "headers": ["Trường hợp", "Đặc điểm cầu", "Nếu doanh nghiệp TĂNG giá", "Nếu doanh nghiệp GIẢM giá"],
+        "rows": [
+          ["|Ed| > 1", "Co giãn nhiều (nhiều hàng thay thế)", "Tổng doanh thu GIẢM", "Tổng doanh thu TĂNG"],
+          ["|Ed| = 1", "Co giãn đơn vị", "Tổng doanh thu KHÔNG ĐỔI (cực đại)", "Tổng doanh thu KHÔNG ĐỔI (cực đại)"],
+          ["|Ed| < 1", "Co giãn ít (hàng thiết yếu)", "Tổng doanh thu TĂNG", "Tổng doanh thu GIẢM"]
+        ]
+      },
+      "caseExample": "Một tuyến xe buýt liên tỉnh có giá vé 100.000 đồng bán được 2.000 vé/ngày (doanh thu 200 triệu đồng). Khi tăng giá lên 110.000 đồng (+10%), lượng vé giảm xuống 1.900 vé (-5%). Hệ số co giãn |Ed| = 5% / 10% = 0,5 < 1 (cầu co giãn ít). Doanh thu mới đạt 110.000 x 1.900 = 209 triệu đồng (tăng 9 triệu đồng/ngày), chứng minh quy luật tăng giá làm tăng doanh thu khi cầu kém co giãn.",
+      "commonMisconceptions": [
+        { "misconception": "Độ co giãn của cầu theo giá chính là độ dốc của đường cầu.", "clarification": "Sai. Trên đường cầu tuyến tính, độ dốc là hằng số nhưng độ co giãn thay đổi dọc theo đường cầu: rất lớn ở mức giá cao và nhỏ dần ở mức giá thấp." },
+        { "misconception": "Được mùa nông sản luôn làm tăng thu nhập của nông dân.", "clarification": "Sai. Vì cầu nông sản thiết yếu thường co giãn ít (|Ed| < 1), khi được mùa cung tăng mạnh làm giá giảm sâu hơn tỷ lệ tăng sản lượng, khiến tổng doanh thu của nông dân có thể giảm." }
+      ],
+      "glossary": [
+        { "term": "Co giãn trung điểm", "definition": "Phương pháp tính độ co giãn lấy trung bình cộng của giá trị đầu và cuối làm mẫu số để kết quả không phụ thuộc chiều biến động." },
+        { "term": "Cầu hoàn toàn không co giãn", "definition": "Trường hợp lượng cầu giữ nguyên bất chấp mọi mức giá (đường cầu thẳng đứng, Ed = 0)." },
+        { "term": "Phân bổ gánh nặng thuế", "definition": "Tỷ lệ chịu thuế giữa người mua và người bán phụ thuộc vào tương quan độ co giãn cung và cầu." }
+      ],
+      "reviewQuestions": [
+        "Giải thích nghịch lý 'được mùa mất giá' trong nông nghiệp bằng công cụ độ co giãn của cầu theo giá.",
+        "Tại sao cầu đối với xăng dầu lại co giãn ít trong ngắn hạn nhưng co giãn nhiều hơn trong dài hạn?",
+        "Phân tích ứng dụng của hệ số co giãn chéo trong việc xác định đối thủ cạnh tranh trực tiếp của doanh nghiệp."
+      ],
+      "references": [
+        "N. Gregory Mankiw, Principles of Microeconomics, Cengage Learning.",
+        "Giáo trình Kinh tế vi mô, Trường Đại học Kinh tế TP. Hồ Chí Minh."
+      ]
+    },
+    {
+      "chapterId": 4,
+      "title": "Chương 4: Lý thuyết Hành vi Người tiêu dùng",
+      "syllabusScope": "Lợi ích (Utility), quy luật lợi ích cận biên giảm dần, đường bàng quan (Indifference Curve), đường ngân sách và điểm tối ưu tiêu dùng.",
+      "learningObjectives": [
+        "Trình bày quy luật lợi ích cận biên giảm dần và phân biệt tổng lợi ích (TU) với lợi ích cận biên (MU).",
+        "Xây dựng đường ngân sách và đường bàng quan, hiểu rõ tỷ lệ thay thế cận biên (MRS).",
+        "Giải bài toán tối đa hóa lợi ích tiêu dùng trong giới hạn ngân sách và phân tích hiệu ứng thay thế, hiệu ứng thu nhập."
+      ],
+      "sections": [
+        {
+          "heading": "4.1. Thuyết lợi ích đo được và Quy luật lợi ích cận biên giảm dần",
+          "content": "Lợi ích (Utility) là mức độ thỏa mãn mà người tiêu dùng nhận được từ việc tiêu dùng hàng hóa, dịch vụ. Tổng lợi ích (TU) là tổng mức thỏa mãn từ toàn bộ số lượng tiêu dùng; Lợi ích cận biên (MU = delta TU / delta Q) là phần lợi ích tăng thêm khi tiêu dùng thêm một đơn vị hàng hóa. Quy luật lợi ích cận biên giảm dần khẳng định rằng khi tiêu dùng liên tiếp thêm các đơn vị của cùng một hàng hóa trong khoảng thời gian ngắn, lợi ích cận biên của mỗi đơn vị tăng thêm sẽ giảm dần (từ đó giải thích vì sao đường cầu dốc xuống)."
+        },
+        {
+          "heading": "4.2. Đường bàng quan và Đường ngân sách",
+          "content": "Đường bàng quan (IC) tập hợp tất cả các giỏ hàng hóa mang lại cùng một mức độ thỏa mãn cho người tiêu dùng. Đường bàng quan điển hình có độ dốc âm, không cắt nhau, càng xa gốc tọa độ biểu thị mức thỏa mãn càng cao và lồi về phía gốc tọa độ do tỷ lệ thay thế cận biên (MRSxy = MUx / MUy) giảm dần. Đường ngân sách (I = Px.X + Py.Y) thể hiện giới hạn các giỏ hàng tối đa người tiêu dùng có thể mua với thu nhập I và giá hàng hóa cho trước; độ dốc của đường ngân sách là -Px / Py."
+        },
+        {
+          "heading": "4.3. Nguyên tắc tối đa hóa lợi ích và Hiệu ứng giá",
+          "content": "Người tiêu dùng tối đa hóa lợi ích tại tiếp điểm giữa đường ngân sách và đường bàng quan cao nhất có thể đạt được. Điều kiện toán học của điểm tối ưu là: MRSxy = Px / Py hay MUx / Px = MUy / Py kết hợp ràng buộc Px.X + Py.Y = I. Nói cách khác, đồng chi tiêu cuối cùng cho mỗi loại hàng hóa phải mang lại lợi ích cận biên bằng nhau. Khi giá một hàng hóa thay đổi, tác động lên lượng cầu được tách thành hiệu ứng thay thế (luôn ngược chiều giá) và hiệu ứng thu nhập (cùng hoặc ngược chiều tùy hàng thông thường hay thứ cấp)."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Xác định ngân sách", "detail": "Lập phương trình đường ngân sách I = Px.X + Py.Y" },
+        { "step": "2. Phân tích sở thích", "detail": "Tính lợi ích cận biên MUx, MUy và tỷ lệ MRS" },
+        { "step": "3. Lập điều kiện cân bằng", "detail": "Giải hệ MUx/Px = MUy/Py và ràng buộc ngân sách" },
+        { "step": "4. Hình thành đường cầu", "detail": "Thay đổi Px để suy ra đường cầu cá nhân" }
+      ],
+      "comparisonTable": {
+        "title": "So sánh Hiệu ứng thay thế và Hiệu ứng thu nhập khi giá hàng X giảm",
+        "headers": ["Loại hàng hóa", "Hiệu ứng thay thế", "Hiệu ứng thu nhập", "Tác động tổng hợp lên lượng cầu X"],
+        "rows": [
+          ["Hàng hóa thông thường", "Tăng mua X", "Tăng mua X", "Lượng cầu X TĂNG mạnh"],
+          ["Hàng hóa thứ cấp thông thường", "Tăng mua X", "Giảm mua X (nhỏ hơn thay thế)", "Lượng cầu X TĂNG"],
+          ["Hàng hóa Giffen (hiếm gặp)", "Tăng mua X", "Giảm mua X (lấn át thay thế)", "Lượng cầu X GIẢM (đường cầu dốc lên)"]
+        ]
+      },
+      "caseExample": "Với ngân sách 200.000 đồng dành cho cà phê (Px = 25.000đ) và bánh ngọt (Py = 50.000đ). Nếu tại giỏ hàng hiện tại MUx = 50 và MUy = 80, ta có MUx/Px = 50/25 = 2,0 lớn hơn MUy/Py = 80/50 = 1,6. Mỗi nghìn đồng chi cho cà phê đem lại nhiều lợi ích hơn bánh ngọt, nên người tiêu dùng sẽ tăng mua cà phê và giảm mua bánh ngọt cho đến khi tỷ số lợi ích biên trên giá của hai mặt hàng cân bằng nhau.",
+      "commonMisconceptions": [
+        { "misconception": "Tối đa hóa lợi ích đạt được khi MUx = MUy.", "clarification": "Sai, trừ khi hai hàng hóa có mức giá bằng nhau (Px = Py). Điều kiện đúng là lợi ích cận biên trên mỗi ĐƠN VỊ TIỀN phải bằng nhau: MUx/Px = MUy/Py." },
+        { "misconception": "Khi lợi ích cận biên MU giảm thì tổng lợi ích TU cũng giảm.", "clarification": "Sai. Chừng nào MU > 0 thì TU vẫn tiếp tục tăng (với tốc độ chậm dần). TU chỉ bắt đầu giảm khi MU < 0." }
+      ],
+      "glossary": [
+        { "term": "Đường bàng quan (IC)", "definition": "Tập hợp các tổ hợp tiêu dùng đem lại mức thỏa mãn như nhau." },
+        { "term": "Tỷ lệ thay thế cận biên (MRS)", "definition": "Số đơn vị hàng Y người tiêu dùng sẵn sàng đánh đổi để có thêm 1 đơn vị hàng X mà tổng lợi ích không đổi." },
+        { "term": "Hàng hóa Giffen", "definition": "Loại hàng thứ cấp đặc biệt có hiệu ứng thu nhập mạnh hơn hiệu ứng thay thế khiến lượng cầu tăng khi giá tăng." }
+      ],
+      "reviewQuestions": [
+        "Giải thích nghịch lý 'nước và kim cương' của Adam Smith bằng khái niệm tổng lợi ích và lợi ích cận biên.",
+        "Chứng minh tại sao hai đường bàng quan của cùng một người tiêu dùng không bao giờ cắt nhau.",
+        "Trình bày sự dịch chuyển hoặc xoay của đường ngân sách khi thu nhập tăng 20% so với khi giá hàng X giảm 20%."
+      ],
+      "references": [
+        "Robert S. Pindyck và Daniel L. Rubinfeld, Microeconomics, Pearson.",
+        "Hal R. Varian, Intermediate Microeconomics, W. W. Norton."
+      ]
+    },
+    {
+      "chapterId": 5,
+      "title": "Chương 5: Lý thuyết Sản xuất và Chi phí",
+      "syllabusScope": "Hàm sản xuất ngắn hạn và dài hạn, quy luật năng suất cận biên giảm dần, các loại chi phí ngắn hạn (FC, VC, TC, MC, ATC, AVC) và chi phí dài hạn (LAC).",
+      "learningObjectives": [
+        "Phân biệt sản xuất trong ngắn hạn (có ít nhất một đầu vào cố định) và dài hạn (mọi đầu vào đều biến đổi).",
+        "Tính toán và diễn giải mối quan hệ hình học giữa đường MC, ATC, AVC và AFC.",
+        "Giải thích tính kinh tế theo quy mô (Economies of Scale) và điểm kết hợp đầu vào tối thiểu hóa chi phí."
+      ],
+      "sections": [
+        {
+          "heading": "5.1. Hàm sản xuất và Quy luật năng suất cận biên giảm dần",
+          "content": "Hàm sản xuất Q = f(K, L) mô tả mức sản lượng tối đa doanh nghiệp tạo ra từ các kết hợp vốn (K) và lao động (L) với trình độ công nghệ cho trước. Trong ngắn hạn (K cố định), khi doanh nghiệp liên tục bổ sung thêm lao động vào lượng máy móc cố định, năng suất cận biên của lao động (MPL = delta Q / delta L) ban đầu có thể tăng nhờ chuyên môn hóa nhưng sau một ngưỡng nhất định sẽ giảm dần. Trong dài hạn, đường đồng lượng (Isoquant) và đường đồng phí (Isocost) xác định tổ hợp đầu vào tối thiểu hóa chi phí khi MPL / w = MPK / r."
+        },
+        {
+          "heading": "5.2. Hệ thống các đường chi phí ngắn hạn",
+          "content": "Tổng chi phí TC = FC + VC, trong đó FC là chi phí cố định (không thay đổi theo sản lượng như tiền thuê nhà xưởng) và VC là chi phí biến đổi (tăng theo sản lượng như nguyên liệu, điện năng sản xuất). Chia cho sản lượng Q ta có: ATC = AFC + AVC. Chi phí cận biên MC = delta TC / delta Q = delta VC / delta Q. Quy luật hình học then chốt: đường MC luôn cắt đường AVC và đường ATC tại chính điểm cực tiểu của mỗi đường đó; khi MC < ATC thì ATC đang giảm, khi MC > ATC thì ATC đang tăng."
+        },
+        {
+          "heading": "5.3. Chi phí dài hạn và Lợi thế kinh tế theo quy mô",
+          "content": "Đường tổng chi phí bình quân dài hạn (LAC) là đường bao phía dưới của tập hợp tất cả các đường chi phí bình quân ngắn hạn (SAC). Khi sản lượng tăng mà LAC giảm, doanh nghiệp đạt tính kinh tế theo quy mô (nhờ chuyên môn hóa sâu, mua nguyên liệu số lượng lớn, công nghệ hiện đại). Khi LAC tăng theo sản lượng, doanh nghiệp gặp tính phi kinh tế theo quy mô (do bộ máy cồng kềnh, khó kiểm soát và điều phối)."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Đầu vào K và L", "detail": "Hàm sản xuất chuyển hóa nguồn lực thành sản lượng Q" },
+        { "step": "2. Năng suất cận biên", "detail": "MP tăng ban đầu rồi giảm dần trong ngắn hạn" },
+        { "step": "3. Chi phí cận biên MC", "detail": "Nghịch đảo của MP: MC giảm rồi tăng tạo hình chữ U" },
+        { "step": "4. Quy mô dài hạn LAC", "detail": "Lựa chọn quy mô nhà máy có chi phí đơn vị thấp nhất" }
+      ],
+      "comparisonTable": {
+        "title": "Hệ thống các chỉ tiêu chi phí ngắn hạn cốt lõi",
+        "headers": ["Chỉ tiêu", "Công thức", "Xu hướng khi sản lượng Q tăng"],
+        "rows": [
+          ["Chi phí cố định bình quân (AFC)", "AFC = FC / Q", "Giảm liên tục tiến dần về 0 nhưng không bao giờ bằng 0"],
+          ["Chi phí biến đổi bình quân (AVC)", "AVC = VC / Q", "Có dạng chữ U, đạt cực tiểu khi giao với MC"],
+          ["Tổng chi phí bình quân (ATC)", "ATC = TC / Q = AFC + AVC", "Có dạng chữ U, nằm trên AVC và tiến gần AVC khi Q lớn"],
+          ["Chi phí cận biên (MC)", "MC = d(TC) / dQ", "Giảm nhanh rồi tăng mạnh, cắt AVC và ATC tại điểm cực tiểu"]
+        ]
+      },
+      "caseExample": "Một xưởng may có hàm tổng chi phí ngắn hạn TC = 100 + 20Q + Q^2 (triệu đồng). Từ đây suy ra: FC = 100, VC = 20Q + Q^2, MC = 20 + 2Q, AVC = 20 + Q, và ATC = 100/Q + 20 + Q. Xưởng đạt tổng chi phí bình quân thấp nhất khi MC = ATC, giải ra 20 + 2Q = 100/Q + 20 + Q suy ra Q^2 = 100 hay Q = 10 đơn vị sản lượng (với ATC min = 40 triệu đồng).",
+      "commonMisconceptions": [
+        { "misconception": "Chi phí chìm (Sunk Cost) cần được tính vào quyết định sản xuất tiếp hay dừng lại.", "clarification": "Sai. Chi phí chìm là khoản đã chi và không thể thu hồi dù ra quyết định nào; doanh nghiệp duy lý chỉ dựa vào chi phí cận biên và lợi ích cận biên tương lai." },
+        { "misconception": "Điểm cực tiểu của AVC và ATC xảy ra tại cùng một mức sản lượng.", "clarification": "Sai. Điểm cực tiểu của ATC luôn nằm ở mức sản lượng LỚN HƠN điểm cực tiểu của AVC vì AFC vẫn tiếp tục kéo ATC xuống thêm một đoạn." }
+      ],
+      "glossary": [
+        { "term": "Chi phí kinh tế", "definition": "Tổng chi phí kế toán (chi phí hiện) cộng với chi phí cơ hội của nguồn lực tự có (chi phí ẩn)." },
+        { "term": "Đường đồng lượng (Isoquant)", "definition": "Tập hợp các tổ hợp vốn và lao động cùng tạo ra một mức sản lượng như nhau." },
+        { "term": "Tính kinh tế theo quy mô", "definition": "Đặc tính chi phí bình quân dài hạn giảm khi doanh nghiệp mở rộng quy mô sản lượng." }
+      ],
+      "reviewQuestions": [
+        "Chứng minh mối quan hệ giữa năng suất cận biên (MPL) và chi phí cận biên (MC) trong ngắn hạn.",
+        "Phân tích tại sao lợi nhuận kế toán dương không đồng nghĩa với việc doanh nghiệp đang có lợi nhuận kinh tế dương.",
+        "Nêu các nguyên nhân thực tế dẫn đến tính phi kinh tế theo quy mô ở các tập đoàn quá lớn."
+      ],
+      "references": [
+        "N. Gregory Mankiw, Principles of Microeconomics, Cengage Learning.",
+        "Giáo trình Kinh tế học vi mô, Trường Đại học Kinh tế Quốc dân."
+      ]
+    },
+    {
+      "chapterId": 6,
+      "title": "Chương 6: Thị trường Cạnh tranh hoàn hảo",
+      "syllabusScope": "Đặc điểm cấu trúc thị trường cạnh tranh hoàn hảo, nguyên tắc tối đa hóa lợi nhuận P = MC, điểm hòa vốn, điểm đóng cửa và cân bằng dài hạn.",
+      "learningObjectives": [
+        "Nhận diện 4 đặc điểm cơ bản của thị trường cạnh tranh hoàn hảo và lý do doanh nghiệp là người chấp nhận giá.",
+        "Xác định sản lượng tối ưu, lợi nhuận, điểm hòa vốn và điểm đóng cửa trong ngắn hạn.",
+        "Phân tích cơ chế gia nhập và rút lui khỏi ngành đưa lợi nhuận kinh tế về 0 trong dài hạn."
+      ],
+      "sections": [
+        {
+          "heading": "6.1. Đặc điểm và Đường cầu của doanh nghiệp cạnh tranh hoàn hảo",
+          "content": "Thị trường cạnh tranh hoàn hảo hội tụ 4 điều kiện: có rất nhiều người mua và người bán quy mô nhỏ, sản phẩm hoàn toàn đồng nhất, thông tin thị trường minh bạch hoàn hảo, và không có rào cản gia nhập hay rút lui khỏi ngành. Vì không cá nhân nào đủ sức ảnh hưởng đến giá chung, doanh nghiệp là người chấp nhận giá (Price Taker); đường cầu đối với riêng doanh nghiệp là đường thẳng nằm ngang tại mức giá thị trường P, đồng thời P = AR = MR."
+        },
+        {
+          "heading": "6.2. Tối đa hóa lợi nhuận và Quyết định đóng cửa trong ngắn hạn",
+          "content": "Doanh nghiệp tối đa hóa lợi nhuận tại mức sản lượng Q* thỏa mãn MR = MC (tức P = MC với MC đang dốc lên). Nếu P > ATC min, doanh nghiệp có lợi nhuận kinh tế dương. Nếu P = ATC min, doanh nghiệp hòa vốn kinh tế (lợi nhuận kinh tế bằng 0). Nếu AVC min < P < ATC min, doanh nghiệp chịu lỗ nhưng vẫn NÊN tiếp tục sản xuất trong ngắn hạn vì doanh thu đủ bù chi phí biến đổi và góp phần trang trải một phần chi phí cố định. Nếu P < AVC min, doanh nghiệp phải tạm đóng cửa (Q = 0) để giới hạn mức lỗ đúng bằng FC. Do đó, đường cung ngắn hạn của doanh nghiệp chính là nhánh đường MC nằm phía trên điểm AVC min."
+        },
+        {
+          "heading": "6.3. Cân bằng dài hạn và Hiệu quả phân bổ",
+          "content": "Trong dài hạn, khi các doanh nghiệp đang có lợi nhuận kinh tế dương (P > LAC min), doanh nghiệp mới sẽ tự do gia nhập ngành làm tăng cung thị trường và kéo giá giảm xuống cho tới khi P = LAC min. Tại trạng thái cân bằng dài hạn, mọi doanh nghiệp sản xuất ở quy mô hiệu quả nhất (P = MC = LAC min), lợi nhuận kinh tế bằng 0 (vẫn có lợi nhuận kế toán bình thường đủ bù chi phí cơ hội) và tổng thặng dư xã hội đạt cực đại."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Nhận giá thị trường P", "detail": "Thị trường xác định Pe; doanh nghiệp có P = MR" },
+        { "step": "2. Chọn sản lượng P = MC", "detail": "Xác định mức Q* tối đa hóa lợi nhuận hoặc tối thiểu hóa lỗ" },
+        { "step": "3. Kiểm tra ngưỡng AVC min", "detail": "Tiếp tục sản xuất nếu P >= AVC min; đóng cửa nếu P < AVC min" },
+        { "step": "4. Điều chỉnh dài hạn", "detail": "Gia nhập/rút lui ngành đưa thị trường về P = LAC min" }
+      ],
+      "comparisonTable": {
+        "title": "Các ngưỡng ra quyết định ngắn hạn của doanh nghiệp cạnh tranh hoàn hảo",
+        "headers": ["Mối quan hệ giữa Giá P và Chi phí", "Trạng thái lợi nhuận kinh tế", "Quyết định ngắn hạn tối ưu"],
+        "rows": [
+          ["P > ATC min", "Có lãi (Lợi nhuận > 0)", "Sản xuất tại Q* có P = MC"],
+          ["P = ATC min (Điểm hòa vốn)", "Hòa vốn kinh tế (Lợi nhuận = 0)", "Tiếp tục sản xuất tại Q* (vẫn thu lợi nhuận kế toán bình thường)"],
+          ["AVC min <= P < ATC min", "Lỗ nhưng nhỏ hơn FC", "Tiếp tục sản xuất để giảm thiểu mức lỗ"],
+          ["P < AVC min (Dưới điểm đóng cửa)", "Lỗ lớn hơn FC nếu sản xuất", "Tạm đóng cửa sản xuất (Q = 0), chấp nhận lỗ đúng bằng FC"]
+        ]
+      },
+      "caseExample": "Một hợp tác xã trồng thanh long bán sản phẩm trên thị trường cạnh tranh hoàn hảo với giá 15.000đ/kg. Biết hàm tổng chi phí TC = 50 + 5Q + 0,5Q^2 (triệu đồng, Q tính bằng tấn). Ta có MC = 5 + Q. Đặt P = MC suy ra 15 = 5 + Q hay Q = 10 tấn. Tại Q = 10, AVC = 5 + 0,5(10) = 10 < 15 nên tiếp tục sản xuất. Tổng doanh thu TR = 150 triệu, TC = 50 + 50 + 50 = 150 triệu, hợp tác xã đạt đúng điểm hòa vốn kinh tế.",
+      "commonMisconceptions": [
+        { "misconception": "Lợi nhuận kinh tế bằng 0 trong dài hạn nghĩa là doanh nghiệp không kiếm được đồng tiền nào và sẽ phá sản.", "clarification": "Sai. Lợi nhuận kinh tế bằng 0 có nghĩa doanh thu vừa đủ bù đắp mọi chi phí kế toán LẪN chi phí cơ hội của chủ sở hữu (tức lợi nhuận kế toán vẫn dương ở mức trung bình thị trường)." },
+        { "misconception": "Doanh nghiệp cứ bị lỗ là phải đóng cửa ngay lập tức.", "clarification": "Sai. Trong ngắn hạn chi phí cố định đã bỏ ra không thu hồi được, nên chừng nào giá bán còn cao hơn AVC min thì sản xuất vẫn ít lỗ hơn đóng cửa." }
+      ],
+      "glossary": [
+        { "term": "Người chấp nhận giá (Price Taker)", "definition": "Doanh nghiệp nhỏ bé so với quy mô thị trường, buộc phải bán theo giá chung." },
+        { "term": "Điểm đóng cửa (Shutdown Point)", "definition": "Mức giá bằng chi phí biến đổi bình quân tối thiểu (P = AVC min)." },
+        { "term": "Điểm hòa vốn (Break-even Point)", "definition": "Mức giá bằng tổng chi phí bình quân tối thiểu (P = ATC min)." }
+      ],
+      "reviewQuestions": [
+        "Chứng minh tại sao đường cung ngắn hạn của doanh nghiệp cạnh tranh hoàn hảo chỉ bắt đầu từ điểm cực tiểu của đường AVC.",
+        "Mô tả chuỗi phản ứng điều chỉnh của một ngành cạnh tranh hoàn hảo từ ngắn hạn sang dài hạn khi cầu thị trường đột ngột tăng mạnh.",
+        "Tại sao thị trường cạnh tranh hoàn hảo được coi là chuẩn mực về hiệu quả phân bổ nguồn lực xã hội?"
+      ],
+      "references": [
+        "N. Gregory Mankiw, Principles of Microeconomics, Cengage Learning.",
+        "Robert S. Pindyck và Daniel L. Rubinfeld, Microeconomics, Pearson."
+      ]
+    },
+    {
+      "chapterId": 7,
+      "title": "Chương 7: Thị trường Độc quyền thuần túy",
+      "syllabusScope": "Nguyên nhân hình thành độc quyền, nguyên tắc tối đa hóa lợi nhuận MR = MC, sức mạnh độc quyền (chỉ số Lerner), phân biệt giá và tổn thất vô ích xã hội (DWL).",
+      "learningObjectives": [
+        "Giải thích các rào cản tạo nên độc quyền (tài nguyên, độc quyền tự nhiên, bằng sáng chế và quy định nhà nước).",
+        "Xác định giá bán, sản lượng tối đa hóa lợi nhuận và phần mất không xã hội (DWL) của nhà độc quyền.",
+        "Phân tích 3 cấp độ phân biệt giá và các công cụ điều tiết độc quyền của Nhà nước."
+      ],
+      "sections": [
+        {
+          "heading": "7.1. Nguyên nhân độc quyền và Đường doanh thu cận biên (MR)",
+          "content": "Độc quyền thuần túy (Monopoly) tồn tại khi chỉ có một người bán duy nhất cung cấp sản phẩm không có hàng thay thế gần và có rào cản gia nhập tuyệt đối. Các nguồn gốc chính gồm: sở hữu tài nguyên khan hiếm, bản quyền và bằng sáng chế, đặc quyền của chính phủ, và độc quyền tự nhiên (khi một doanh nghiệp duy nhất có thể cung ứng toàn thị trường với chi phí thấp hơn nhiều doanh nghiệp cộng lại do chi phí cố định hạ tầng khổng lồ như lưới điện, cấp nước). Khác với cạnh tranh hoàn hảo, để bán thêm một đơn vị sản lượng, nhà độc quyền phải hạ giá cho tất cả các đơn vị nên doanh thu cận biên luôn nhỏ hơn giá bán (MR < P); với đường cầu tuyến tính P = a - bQ thì MR = a - 2bQ (dốc gấp đôi đường cầu)."
+        },
+        {
+          "heading": "7.2. Tối đa hóa lợi nhuận và Tổn thất vô ích xã hội (DWL)",
+          "content": "Nhà độc quyền chọn sản lượng Qm sao cho MR = MC, sau đó gióng thẳng lên đường cầu để định mức giá bán Pm (luôn có Pm > MC). Nhà độc quyền không có đường cung riêng biệt vì lượng cung phụ thuộc vào hình dạng đường cầu. Mức độ sức mạnh độc quyền được đo bằng chỉ số Lerner: L = (P - MC) / P = -1 / Ed. Do bán giá cao hơn chi phí cận biên và cắt giảm sản lượng so với mức hiệu quả xã hội (Qm < Qc), độc quyền gây ra phần mất không xã hội (Deadweight Loss - DWL)."
+        },
+        {
+          "heading": "7.3. Chiến lược phân biệt giá và Điều tiết của Nhà nước",
+          "content": "Phân biệt giá là việc bán cùng một sản phẩm cho các đối tượng khách hàng khác nhau ở những mức giá khác nhau không xuất phát từ chênh lệch chi phí. Phân biệt giá cấp 1 (hoàn hảo) thu trọn toàn bộ thặng dư tiêu dùng và triệt tiêu DWL; cấp 2 định giá theo khối lượng mua hoặc bậc thang; cấp 3 chia thị trường theo độ co giãn cầu (ví dụ giá vé sinh viên thấp hơn khách phổ thông). Chính phủ điều tiết độc quyền bằng luật chống độc quyền, áp giá trần tại P = MC hoặc P = ATC, đánh thuế lợi nhuận hoặc sở hữu nhà nước."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Xác định đường cầu và MR", "detail": "Từ P = a - bQ suy ra MR = a - 2bQ nằm dưới đường cầu" },
+        { "step": "2. Chọn sản lượng MR = MC", "detail": "Tìm sản lượng tối ưu Qm tại giao điểm MR và MC" },
+        { "step": "3. Định giá trên đường cầu", "detail": "Thay Qm vào hàm cầu để lấy giá bán Pm > MC" },
+        { "step": "4. Đánh giá phúc lợi DWL", "detail": "Đo tổn thất xã hội và đề xuất điều tiết P = MC hoặc ATC" }
+      ],
+      "comparisonTable": {
+        "title": "So sánh Cạnh tranh hoàn hảo và Độc quyền thuần túy",
+        "headers": ["Tiêu chí", "Cạnh tranh hoàn hảo", "Độc quyền thuần túy"],
+        "rows": [
+          ["Số lượng người bán", "Rất nhiều doanh nghiệp nhỏ", "Chỉ 1 doanh nghiệp duy nhất"],
+          ["Quan hệ giữa P và MR", "P = MR = AR", "P > MR (MR dốc gấp đôi đường cầu tuyến tính)"],
+          ["Quan hệ giữa P và MC", "P = MC (hiệu quả phân bổ)", "P > MC (tạo sức mạnh thị trường và DWL)"],
+          ["Lợi nhuận dài hạn", "Lợi nhuận kinh tế bằng 0", "Có thể duy trì lợi nhuận kinh tế dương lâu dài"]
+        ]
+      },
+      "caseExample": "Một công ty dược phẩm giữ bằng sáng chế thuốc đặc trị đối mặt đường cầu P = 200 - 2Q và chi phí cận biên không đổi MC = 40. Doanh thu cận biên là MR = 200 - 4Q. Tối đa hóa lợi nhuận tại MR = MC suy ra 200 - 4Q = 40 hay Qm = 40 đơn vị, giá bán Pm = 200 - 2(40) = 120. Nếu thị trường cạnh tranh hoàn hảo (P = MC = 40), sản lượng sẽ là Qc = 80. Phần tổn thất vô ích xã hội DWL = 0,5 x (120 - 40) x (80 - 40) = 1.600 đơn vị tiền tệ.",
+      "commonMisconceptions": [
+        { "misconception": "Nhà độc quyền luôn đạt lợi nhuận dương trong mọi tình huống.", "clarification": "Sai. Nếu đường cầu nằm hoàn toàn dưới đường ATC tại mọi mức sản lượng, nhà độc quyền vẫn có thể thua lỗ dù đã chọn điểm MR = MC tối ưu." },
+        { "misconception": "Nhà độc quyền luôn đặt giá càng cao càng tốt và bán ở phần cầu không co giãn.", "clarification": "Sai. Để tối đa hóa lợi nhuận (MC > 0 suy ra MR > 0), nhà độc quyền luôn hoạt động trên miền cầu CO GIÃN NHIỀU (|Ed| > 1)." }
+      ],
+      "glossary": [
+        { "term": "Độc quyền tự nhiên", "definition": "Trạng thái mà tính kinh tế theo quy mô lớn đến mức 1 doanh nghiệp sản xuất rẻ hơn từ 2 doanh nghiệp trở lên." },
+        { "term": "Chỉ số Lerner", "definition": "Thước đo sức mạnh thị trường L = (P - MC)/P, nằm trong khoảng từ 0 đến 1." },
+        { "term": "Tổn thất vô ích (DWL)", "definition": "Phần thặng dư xã hội bị mất đi do sản lượng thực tế thấp hơn mức tối ưu xã hội." }
+      ],
+      "reviewQuestions": [
+        "Tại sao nhà độc quyền thuần túy không bao giờ hoạt động ở miền cầu co giãn ít (|Ed| < 1) khi chi phí cận biên dương?",
+        "Phân tích 3 điều kiện bắt buộc để doanh nghiệp thực hiện thành công chiến lược phân biệt giá cấp 3.",
+        "Trình bày khó khăn của Nhà nước khi áp giá trần P = MC đối với một doanh nghiệp độc quyền tự nhiên (ví dụ ngành cấp nước hoặc điện lực)."
+      ],
+      "references": [
+        "N. Gregory Mankiw, Principles of Microeconomics, Cengage Learning.",
+        "Robert S. Pindyck và Daniel L. Rubinfeld, Microeconomics, Pearson."
+      ]
+    },
+    {
+      "chapterId": 8,
+      "title": "Chương 8: Cạnh tranh độc quyền và Độc quyền tập đoàn",
+      "syllabusScope": "Phân biệt sản phẩm trong cạnh tranh độc quyền, cân bằng dài hạn có công suất dư thừa, tương tác chiến lược trong độc quyền tập đoàn, mô hình Cournot và Lý thuyết trò chơi.",
+      "learningObjectives": [
+        "So sánh cạnh tranh độc quyền với cạnh tranh hoàn hảo về công suất dư thừa và phần chênh lệch giá trên chi phí biên.",
+        "Hiểu bản chất phụ thuộc lẫn nhau giữa các doanh nghiệp trong thị trường độc quyền tập đoàn (Oligopoly).",
+        "Vận dụng khái niệm Cân bằng Nash và Thế lưỡng nan của tù nhân để giải thích hành vi liên kết (Cartel) và cạnh tranh giá."
+      ],
+      "sections": [
+        {
+          "heading": "8.1. Thị trường Cạnh tranh độc quyền (Monopolistic Competition)",
+          "content": "Cạnh tranh độc quyền kết hợp đặc trưng của cạnh tranh và độc quyền: có nhiều doanh nghiệp, tự do gia nhập và rút lui khỏi ngành, nhưng mỗi doanh nghiệp bán một sản phẩm có sự khác biệt hóa (về thương hiệu, mẫu mã, vị trí, chất lượng dịch vụ - ví dụ quán cà phê, nhà hàng, thời trang). Trong dài hạn, sự gia nhập của đối thủ mới kéo đường cầu dịch chuyển sang trái cho tới khi tiếp xúc với đường ATC, lợi nhuận kinh tế về 0. Tuy nhiên, điểm tiếp xúc nằm bên trái điểm cực tiểu của ATC, tạo ra hai đặc trưng nổi bật: công suất dư thừa và định giá cao hơn chi phí cận biên (P > MC)."
+        },
+        {
+          "heading": "8.2. Thị trường Độc quyền tập đoàn (Oligopoly)",
+          "content": "Độc quyền tập đoàn là thị trường chỉ có một vài doanh nghiệp lớn chi phối phần lớn thị phần (như viễn thông, hàng không, nước giải khát, ô tô). Đặc trưng cốt lõi là sự phụ thuộc chiến lược lẫn nhau: quyết định về giá, sản lượng hay quảng cáo của một hãng sẽ ảnh hưởng trực tiếp tới lợi nhuận và phản ứng của các hãng còn lại. Trong mô hình đường cầu gãy khúc (Sweezy), giá cả thường có tính cứng nhắc vì đối thủ sẽ giảm giá theo khi ta giảm giá, nhưng không tăng giá theo khi ta tăng giá."
+        },
+        {
+          "heading": "8.3. Lý thuyết trò chơi và Cân bằng Nash",
+          "content": "Lý thuyết trò chơi phân tích các tình huống ra quyết định có tương tác chiến lược. Chiến lược thống trị (Dominant Strategy) là chiến lược tối ưu cho một người chơi bất kể đối thủ chọn phương án nào. Cân bằng Nash là trạng thái mà mỗi người chơi đã chọn chiến lược tốt nhất cho mình khi biết trước chiến lược của người kia, nên không ai có động lực đơn phương thay đổi. Mô hình Thế lưỡng nan của tù nhân (Prisoners' Dilemma) giải thích tại sao các thỏa thuận liên kết nâng giá (Cartel) thường thiếu bền vững: mỗi thành viên đều có động cơ gian lận sản xuất vượt hạn ngạch để thu lợi riêng, cuối cùng kéo lợi nhuận cả nhóm đi xuống."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Xác định cấu trúc ngành", "detail": "Nhiều hãng sản phẩm khác biệt hay vài hãng lớn chi phối?" },
+        { "step": "2. Xây dựng ma trận lợi ích", "detail": "Liệt kê chiến lược và mức lợi nhuận tương ứng của các bên" },
+        { "step": "3. Tìm cân bằng Nash", "detail": "Kiểm tra chiến lược thống trị và trạng thái ổn định" },
+        { "step": "4. Đánh giá hợp tác dài hạn", "detail": "Trò chơi lặp lại và cơ chế răn đe giúp duy trì hợp tác" }
+      ],
+      "comparisonTable": {
+        "title": "So sánh Cạnh tranh độc quyền và Độc quyền tập đoàn",
+        "headers": ["Tiêu chí", "Cạnh tranh độc quyền", "Độc quyền tập đoàn (Oligopoly)"],
+        "rows": [
+          ["Số lượng doanh nghiệp", "Nhiều doanh nghiệp quy mô vừa và nhỏ", "Một vài doanh nghiệp lớn chi phối thị phần"],
+          ["Rào cản gia nhập", "Thấp, tự do gia nhập và rút lui", "Cao (vốn lớn, quy mô, công nghệ, pháp lý)"],
+          ["Phụ thuộc chiến lược", "Thấp, hành động một hãng ít ảnh hưởng toàn ngành", "Rất cao, các hãng theo dõi và phản ứng trực tiếp lẫn nhau"],
+          ["Ví dụ thực tiễn", "Chuỗi quán ăn, thương hiệu mỹ phẩm, sách báo", "Viễn thông di động, sản xuất máy bay thương mại, xăng dầu"]
+        ]
+      },
+      "caseExample": "Hai hãng hàng không cùng khai thác một đường bay trọng điểm phải quyết định giữa 'Giữ giá cao' và 'Khuyến mãi giảm giá'. Nếu cả hai giữ giá cao, mỗi hãng lãi 100 tỷ đồng. Nếu cả hai giảm giá, mỗi hãng chỉ lãi 60 tỷ đồng. Nếu một hãng giảm giá còn hãng kia giữ giá cao, hãng giảm giá hút khách lãi 130 tỷ còn hãng kia chỉ lãi 30 tỷ. Chiến lược thống trị của cả hai là giảm giá, dẫn tới cân bằng Nash (60 tỷ, 60 tỷ) — thấp hơn mức hợp tác (100 tỷ, 100 tỷ), minh họa điển hình cho Thế lưỡng nan của tù nhân.",
+      "commonMisconceptions": [
+        { "misconception": "Quảng cáo trong cạnh tranh độc quyền hoàn toàn là lãng phí xã hội.", "clarification": "Không hoàn toàn. Ngoài việc thuyết phục cảm tính, quảng cáo cung cấp thông tin về giá cả, sản phẩm mới và đóng vai trò tín hiệu cam kết chất lượng của thương hiệu." },
+        { "misconception": "Cân bằng Nash luôn đem lại tổng lợi ích lớn nhất cho tất cả các người chơi.", "clarification": "Sai. Trong Thế lưỡng nan của tù nhân, cân bằng Nash mang lại kết cục kém hơn so với phương án cả hai cùng hợp tác." }
+      ],
+      "glossary": [
+        { "term": "Công suất dư thừa", "definition": "Tình trạng doanh nghiệp sản xuất ở mức sản lượng nhỏ hơn quy mô tối thiểu hóa chi phí bình quân ATC min." },
+        { "term": "Cân bằng Nash", "definition": "Tập hợp chiến lược mà không người chơi nào có thể cải thiện kết quả bằng cách đơn phương thay đổi lựa chọn." },
+        { "term": "Cartel", "definition": "Nhóm các doanh nghiệp độc quyền tập đoàn thỏa thuận cấu kết về sản lượng và giá bán như một nhà độc quyền chung." }
+      ],
+      "reviewQuestions": [
+        "Giải thích hai điểm khác biệt chính trong cân bằng dài hạn giữa thị trường cạnh tranh hoàn hảo và cạnh tranh độc quyền.",
+        "Vận dụng mô hình Thế lưỡng nan của tù nhân để giải thích cuộc chiến khuyến mãi giữa các sàn thương mại điện tử hoặc hãng gọi xe công nghệ.",
+        "Vai trò của thương hiệu và sự khác biệt hóa sản phẩm trong việc bảo vệ biên lợi nhuận của doanh nghiệp là gì?"
+      ],
+      "references": [
+        "N. Gregory Mankiw, Principles of Microeconomics, Cengage Learning.",
+        "Robert S. Pindyck và Daniel L. Rubinfeld, Microeconomics, Pearson."
+      ]
+    },
+    {
+      "chapterId": 9,
+      "title": "Chương 9: Thị trường Yếu tố sản xuất và Thất bại thị trường",
+      "syllabusScope": "Cầu lao động dựa trên giá trị sản phẩm cận biên (VMPL), ngoại tác tích cực và tiêu cực, hàng hóa công cộng, tài nguyên chung và thông tin bất đối xứng.",
+      "learningObjectives": [
+        "Giải thích nguyên tắc thuê lao động tối ưu của doanh nghiệp cạnh tranh (VMPL = w).",
+        "Phân tích 4 dạng thất bại thị trường chủ yếu: độc quyền, ngoại tác, hàng hóa công cộng và thông tin bất đối xứng.",
+        "Đề xuất các giải pháp khắc phục thất bại thị trường (thuế Pigou, định lý Coase, giấy phép phát thải, sàng lọc và phát tín hiệu)."
+      ],
+      "sections": [
+        {
+          "heading": "9.1. Thị trường Lao động và Giá trị sản phẩm cận biên",
+          "content": "Cầu đối với yếu tố sản xuất (như lao động, đất đai, vốn) là cầu thứ phát bắt nguồn từ cầu hàng hóa cuối cùng. Doanh nghiệp cạnh tranh quyết định số lượng lao động cần thuê sao cho giá trị sản phẩm cận biên của lao động bằng mức tiền lương thị trường: VMPL = P x MPL = w. Nếu VMPL > w, thuê thêm lao động làm tăng lợi nhuận; nếu VMPL < w, doanh nghiệp cần cắt giảm lao động. Đường cung lao động cá nhân có thể uốn cong về phía sau khi mức lương rất cao làm hiệu ứng thu nhập (muốn nghỉ ngơi nhiều hơn) lấn át hiệu ứng thay thế."
+        },
+        {
+          "heading": "9.2. Ngoại tác (Externalities) và Giải pháp nội hóa",
+          "content": "Ngoại tác phát sinh khi hoạt động sản xuất hoặc tiêu dùng của một chủ thể gây tác động không được đền bù tới phúc lợi của bên thứ ba ngoài giao dịch thị trường. Ngoại tác tiêu cực (như nhà máy xả thải ô nhiễm) khiến chi phí xã hội lớn hơn chi phí tư nhân, dẫn đến sản xuất quá mức tối ưu; giải pháp là đánh thuế Pigou bằng đúng chi phí ngoại tác biên, áp chuẩn mực kỹ thuật hoặc phát hành giấy phép xả thải có thể mua bán. Ngoại tác tích cực (như tiêm vắc-xin, giáo dục, nghiên cứu khoa học) khiến thị trường cung ứng ít hơn mức tối ưu, cần trợ cấp. Định lý Coase chỉ ra rằng nếu quyền sở hữu được phân định rõ ràng và chi phí giao dịch rất thấp, các bên tư nhân có thể tự thương lượng đạt mức hiệu quả."
+        },
+        {
+          "heading": "9.3. Hàng hóa công cộng và Thông tin bất đối xứng",
+          "content": "Hàng hóa công cộng thuần túy (như quốc phòng, ngọn hải đăng, đường phố không thu phí) có hai đặc tính: không có tính cạnh tranh trong tiêu dùng và không thể loại trừ người không trả tiền. Điều này dẫn tới vấn đề 'kẻ ăn không' (Free-rider problem), khiến khu vực tư nhân không có động lực cung cấp và đòi hỏi Nhà nước đứng ra tổ chức bằng nguồn thuế. Thông tin bất đối xứng xảy ra khi một bên nắm nhiều thông tin hơn bên kia, sinh ra Lựa chọn đối nghịch (Adverse Selection - trước khi ký hợp đồng, ví dụ thị trường xe cũ 'chợ chanh' của Akerlof) và Rủi ro đạo đức (Moral Hazard - sau khi ký hợp đồng, ví dụ người có bảo hiểm toàn diện trở nên bất cẩn hơn)."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Nhận diện thất bại", "detail": "Ngoại tác, hàng hóa công cộng hay thông tin bất đối xứng?" },
+        { "step": "2. Phân tích lệch chuẩn", "detail": "So sánh mức cân bằng thị trường với mức tối ưu xã hội" },
+        { "step": "3. Lựa chọn công cụ", "detail": "Thuế Pigou, trợ cấp, cung ứng công, tín hiệu hay bảo hành" },
+        { "step": "4. Kiểm soát chi phí", "detail": "Tránh thất bại của chính phủ khi chi phí điều tiết quá cao" }
+      ],
+      "comparisonTable": {
+        "title": "Phân loại 4 nhóm hàng hóa theo tính cạnh tranh và tính loại trừ",
+        "headers": ["Nhóm hàng hóa", "Tính loại trừ (Excludable)", "Tính cạnh tranh (Rival)", "Ví dụ điển hình"],
+        "rows": [
+          ["Hàng hóa tư nhân", "Có", "Có", "Quần áo, thực phẩm, điện thoại cá nhân"],
+          ["Hàng hóa công cộng thuần túy", "Không", "Không", "Quốc phòng, đèn đường, phòng chống dịch bệnh"],
+          ["Tài nguyên chung", "Không", "Có", "Nguồn cá ngoài đại dương, không khí sạch, bãi cỏ công cộng"],
+          ["Hàng hóa câu lạc bộ", "Có", "Không (khi chưa tắc nghẽn)", "Truyền hình cáp, phần mềm bản quyền, đường cao tốc thu phí"]
+        ]
+      },
+      "caseExample": "Trong thị trường bảo hiểm y tế tự nguyện, nếu công ty bảo hiểm không phân biệt được người có nguy cơ bệnh cao và thấp mà đặt một mức phí trung bình duy nhất, những người sức khỏe tốt sẽ cảm thấy phí quá đắt và rút lui, để lại chủ yếu nhóm rủi ro cao mua bảo hiểm (Lựa chọn đối nghịch). Sau khi đã mua bảo hiểm, một số người có thể ít chú trọng phòng bệnh hơn (Rủi ro đạo đức). Công ty khắc phục bằng cách yêu cầu khám sàng lọc, phân nhóm phí và áp dụng mức đồng chi trả (co-payment).",
+      "commonMisconceptions": [
+        { "misconception": "Mọi hàng hóa do Nhà nước cung cấp đều là hàng hóa công cộng theo nghĩa kinh tế học.", "clarification": "Sai. Bản chất hàng hóa công cộng nằm ở đặc tính không cạnh tranh và không thể loại trừ, không phụ thuộc đơn thuần vào chủ sở hữu." },
+        { "misconception": "Lựa chọn đối nghịch và Rủi ro đạo đức là cùng một khái niệm.", "clarification": "Sai. Lựa chọn đối nghịch phát sinh do thông tin bị che giấu TRƯỚC giao dịch; Rủi ro đạo đức phát sinh do hành vi khó giám sát SAU khi giao dịch đã xác lập." }
+      ],
+      "glossary": [
+        { "term": "Thuế Pigou", "definition": "Khoản thuế đánh vào hoạt động gây ngoại tác tiêu cực nhằm đưa chi phí tư nhân bằng chi phí xã hội." },
+        { "term": "Bi kịch của tài nguyên chung", "definition": "Hiện tượng tài nguyên chung bị khai thác quá mức cạn kiệt vì cá nhân chỉ tính chi phí riêng mà bỏ qua tác hại lên cộng đồng." },
+        { "term": "Kẻ ăn không (Free-rider)", "definition": "Người thụ hưởng lợi ích từ hàng hóa công cộng nhưng né tránh đóng góp chi phí." }
+      ],
+      "reviewQuestions": [
+        "Phân biệt Lựa chọn đối nghịch và Rủi ro đạo đức trong hoạt động cho vay tín dụng của ngân hàng thương mại.",
+        "Trình bày cơ chế vận hành của thị trường tín chỉ carbon trong việc kiểm soát ngoại tác tiêu cực về khí thải nhà kính.",
+        "Giải thích 'Bi kịch của tài nguyên chung' và nêu các biện pháp quản lý bền vững nguồn lợi thủy sản tự nhiên."
+      ],
+      "references": [
+        "N. Gregory Mankiw, Principles of Microeconomics, Cengage Learning.",
+        "Joseph E. Stiglitz, Economics of the Public Sector, W. W. Norton."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,459 @@
+{
+  "subjectId": "management-principles",
+  "subjectName": "Quản trị học",
+  "code": "MGT101",
+  "approvalNotice": "Khung đề cương 9 chương giữ nguyên theo cấu trúc gốc. Phần nội dung học thuật chi tiết, mô hình phân tích và ví dụ là tài liệu nghiên cứu bổ sung đang chờ giảng viên phê duyệt trước khi công nhận là giáo trình chính thức.",
+  "chapters": [
+    {
+      "chapterId": 1,
+      "title": "Chương 1: Đại cương về Quản trị và Nhà quản trị",
+      "syllabusScope": "Khái niệm tổ chức và quản trị, hiệu quả và hiệu suất, bốn chức năng quản trị, ba cấp bậc quản trị, ba nhóm vai trò của Mintzberg và ba kỹ năng của Robert Katz.",
+      "learningObjectives": [
+        "Giải thích bản chất quản trị là quá trình đạt mục tiêu tổ chức thông qua và cùng với con người một cách có hiệu suất và hiệu quả.",
+        "Phân biệt 3 cấp bậc quản trị (cấp cao, cấp trung, cấp cơ sở) và tỷ trọng kỹ năng của Robert Katz ở từng cấp.",
+        "Trình bày 10 vai trò của nhà quản trị theo Henry Mintzberg chia thành 3 nhóm."
+      ],
+      "sections": [
+        {
+          "heading": "1.1. Bản chất Quản trị, Hiệu suất và Hiệu quả",
+          "content": "Quản trị là tiến trình hoạch định, tổ chức, lãnh đạo và kiểm tra các hoạt động của thành viên trong tổ chức và sử dụng mọi nguồn lực khác nhằm đạt được mục tiêu đã đề ra. Quản trị thành công đòi hỏi đồng thời hai yếu tố: Hiệu suất (Efficiency - tối ưu hóa đầu vào, làm đúng cách, giảm lãng phí) và Hiệu quả (Effectiveness - đạt đúng mục tiêu chiến lược đề ra, làm đúng việc)."
+        },
+        {
+          "heading": "1.2. Cấp bậc, Kỹ năng (Katz) và Vai trò nhà quản trị (Mintzberg)",
+          "content": "Theo Robert L. Katz, nhà quản trị cần 3 kỹ năng: Kỹ năng kỹ thuật (chuyên môn nghiệp vụ, quan trọng nhất ở cấp cơ sở), Kỹ năng nhân sự (giao tiếp, động viên, làm việc nhóm - quan trọng ngang nhau ở MỌI cấp bậc) và Kỹ năng tư duy (nhìn tổng thể hệ thống, hoạch định chiến lược - quan trọng nhất ở cấp cao). Theo Henry Mintzberg, nhà quản trị đảm nhận 10 vai trò thuộc 3 nhóm: Quan hệ con người (đại diện, lãnh đạo, liên kết), Thông tin (thu thập, phổ biến, phát ngôn) và Ra quyết định (doanh nhân đổi mới, xử lý xáo trộn, phân bổ nguồn lực, đàm phán)."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Hoạch định", "detail": "Xác định mục tiêu và xây dựng kế hoạch hành động" },
+        { "step": "2. Tổ chức", "detail": "Thiết kế cơ cấu, phân công nhiệm vụ và quyền hạn" },
+        { "step": "3. Lãnh đạo", "detail": "Định hướng, truyền cảm hứng, động viên và truyền thông" },
+        { "step": "4. Kiểm tra", "detail": "Giám sát kết quả, so sánh chuẩn mực và điều chỉnh" }
+      ],
+      "comparisonTable": {
+        "title": "Mức độ quan trọng của 3 Kỹ năng quản trị (Katz) theo Cấp bậc",
+        "headers": ["Cấp bậc quản trị", "Kỹ năng Kỹ thuật", "Kỹ năng Nhân sự", "Kỹ năng Tư duy"],
+        "rows": [
+          ["Cấp cơ sở (Tổ trưởng, Giám sát)", "Rất cao", "Cao", "Trung bình"],
+          ["Cấp trung (Trưởng phòng, Quản đốc)", "Trung bình", "Cao", "Cao"],
+          ["Cấp cao (Tổng giám đốc, HĐQT)", "Thấp hơn", "Cao", "Rất cao (quyết định)"]
+        ]
+      },
+      "caseExample": "Một kỹ sư lập trình xuất sắc được thăng chức làm Giám đốc Công nghệ (CTO). Nếu anh ta tiếp tục dành 80% thời gian để tự viết mã thay vì xây dựng lộ trình công nghệ dài hạn và phối hợp đội nhóm, doanh nghiệp sẽ trì trệ. Đây là minh họa rõ nét cho yêu cầu dịch chuyển từ kỹ năng kỹ thuật sang kỹ năng tư duy và nhân sự khi lên cấp quản trị cao hơn.",
+      "commonMisconceptions": [
+        { "misconception": "Kỹ năng nhân sự chỉ cần thiết cho nhà quản trị cấp trung.", "clarification": "Sai. Kỹ năng nhân sự có tầm quan trọng cao và tương đương nhau ở CẢ BA cấp quản trị vì quản trị ở cấp nào cũng là làm việc thông qua con người." }
+      ],
+      "glossary": [
+        { "term": "Hiệu suất (Efficiency)", "definition": "Mối quan hệ giữa kết quả đầu ra và chi phí nguồn lực đầu vào ('Làm việc đúng cách')." },
+        { "term": "Hiệu quả (Effectiveness)", "definition": "Mức độ hoàn thành mục tiêu đã hoạch định của tổ chức ('Làm đúng việc')." }
+      ],
+      "reviewQuestions": [
+        "Phân biệt 10 vai trò của nhà quản trị theo nghiên cứu của Henry Mintzberg.",
+        "Tại sao nói quản trị vừa là một môn khoa học vừa là một nghệ thuật?"
+      ],
+      "references": [
+        "Stephen P. Robbins và Mary Coulter, Management, Pearson.",
+        "Giáo trình Quản trị học, Trường Đại học Kinh tế TP. Hồ Chí Minh."
+      ]
+    },
+    {
+      "chapterId": 2,
+      "title": "Chương 2: Lịch sử các học thuyết quản trị",
+      "syllabusScope": "Trường phái cổ điển (Taylor, Fayol, Weber), trường phái tâm lý xã hội (Elton Mayo, thí nghiệm Hawthorne), trường phái định lượng, lý thuyết hệ thống và lý thuyết tình huống.",
+      "learningObjectives": [
+        "Phân biệt đóng góp và giới hạn của 3 nhánh trong trường phái cổ điển: Quản trị khoa học (Taylor), Quản trị hành chính (Fayol) và Tổ chức quan liêu (Weber).",
+        "Giải thích phát hiện mang tính bước ngoặt của thí nghiệm Hawthorne về yếu tố con người và nhóm không chính thức.",
+        "Vận dụng tư duy hệ thống mở và quan điểm quản trị theo tình huống (Contingency Approach) vào bối cảnh hiện đại."
+      ],
+      "sections": [
+        {
+          "heading": "2.1. Trường phái Quản trị Cổ điển",
+          "content": "Frederick W. Taylor (Cha đẻ Quản trị khoa học) tập trung vào cấp phân xưởng: nghiên cứu thời gian và thao tác chuẩn để tìm 'một cách làm tốt nhất', tuyển chọn và huấn luyện khoa học, trả lương theo sản phẩm. Henri Fayol (Quản trị hành chính) nghiên cứu ở tầm toàn tổ chức với 14 nguyên tắc quản trị kinh điển (như phân công lao động, thống nhất chỉ huy, kỷ luật, công bằng). Max Weber đề xuất mô hình bộ máy quan liêu lý tưởng dựa trên quy tắc văn bản, thẩm quyền pháp lý rõ ràng và thăng tiến theo năng lực thay vì quan hệ cá nhân."
+        },
+        {
+          "heading": "2.2. Trường phái Tâm lý xã hội và Quản trị Hiện đại",
+          "content": "Thí nghiệm tại nhà máy Hawthorne do Elton Mayo chủ trì chứng minh rằng năng suất lao động không chỉ chịu tác động bởi điều kiện vật lý (ánh sáng, tiền lương) mà chịu ảnh hưởng mạnh mẽ bởi sự quan tâm của lãnh đạo, chuẩn mực nhóm và tinh thần đồng đội. Bước sang thời đại mới, Lý thuyết hệ thống xem tổ chức là một hệ thống mở tương tác liên tục với môi trường, còn Lý thuyết tình huống (Contingency) khẳng định không có một mô hình quản trị duy nhất đúng cho mọi hoàn cảnh mà phải tùy biến theo quy mô, công nghệ và độ bất ổn môi trường."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Cổ điển (1900-1930)", "detail": "Chuyên môn hóa, chuẩn hóa năng suất và nguyên tắc hành chính" },
+        { "step": "2. Tâm lý xã hội (1930-1950)", "detail": "Khám phá vai trò động lực, nhóm làm việc và hành vi tổ chức" },
+        { "step": "3. Định lượng (1940-1960)", "detail": "Ứng dụng toán học, thống kê và mô hình tối ưu hóa quyết định" },
+        { "step": "4. Hệ thống và Tình huống", "detail": "Tích hợp đa chiều và linh hoạt thích ứng môi trường mở" }
+      ],
+      "comparisonTable": {
+        "title": "So sánh ba trụ cột của Trường phái Quản trị Cổ điển",
+        "headers": ["Tác giả", "Trường phái", "Trọng tâm nghiên cứu"],
+        "rows": [
+          ["F. W. Taylor", "Quản trị khoa học", "Tối ưu thao tác cá nhân và năng suất trực tiếp tại xưởng"],
+          ["Henri Fayol", "Quản trị hành chính", "Các chức năng quản trị và 14 nguyên tắc điều hành toàn tổ chức"],
+          ["Max Weber", "Tổ chức quan liêu", "Hệ thống quy định, thứ bậc quyền lực khách quan và minh bạch"]
+        ]
+      },
+      "caseExample": "Trong chuỗi thức ăn nhanh hiện đại, quy trình chế biến chuẩn hóa từng giây thao tác kế thừa trực tiếp Quản trị khoa học của Taylor, trong khi các tập đoàn công nghệ sáng tạo áp dụng mạnh mẽ tinh thần Tâm lý xã hội và Lý thuyết tình huống với môi trường làm việc linh hoạt và trao quyền tự chủ cao.",
+      "commonMisconceptions": [
+        { "misconception": "Khái niệm 'Tổ chức quan liêu' (Bureaucracy) của Max Weber mang nghĩa tiêu cực là trì trệ, hách dịch.", "clarification": "Sai về mặt học thuật. Max Weber thiết kế mô hình này với mục đích tích cực nhằm loại bỏ sự thiên vị cảm tính, thay bằng quản trị theo quy định minh bạch và công bằng." }
+      ],
+      "glossary": [
+        { "term": "Hiệu ứng Hawthorne", "definition": "Hiện tượng người lao động nâng cao hiệu suất khi nhận thấy mình được quan tâm, tôn trọng và lắng nghe." },
+        { "term": "Thống nhất chỉ huy", "definition": "Nguyên tắc của Henri Fayol quy định mỗi nhân viên chỉ nên nhận mệnh lệnh trực tiếp từ một cấp trên duy nhất." }
+      ],
+      "reviewQuestions": [
+        "Phân tích những điểm còn giá trị và những hạn chế của Quản trị khoa học Taylor trong kỷ nguyên kinh tế tri thức.",
+        "Lý thuyết tình huống giải quyết mâu thuẫn giữa các trường phái quản trị đi trước như thế nào?"
+      ],
+      "references": [
+        "Stephen P. Robbins và Mary Coulter, Management, Pearson."
+      ]
+    },
+    {
+      "chapterId": 3,
+      "title": "Chương 3: Môi trường quản trị và Đạo đức kinh doanh",
+      "syllabusScope": "Môi trường vĩ mô, môi trường vi mô (tác nghiệp), văn hóa tổ chức, trách nhiệm xã hội của doanh nghiệp (CSR) và đạo đức quản trị.",
+      "learningObjectives": [
+        "Phân tích sự khác biệt giữa môi trường tổng quát (vĩ mô) và môi trường đặc thù (vi mô) xung quanh tổ chức.",
+        "Giải thích 3 cấp độ văn hóa tổ chức theo Edgar Schein và vai trò của văn hóa đối với quyết định quản trị.",
+        "Trình bày kim tự tháp 4 tầng Trách nhiệm xã hội doanh nghiệp (CSR) của Archie Carroll."
+      ],
+      "sections": [
+        {
+          "heading": "3.1. Môi trường quản trị và Văn hóa tổ chức",
+          "content": "Doanh nghiệp chịu ảnh hưởng đồng thời của môi trường tổng quát (kinh tế, chính trị - pháp luật, văn hóa - xã hội, công nghệ, tự nhiên, toàn cầu) và môi trường đặc thù (khách hàng, đối thủ cạnh tranh, nhà cung ứng, nhóm áp lực công chúng). Bên trong tổ chức, theo Edgar Schein, văn hóa tổ chức gồm 3 tầng từ bề nổi đến chiều sâu: (1) Các biểu hiện hữu hình (logo, đồng phục, kiến trúc, nghi lễ); (2) Các giá trị được tuyên bố (sứ mệnh, quy tắc ứng xử); (3) Những giả định ngầm định ăn sâu vào tiềm thức chi phối hành vi thực tế."
+        },
+        {
+          "heading": "3.2. Đạo đức quản trị và Trách nhiệm xã hội (CSR)",
+          "content": "Trách nhiệm xã hội của doanh nghiệp (CSR) là nghĩa vụ theo đuổi các chính sách và hành động mang lại lợi ích lâu dài cho xã hội vượt lên trên yêu cầu tối thiểu của pháp luật và mục tiêu lợi nhuận ngắn hạn. Mô hình kim tự tháp của Archie Carroll sắp xếp 4 tầng trách nhiệm từ nền tảng lên cao nhất: (1) Trách nhiệm kinh tế (tạo lợi nhuận, việc làm); (2) Trách nhiệm pháp lý (tuân thủ luật pháp); (3) Trách nhiệm đạo đức (làm điều công bằng, đúng đắn); (4) Trách nhiệm nhân văn từ thiện (đóng góp cải thiện chất lượng cộng đồng)."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Tầng Kinh tế", "detail": "Nền tảng: Kinh doanh sinh lời bền vững và tạo giá trị" },
+        { "step": "2. Tầng Pháp lý", "detail": "Bắt buộc: Tuân thủ đầy đủ luật thuế, lao động, môi trường" },
+        { "step": "3. Tầng Đạo đức", "detail": "Kỳ vọng: Trung thực, minh bạch, tránh gây tổn hại bên liên quan" },
+        { "step": "4. Tầng Nhân văn", "detail": "Mong muốn: Đóng góp tự nguyện cho giáo dục và cộng đồng" }
+      ],
+      "comparisonTable": {
+        "title": "So sánh Văn hóa tổ chức Mạnh và Văn hóa tổ chức Yếu",
+        "headers": ["Đặc điểm", "Văn hóa mạnh", "Văn hóa yếu"],
+        "rows": [
+          ["Độ chia sẻ giá trị", "Giá trị cốt lõi được đông đảo nhân viên thấu hiểu và thực hành", "Giá trị mơ hồ, chỉ mang tính khẩu hiệu hình thức"],
+          ["Tác động hành vi", "Định hướng hành vi thống nhất mà không cần quá nhiều quy định cứng", "Phải phụ thuộc nhiều vào mệnh lệnh và giám sát trực tiếp"],
+          ["Rủi ro tiềm ẩn", "Có thể gây sức ỳ khi cần thay đổi chiến lược đột phá", "Thiếu bản sắc, nhân viên dễ rời bỏ tổ chức"]
+        ]
+      },
+      "caseExample": "Một công ty sản xuất bao bì đầu tư dây chuyền tái chế nhựa sinh học dù chi phí cao hơn 12% trong hai năm đầu. Về dài hạn, doanh nghiệp không chỉ đáp ứng trách nhiệm đạo đức và môi trường mà còn giành được hợp đồng cung ứng độc quyền từ các tập đoàn bán lẻ toàn cầu có yêu cầu ESG khắt khe.",
+      "commonMisconceptions": [
+        { "misconception": "Trách nhiệm xã hội (CSR) chỉ đơn thuần là hoạt động quyên góp từ thiện cuối năm.", "clarification": "Sai. Từ thiện chỉ là tầng trên cùng; CSR cốt lõi bắt đầu từ việc kinh doanh trung thực, sản phẩm an toàn, trả lương công bằng, đóng thuế đầy đủ và không gây ô nhiễm môi trường." }
+      ],
+      "glossary": [
+        { "term": "Các bên liên quan (Stakeholders)", "definition": "Mọi cá nhân hoặc nhóm bị ảnh hưởng bởi hoặc có thể tác động đến hoạt động của tổ chức." },
+        { "term": "Quản trị xanh", "definition": "Hình thức quản trị xem xét tác động sinh thái trong mọi quyết định vận hành của doanh nghiệp." }
+      ],
+      "reviewQuestions": [
+        "Phân tích 3 cấp độ văn hóa tổ chức của Edgar Schein bằng ví dụ thực tế tại một doanh nghiệp Việt Nam.",
+        "Trình bày sự khác biệt giữa quan điểm cổ điển (Milton Friedman) và quan điểm kinh tế - xã hội về trách nhiệm xã hội doanh nghiệp."
+      ],
+      "references": [
+        "Stephen P. Robbins và Mary Coulter, Management, Pearson.",
+        "Archie B. Carroll, Business and Society: Ethics, Sustainability, and Stakeholder Management, Cengage."
+      ]
+    },
+    {
+      "chapterId": 4,
+      "title": "Chương 4: Chức năng Hoạch định",
+      "syllabusScope": "Vai trò hoạch định, phân loại kế hoạch chiến lược và tác nghiệp, thiết lập mục tiêu SMART, Quản trị theo mục tiêu (MBO) và quy trình ra quyết định quản trị.",
+      "learningObjectives": [
+        "Phân biệt kế hoạch chiến lược với kế hoạch tác nghiệp, kế hoạch đơn dụng với kế hoạch thường trực.",
+        "Thiết kế mục tiêu đạt đủ 5 tiêu chuẩn SMART và vận hành hệ thống Quản trị theo mục tiêu (MBO).",
+        "Áp dụng quy trình 8 bước ra quyết định hợp lý và nhận diện các thiên lệch nhận thức phổ biến."
+      ],
+      "sections": [
+        {
+          "heading": "4.1. Thiết lập Mục tiêu SMART và Quản trị theo mục tiêu (MBO)",
+          "content": "Hoạch định là chức năng nền tảng định hướng mọi chức năng quản trị khác. Mục tiêu tốt cần đáp ứng chuẩn SMART: Specific (Cụ thể), Measurable (Đo lường được), Achievable (Khả thi), Relevant (Thích hợp với mục tiêu chung) và Time-bound (Có thời hạn rõ ràng). Quản trị theo mục tiêu (MBO - Peter Drucker) thay thế cách áp đặt chỉ tiêu một chiều từ trên xuống bằng quá trình cùng thiết lập mục tiêu giữa cấp trên và cấp dưới, quy định rõ thời hạn, tự chủ thực hiện và đánh giá định kỳ gắn với khen thưởng."
+        },
+        {
+          "heading": "4.2. Quy trình Ra quyết định quản trị",
+          "content": "Quy trình ra quyết định chuẩn mực gồm 8 bước: (1) Nhận diện vấn đề; (2) Xác định tiêu chí quyết định; (3) Phân bổ trọng số tiêu chí; (4) Xây dựng các phương án; (5) Phân tích phương án; (6) Lựa chọn phương án tối ưu; (7) Thực thi quyết định; (8) Đánh giá hiệu quả. Trong thực tế, do giới hạn về thời gian và thông tin, nhà quản trị thường ra quyết định theo 'Tính duy lý có giới hạn' (Bounded Rationality) — chọn phương án 'đủ tốt' (Satisficing) thay vì tối ưu tuyệt đối."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Xác định vấn đề", "detail": "Tìm khoảng cách giữa thực trạng và mục tiêu mong muốn" },
+        { "step": "2. Thiết lập tiêu chí", "detail": "Chấm trọng số ưu tiên (chi phí, chất lượng, rủi ro)" },
+        { "step": "3. Phát triển và Chọn lựa", "detail": "Đánh giá đa phương án và chọn giải pháp tối ưu" },
+        { "step": "4. Triển khai và Đánh giá", "detail": "Hành động quyết liệt và kiểm nghiệm kết quả thực tế" }
+      ],
+      "comparisonTable": {
+        "title": "Phân loại các hình thức Kế hoạch quản trị",
+        "headers": ["Tiêu chí phân loại", "Loại 1", "Loại 2"],
+        "rows": [
+          ["Theo phạm vi", "Kế hoạch chiến lược (toàn tổ chức, dài hạn)", "Kế hoạch tác nghiệp (từng bộ phận, chi tiết ngắn hạn)"],
+          ["Theo tần suất sử dụng", "Kế hoạch đơn dụng (dự án, sự kiện chỉ dùng 1 lần)", "Kế hoạch thường trực (chính sách, quy trình, nội quy lặp lại)"],
+          ["Theo độ cụ thể", "Kế hoạch định hướng (linh hoạt trong môi trường biến động)", "Kế hoạch cụ thể (chỉ số rõ ràng, không mơ hồ)"]
+        ]
+      },
+      "caseExample": "Thay vì đặt mục tiêu mơ hồ 'Tăng doanh số bán hàng năm nay', trưởng phòng kinh doanh chuyển hóa thành mục tiêu SMART: 'Tăng doanh thu kênh thương mại điện tử thêm 25% (từ 40 tỷ lên 50 tỷ đồng) trước ngày 31/12/2026 thông qua tối ưu tỷ lệ chuyển đổi và mở rộng 200 đại lý mới'.",
+      "commonMisconceptions": [
+        { "misconception": "Hoạch định kỹ lưỡng giúp loại bỏ hoàn toàn mọi rủi ro và bất ổn tương lai.", "clarification": "Sai. Hoạch định không thể xóa bỏ bất định của thị trường, nhưng nó giúp doanh nghiệp dự báo sớm, giảm thiểu tác động bất ngờ và phản ứng nhanh có hệ thống." }
+      ],
+      "glossary": [
+        { "term": "MBO (Management by Objectives)", "definition": "Hệ thống quản trị trong đó mục tiêu cụ thể được thống nhất giữa cấp trên và nhân viên làm căn cứ đánh giá thành tích." },
+        { "term": "Tính duy lý có giới hạn", "definition": "Khái niệm của Herbert Simon chỉ việc ra quyết định hợp lý trong giới hạn khả năng xử lý thông tin của con người." }
+      ],
+      "reviewQuestions": [
+        "Phân tích 4 thành phần cốt lõi của hệ thống Quản trị theo mục tiêu (MBO) và nguyên nhân khiến MBO đôi khi thất bại.",
+        "Phân biệt quyết định theo chương trình (Programmed) và quyết định không theo chương trình (Non-programmed)."
+      ],
+      "references": [
+        "Stephen P. Robbins và Mary Coulter, Management, Pearson."
+      ]
+    },
+    {
+      "chapterId": 5,
+      "title": "Chương 5: Chức năng Tổ chức",
+      "syllabusScope": "Sáu yếu tố thiết kế cơ cấu tổ chức, tầm hạn quản trị, tập quyền và phân quyền, ủy quyền hiệu quả và các mô hình cơ cấu tổ chức (chức năng, sản phẩm, ma trận, mạng lưới).",
+      "learningObjectives": [
+        "Trình bày 6 nguyên tắc thiết kế cơ cấu tổ chức: chuyên môn hóa, bộ phận hóa, chuỗi mệnh lệnh, tầm hạn quản trị, phân quyền và chính thức hóa.",
+        "Phân tích mối quan hệ giữa tầm hạn quản trị rộng/hẹp với số cấp quản trị trong bộ máy.",
+        "So sánh ưu nhược điểm của cơ cấu chức năng, cơ cấu theo bộ phận và cơ cấu ma trận."
+      ],
+      "sections": [
+        {
+          "heading": "5.1. Tầm hạn quản trị, Phân quyền và Ủy quyền",
+          "content": "Tầm hạn quản trị (Span of Control) là số lượng nhân viên cấp dưới trực tiếp mà một nhà quản trị có thể điều hành hiệu quả. Tầm hạn rộng tạo ra cơ cấu tổ chức phẳng (ít tầng nấc, tiết kiệm chi phí quản lý, thông tin nhanh) nhưng đòi hỏi nhân viên có trình độ tự chủ cao; tầm hạn hẹp tạo cơ cấu cao (kiểm soát chặt nhưng dễ quan liêu). Ủy quyền là quá trình trao quyền ra quyết định cho cấp dưới đi kèm trách nhiệm thực hiện, song nhà quản trị cấp trên VẪN phải chịu trách nhiệm giải trình cuối cùng trước tổ chức."
+        },
+        {
+          "heading": "5.2. Các mô hình Cơ cấu tổ chức phổ biến",
+          "content": "Cơ cấu chức năng nhóm nhân sự cùng chuyên môn (Kế toán, Marketing, Sản xuất), tận dụng sâu chuyên môn hóa nhưng dễ sinh tâm lý cục bộ phòng ban. Cơ cấu theo bộ phận/sản phẩm trao quyền tự chủ cho từng mảng kinh doanh, phản ứng nhanh với thị trường nhưng dễ trùng lặp chi phí hỗ trợ. Cơ cấu Ma trận kết hợp song song cả chức năng và dự án, tối ưu sử dụng chuyên gia cho nhiều dự án nhưng phá vỡ nguyên tắc thống nhất chỉ huy (nhân viên có hai cấp trên)."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Xác định công việc", "detail": "Chuyên môn hóa và mô tả rõ vị trí chức danh" },
+        { "step": "2. Nhóm thành bộ phận", "detail": "Theo chức năng, sản phẩm, khu vực hay khách hàng" },
+        { "step": "3. Thiết lập quyền hạn", "detail": "Xác định tầm hạn quản trị và mức độ phân quyền" },
+        { "step": "4. Cơ chế phối hợp", "detail": "Thiết lập quy trình liên phòng ban tránh cát cứ" }
+      ],
+      "comparisonTable": {
+        "title": "So sánh Tổ chức Cơ học (Mechanistic) và Tổ chức Hữu cơ (Organic)",
+        "headers": ["Đặc điểm", "Tổ chức Cơ học", "Tổ chức Hữu cơ"],
+        "rows": [
+          ["Cấu trúc và Quy tắc", "Chuyên môn hóa cứng, nhiều quy định văn bản, thứ bậc chặt", "Linh hoạt, nhóm liên chức năng, ít thủ tục cứng nhắc"],
+          ["Quyền ra quyết định", "Tập trung hóa ở cấp cao", "Phân quyền mạnh cho nhân viên tuyến đầu"],
+          ["Môi trường phù hợp", "Môi trường ổn định, sản xuất hàng loạt chuẩn hóa", "Môi trường biến động nhanh, đổi mới sáng tạo công nghệ"]
+        ]
+      },
+      "caseExample": "Một công ty kiến trúc - xây dựng vận hành đồng thời 12 dự án lớn. Việc áp dụng Cơ cấu Ma trận cho phép các kỹ sư kết cấu và kiến trúc sư trực thuộc phòng chuyên môn (để giữ chuẩn kỹ thuật) nhưng đồng thời tham gia linh hoạt theo từng giám đốc dự án (để đáp ứng tiến độ chủ đầu tư).",
+      "commonMisconceptions": [
+        { "misconception": "Khi nhà quản trị đã ủy quyền công việc cho cấp dưới thì không còn chịu trách nhiệm nếu cấp dưới làm sai.", "clarification": "Sai hoàn toàn. Quyền hạn có thể ủy thác, nhưng TRÁCH NHIỆM CUỐI CÙNG (Accountability) của người quản lý không bao giờ được ủy thác." }
+      ],
+      "glossary": [
+        { "term": "Tầm hạn quản trị", "definition": "Số lượng nhân viên trực thuộc mà một nhà quản lý có thể giám sát hiệu quả." },
+        { "term": "Phân quyền (Decentralization)", "definition": "Mức độ trao quyền ra quyết định cho các cấp quản trị thấp hơn trong tổ chức." }
+      ],
+      "reviewQuestions": [
+        "Những yếu tố nào quyết định một nhà quản trị nên áp dụng tầm hạn quản trị rộng hay hẹp?",
+        "Phân biệt quyền hạn trực tuyến (Line Authority) và quyền hạn tham mưu (Staff Authority) trong doanh nghiệp."
+      ],
+      "references": [
+        "Stephen P. Robbins và Mary Coulter, Management, Pearson."
+      ]
+    },
+    {
+      "chapterId": 6,
+      "title": "Chương 6: Quản trị nguồn nhân lực trong tổ chức",
+      "syllabusScope": "Quy trình quản trị nguồn nhân lực: hoạch định nhân lực, phân tích công việc, tuyển mộ, tuyển chọn, định hướng đào tạo, đánh giá thành tích và đãi ngộ.",
+      "learningObjectives": [
+        "Trình bày quy trình khép kín của quản trị nguồn nhân lực từ thu hút đến phát triển và duy trì nhân tài.",
+        "Phân biệt Bản mô tả công việc (Job Description) và Bản tiêu chuẩn công việc (Job Specification).",
+        "Nhận diện các sai lệch tâm lý cần tránh khi đánh giá thành tích nhân viên."
+      ],
+      "sections": [
+        {
+          "heading": "6.1. Hoạch định, Tuyển mộ và Tuyển chọn nhân lực",
+          "content": "Quản trị nguồn nhân lực bảo đảm tổ chức luôn có đúng người, đúng việc, đúng thời điểm. Phân tích công việc tạo ra hai tài liệu gốc: Bản mô tả công việc (liệt kê nhiệm vụ, trách nhiệm, điều kiện làm việc) và Bản tiêu chuẩn công việc (liệt kê bằng cấp, kỹ năng, kinh nghiệm tối thiểu ứng viên cần có). Tuyển mộ nhằm tạo nguồn ứng viên tiềm năng (từ nội bộ và bên ngoài), còn Tuyển chọn là sàng lọc ứng viên phù hợp nhất qua kiểm tra năng lực, phỏng vấn có cấu trúc và thẩm định tham chiếu."
+        },
+        {
+          "heading": "6.2. Đào tạo, Đánh giá thành tích và Đãi ngộ",
+          "content": "Đánh giá thành tích nhân viên cung cấp phản hồi để cải thiện năng suất, làm cơ sở cho đào tạo, thăng tiến và trả thưởng công bằng. Các phương pháp hiện đại gồm đánh giá theo mục tiêu MBO, thang đo hành vi BARS và phản hồi 360 độ (từ cấp trên, đồng nghiệp, cấp dưới và khách hàng). Hệ thống đãi ngộ toàn diện kết hợp đãi ngộ tài chính (lương cứng, thưởng KPI, phúc lợi) và đãi ngộ phi tài chính (môi trường văn hóa, ghi nhận, lộ trình thăng tiến)."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Hoạch định và Phân tích", "detail": "Dự báo nhu cầu nhân sự và lập mô tả vị trí" },
+        { "step": "2. Tuyển mộ và Tuyển chọn", "detail": "Thu hút nguồn ứng viên và sàng lọc đúng chuẩn" },
+        { "step": "3. Hội nhập và Đào tạo", "detail": "Định hướng văn hóa và nâng cao kỹ năng nghề nghiệp" },
+        { "step": "4. Đánh giá và Giữ chân", "detail": "Đo lường công bằng, trả thưởng và phát triển sự nghiệp" }
+      ],
+      "comparisonTable": {
+        "title": "So sánh Nguồn tuyển mộ Nội bộ và Nguồn tuyển mộ Bên ngoài",
+        "headers": ["Tiêu chí", "Tuyển mộ nội bộ (Thăng chức, luân chuyển)", "Tuyển mộ bên ngoài"],
+        "rows": [
+          ["Ưu điểm", "Hiểu rõ văn hóa, chi phí thấp, tạo động lực thăng tiến cho nhân viên", "Đem lại luồng gió mới, kỹ năng chuyên môn mới, mở rộng mạng lưới"],
+          ["Hạn chế", "Hạn chế tư duy đổi mới, tạo vị trí trống dây chuyền", "Chi phí tuyển dụng và hội nhập cao hơn, rủi ro không hợp văn hóa"]
+        ]
+      },
+      "caseExample": "Một doanh nghiệp phần mềm khắc phục tình trạng phỏng vấn cảm tính bằng cách chuẩn hóa bộ tiêu chí đánh giá hành vi (STAR) và bài kiểm tra kỹ năng thực chiến, giúp giảm tỷ lệ nghỉ việc trong giai đoạn thử việc từ 28% xuống còn 7%.",
+      "commonMisconceptions": [
+        { "misconception": "Quản trị nguồn nhân lực là việc riêng của phòng Hành chính - Nhân sự.", "clarification": "Sai. Mọi nhà quản trị trực tuyến (trưởng phòng kinh doanh, quản đốc sản xuất...) đều là nhà quản trị nhân lực vì họ trực tiếp phỏng vấn, kèm cặp, giao việc và đánh giá nhân viên hàng ngày." }
+      ],
+      "glossary": [
+        { "term": "Đánh giá 360 độ", "definition": "Phương pháp đánh giá năng lực tổng hợp phản hồi từ nhiều phía xung quanh nhân viên." },
+        { "term": "Hiệu ứng hào quang (Halo Effect)", "definition": "Lỗi đánh giá khi người quản lý để một ưu điểm nổi bật làm lu mờ các khuyết điểm khác của nhân viên." }
+      ],
+      "reviewQuestions": [
+        "Phân biệt giá trị (Validity) và độ tin cậy (Reliability) của một công cụ tuyển chọn nhân sự.",
+        "Nêu 3 sai lệch thường gặp trong đánh giá thành tích nhân viên và cách khắc phục."
+      ],
+      "references": [
+        "Gary Dessler, Human Resource Management, Pearson.",
+        "Stephen P. Robbins và Mary Coulter, Management, Pearson."
+      ]
+    },
+    {
+      "chapterId": 7,
+      "title": "Chương 7: Chức năng Lãnh đạo",
+      "syllabusScope": "Phân biệt quản lý và lãnh đạo, 5 nguồn quyền lực (French và Raven), phong cách lãnh đạo (độc đoán, dân chủ, tự do), Lưới quản trị Blake và Mouton, lãnh đạo tình huống và lãnh đạo chuyển đổi.",
+      "learningObjectives": [
+        "Phân biệt các nguồn quyền lực chính thức (vị trí) và quyền lực cá nhân (chuyên môn, tham chiếu).",
+        "So sánh 3 phong cách lãnh đạo cổ điển và diễn giải 5 phong cách trên Lưới quản trị của Blake và Mouton.",
+        "Vận dụng thuyết Lãnh đạo tình huống (Hersey và Blanchard) để chọn phong cách phù hợp với mức độ sẵn sàng của nhân viên."
+      ],
+      "sections": [
+        {
+          "heading": "7.1. Quyền lực lãnh đạo và Các phong cách lãnh đạo",
+          "content": "Lãnh đạo là quá trình gây ảnh hưởng và truyền cảm hứng để người khác tự nguyện nỗ lực đạt mục tiêu chung. Theo French và Raven, lãnh đạo sử dụng 5 nguồn quyền lực: quyền lực hợp pháp (do chức vụ), quyền lực khen thưởng, quyền lực cưỡng chế, quyền lực chuyên môn (kiến thức vượt trội) và quyền lực tham chiếu (sức hút uy tín cá nhân). Hai nguồn quyền lực cá nhân (chuyên môn và tham chiếu) tạo ra sự cam kết tự giác bền vững nhất. Lưới quản trị của Blake và Mouton kết hợp 'Quan tâm đến công việc' và 'Quan tâm đến con người' thành 5 phong cách tiêu biểu, trong đó phong cách Đồng đội (9,9) là hiệu quả nhất."
+        },
+        {
+          "heading": "7.2. Lãnh đạo Tình huống và Lãnh đạo Chuyển đổi",
+          "content": "Mô hình Lãnh đạo tình huống của Hersey và Blanchard đề xuất 4 phong cách (Chỉ đạo, Hướng dẫn, Tham gia, Ủy quyền) tùy biến theo năng lực và động lực của nhân viên. Trong bối cảnh đổi mới hiện nay, Lãnh đạo chuyển đổi (Transformational Leadership) khơi gợi tầm nhìn, kích thích tư duy sáng tạo và quan tâm phát triển từng cá nhân, tạo hiệu suất vượt trội hơn hẳn Lãnh đạo giao dịch (Transactional Leadership - chỉ đổi phần thưởng lấy kết quả)."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Chỉ đạo (S1)", "detail": "Nhân viên mới: năng lực thấp -> Hướng dẫn chi tiết từng bước" },
+        { "step": "2. Hướng dẫn (S2)", "detail": "Có kỹ năng cơ bản nhưng thiếu tự tin -> Giải thích và khích lệ" },
+        { "step": "3. Tham gia (S3)", "detail": "Năng lực tốt nhưng còn do dự -> Cùng thảo luận ra quyết định" },
+        { "step": "4. Ủy quyền (S4)", "detail": "Thành thạo và tự chủ cao -> Giao mục tiêu và trao toàn quyền" }
+      ],
+      "comparisonTable": {
+        "title": "So sánh Lãnh đạo Giao dịch và Lãnh đạo Chuyển đổi",
+        "headers": ["Tiêu chí", "Lãnh đạo Giao dịch (Transactional)", "Lãnh đạo Chuyển đổi (Transformational)"],
+        "rows": [
+          ["Cơ chế tác động", "Trao đổi phần thưởng vật chất để đạt chỉ tiêu, xử lý khi sai lệch", "Truyền cảm hứng tầm nhìn, thay đổi nhận thức và khơi dậy đam mê"],
+          ["Bối cảnh phù hợp", "Quy trình vận hành ổn định, chuẩn hóa cao", "Giai đoạn đổi mới, tái cấu trúc hoặc vượt khủng hoảng"]
+        ]
+      },
+      "caseExample": "Một trưởng nhóm dự án khi nhận nhân viên thực tập mới vào làm áp dụng phong cách Chỉ đạo (hướng dẫn cụ thể mẫu báo cáo và lịch kiểm tra hàng ngày). Sau 6 tháng khi nhân viên đã thành thạo quy trình và chủ động cao, trưởng nhóm chuyển sang phong cách Ủy quyền, giúp nhân viên trưởng thành nhanh và giảm tải cho quản lý.",
+      "commonMisconceptions": [
+        { "misconception": "Phong cách lãnh đạo dân chủ luôn tốt nhất trong mọi tình huống.", "clarification": "Sai. Trong tình huống khẩn cấp (cháy nổ, khủng hoảng truyền thông nghiêm trọng cần quyết định trong vài phút) hoặc khi nhân viên hoàn toàn thiếu kỹ năng cơ bản, phong cách lãnh đạo chỉ đạo/độc đoán lại hiệu quả hơn." }
+      ],
+      "glossary": [
+        { "term": "Quyền lực tham chiếu", "definition": "Ảnh hưởng xuất phát từ sự ngưỡng mộ, tin cậy và tôn trọng nhân cách của lãnh đạo." },
+        { "term": "Lãnh đạo phục vụ", "definition": "Triết lý lãnh đạo đặt ưu tiên phát triển và hỗ trợ đội ngũ lên trước quyền lợi cá nhân." }
+      ],
+      "reviewQuestions": [
+        "Phân biệt 5 nguồn quyền lực của French và Raven; tại sao quyền lực cưỡng chế thường chỉ tạo ra sự phục tùng bề ngoài?",
+        "Vận dụng mô hình Lãnh đạo tình huống để phân tích cách dẫn dắt 4 nhóm nhân viên có mức độ sẵn sàng khác nhau."
+      ],
+      "references": [
+        "Stephen P. Robbins và Timothy A. Judge, Organizational Behavior, Pearson."
+      ]
+    },
+    {
+      "chapterId": 8,
+      "title": "Chương 8: Động viên nhân viên và Truyền thông",
+      "syllabusScope": "Các thuyết động lực nội dung (Maslow, Herzberg, McClelland), các thuyết động lực quá trình (Thuyết công bằng Adams, Thuyết kỳ vọng Vroom) và quy trình truyền thông hiệu quả.",
+      "learningObjectives": [
+        "Vận dụng tháp nhu cầu Maslow và Thuyết hai nhân tố của Herzberg để thiết kế chính sách tạo động lực bền vững.",
+        "Giải thích công thức Thuyết kỳ vọng của Victor Vroom và Thuyết công bằng của J. Stacy Adams.",
+        "Nhận diện các rào cản truyền thông tổ chức và xây dựng kỹ năng lắng nghe chủ động."
+      ],
+      "sections": [
+        {
+          "heading": "8.1. Các Học thuyết Động viên trọng tâm",
+          "content": "Tháp nhu cầu Abraham Maslow gồm 5 bậc từ thấp đến cao: Sinh lý, An toàn, Xã hội (thuộc về), Được tôn trọng và Tự thể hiện; khi nhu cầu bậc thấp được thỏa mãn tương đối thì nhu cầu bậc cao kế tiếp trở thành động lực chính. Thuyết hai nhân tố của Frederick Herzberg tách biệt: Nhóm nhân tố duy trì (lương, điều kiện làm việc, chính sách, quan hệ đồng nghiệp - chỉ giúp triệt tiêu sự bất mãn) và Nhóm nhân tố động viên (bản chất công việc thú vị, thành tựu, sự công nhận, trách nhiệm, cơ hội phát triển - thực sự tạo nên sự hài lòng và hăng say). Thuyết kỳ vọng của Vroom nhấn mạnh 3 mắt xích: Nỗ lực dẫn tới Thành tích (Kỳ vọng) -> Thành tích dẫn tới Phần thưởng (Công cụ) -> Phần thưởng có giá trị với cá nhân (Hóa trị)."
+        },
+        {
+          "heading": "8.2. Quy trình Truyền thông và Khắc phục rào cản",
+          "content": "Truyền thông quản trị truyền tải thông điệp và sự thấu hiểu qua 7 khâu: Người gửi -> Mã hóa -> Kênh truyền -> Giải mã -> Người nhận -> Phản hồi (trong môi trường luôn tồn tại Nhiễu). Các rào cản phổ biến gồm: lọc thông tin (bóp méo để cấp trên vui lòng), quá tải thông tin, cảm xúc tiêu cực, khác biệt ngôn ngữ chuyên môn và văn hóa. Khắc phục bằng cách khuyến khích phản hồi hai chiều, đơn giản hóa ngôn ngữ và rèn luyện kỹ năng lắng nghe thấu cảm."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Hiểu nhu cầu cá nhân", "detail": "Khảo sát động lực theo Maslow và McClelland" },
+        { "step": "2. Đảm bảo công bằng", "detail": "Loại bỏ bất mãn về lương thưởng và điều kiện (Herzberg)" },
+        { "step": "3. Thiết kế công việc ý nghĩa", "detail": "Ghi nhận thành tích, trao quyền và lộ trình phát triển" },
+        { "step": "4. Truyền thông minh bạch", "detail": "Phản hồi hai chiều rõ ràng để củng cố niềm tin" }
+      ],
+      "comparisonTable": {
+        "title": "Phân biệt Nhóm nhân tố Duy trì và Nhóm nhân tố Động viên (Herzberg)",
+        "headers": ["Đặc điểm", "Nhân tố Duy trì (Hygiene)", "Nhân tố Động viên (Motivators)"],
+        "rows": [
+          ["Bản chất", "Bối cảnh bên ngoài công việc", "Nội tại bản thân công việc"],
+          ["Ví dụ cụ thể", "Tiền lương cơ bản, môi trường văn phòng, quy định công ty", "Sự công nhận, thử thách nghề nghiệp, quyền tự chủ, thăng tiến"],
+          ["Khi được đáp ứng tốt", "Không còn bất mãn (trạng thái trung tính)", "Tạo sự hài lòng cao và động lực cống hiến vượt trội"]
+        ]
+      },
+      "caseExample": "Một công ty tăng lương cơ bản thêm 15% cho toàn bộ nhân viên nhưng sau 3 tháng năng suất lại trở về mức cũ. Đối chiếu Thuyết hai nhân tố Herzberg và Thuyết kỳ vọng Vroom, công ty nhận ra lương tăng đều không gắn với thành tích cá nhân và thiếu sự ghi nhận công việc. Khi chuyển sang thiết kế dự án thử thách, khen thưởng minh bạch theo KPI và mở rộng cơ hội học hỏi, tinh thần làm việc cải thiện rõ rệt.",
+      "commonMisconceptions": [
+        { "misconception": "Chỉ cần trả lương thật cao là nhân viên sẽ luôn gắn bó và làm việc hết mình.", "clarification": "Sai. Tiền lương giải quyết tốt nhu cầu sinh tồn và ngăn bất mãn ban đầu, nhưng về dài hạn nhân viên cần cảm giác được tôn trọng, công bằng, có ý nghĩa công việc và cơ hội phát triển." }
+      ],
+      "glossary": [
+        { "term": "Thuyết công bằng (Adams)", "definition": "Nhân viên so sánh tỷ lệ Đầu ra / Đầu vào của mình với đồng nghiệp; cảm giác bất công sẽ làm giảm động lực." },
+        { "term": "Lọc thông tin", "definition": "Hành vi cố ý lược bớt hoặc làm đẹp thông tin bất lợi trước khi báo cáo lên cấp trên." }
+      ],
+      "reviewQuestions": [
+        "Phân tích 3 mối liên hệ trong Thuyết kỳ vọng của Victor Vroom và cách nhà quản trị củng cố từng liên kết đó.",
+        "Trình bày 3 nhu cầu học hỏi trong Thuyết nhu cầu của David McClelland (Thành tựu, Quyền lực, Liên kết)."
+      ],
+      "references": [
+        "Stephen P. Robbins và Mary Coulter, Management, Pearson."
+      ]
+    },
+    {
+      "chapterId": 9,
+      "title": "Chương 9: Chức năng Kiểm tra",
+      "syllabusScope": "Khái niệm và tầm quan trọng của kiểm tra, quy trình kiểm tra 4 bước, ba loại hình kiểm tra theo thời điểm (lường trước, đồng thời, phản hồi) và các công cụ kiểm soát tổ chức.",
+      "learningObjectives": [
+        "Trình bày quy trình kiểm tra 4 bước và giải thích phạm vi sai lệch chấp nhận được.",
+        "Phân biệt ưu nhược điểm của Kiểm tra lường trước, Kiểm tra đồng thời và Kiểm tra phản hồi.",
+        "Xây dựng hệ thống kiểm tra hiệu quả tránh tạo áp lực đối phó tiêu cực trong nhân viên."
+      ],
+      "sections": [
+        {
+          "heading": "9.1. Quy trình Kiểm tra 4 bước",
+          "content": "Kiểm tra là quá trình giám sát, so sánh và điều chỉnh hoạt động để bảo đảm công việc được thực hiện đúng kế hoạch. Quy trình gồm 4 bước tuần tự: (1) Thiết lập tiêu chuẩn kiểm tra (bắt nguồn trực tiếp từ mục tiêu hoạch định); (2) Đo lường kết quả thực tế (qua quan sát trực tiếp, báo cáo thống kê, báo cáo bằng lời và văn bản); (3) So sánh kết quả thực tế với tiêu chuẩn để xác định mức độ sai lệch có vượt 'Phạm vi biến động chấp nhận được' hay không; (4) Thực hiện hành động quản trị (giữ nguyên nếu đạt chuẩn, điều chỉnh khắc phục ngay hoặc xem xét lại tiêu chuẩn nếu tiêu chuẩn ban đầu bất hợp lý)."
+        },
+        {
+          "heading": "9.2. Ba hình thức Kiểm tra theo thời điểm",
+          "content": "Kiểm tra lường trước (Feedforward Control) thực hiện TRƯỚC khi hoạt động diễn ra nhằm ngăn chặn sai sót từ gốc (ví dụ kiểm tra chất lượng nguyên liệu đầu vào, sát hạch kỹ năng nhân viên trước khi giao máy). Kiểm tra đồng thời (Concurrent Control) diễn ra TRONG KHI hoạt động đang tiến hành (ví dụ giám sát trực tiếp tại xưởng, bảng điều khiển dữ liệu thời gian thực). Kiểm tra phản hồi (Feedback Control) thực hiện SAU KHI hoạt động kết thúc (như báo cáo tài chính quý, khảo sát khách hàng sau mua) — dù không ngăn được lỗi đã xảy ra nhưng cung cấp bài học quý giá cho chu kỳ hoạch định tiếp theo."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Xác lập tiêu chuẩn", "detail": "Chuyển hóa mục tiêu kế hoạch thành chuẩn đo lường cụ thể" },
+        { "step": "2. Đo lường thực tế", "detail": "Thu thập dữ liệu khách quan, kịp thời và đáng tin cậy" },
+        { "step": "3. So sánh sai lệch", "detail": "Kiểm tra sai lệch có nằm ngoài biên độ cho phép không" },
+        { "step": "4. Điều chỉnh tối ưu", "detail": "Sửa quy trình vận hành hoặc hiệu chỉnh tiêu chuẩn gốc" }
+      ],
+      "comparisonTable": {
+        "title": "So sánh 3 hình thức Kiểm tra theo thời điểm",
+        "headers": ["Hình thức kiểm tra", "Thời điểm thực hiện", "Ưu điểm nổi bật", "Ví dụ thực tế"],
+        "rows": [
+          ["Kiểm tra lường trước", "Trước khi vận hành", "Phòng ngừa thiệt hại từ đầu (tối ưu nhất)", "Bảo dưỡng máy bay trước cất cánh, kiểm định nguyên liệu"],
+          ["Kiểm tra đồng thời", "Trong khi đang thực hiện", "Sửa lỗi ngay lập tức trước khi lan rộng", "Giám sát dây chuyền tự động, trưởng ca đi hiện trường"],
+          ["Kiểm tra phản hồi", "Sau khi hoàn tất", "Cung cấp dữ liệu tổng thể cho hoạch định kỳ sau", "Kiểm toán báo cáo tài chính năm, đánh giá sự hài lòng"]
+        ]
+      },
+      "caseExample": "Một nhà hàng kết hợp cả ba cấp kiểm tra: Kiểm tra lường trước (nhập thực phẩm có chứng nhận kiểm dịch và thử nếm nguồn cung mỗi sáng), Kiểm tra đồng thời (bếp trưởng kiểm soát nhiệt độ và trình bày từng món trước khi bưng ra bàn) và Kiểm tra phản hồi (theo dõi đánh giá điểm chất lượng của thực khách hàng tuần để cải tiến thực đơn).",
+      "commonMisconceptions": [
+        { "misconception": "Mục đích chính của kiểm tra là bắt lỗi và trừng phạt nhân viên làm sai.", "clarification": "Sai. Mục đích cốt lõi của kiểm tra hiện đại là PHÁT HIỆN SỚM SAI LỆCH để hỗ trợ, cải tiến quy trình và giúp tổ chức hoàn thành mục tiêu chung." }
+      ],
+      "glossary": [
+        { "term": "Phạm vi biến động chấp nhận được", "definition": "Khoảng dung sai cho phép giữa kết quả thực tế và tiêu chuẩn mà chưa cần can thiệp khẩn cấp." },
+        { "term": "Kiểm tra lường trước", "definition": "Cơ chế kiểm soát dự phòng tập trung vào chất lượng các yếu tố đầu vào." }
+      ],
+      "reviewQuestions": [
+        "Giải thích mối liên hệ chặt chẽ không thể tách rời giữa chức năng Hoạch định và chức năng Kiểm tra.",
+        "Phân biệt hành động điều chỉnh tức thời (Immediate Corrective Action) và hành động điều chỉnh cơ bản (Basic Corrective Action)."
+      ],
+      "references": [
+        "Stephen P. Robbins và Mary Coulter, Management, Pearson."
+      ]
+    }
+  ]
+}

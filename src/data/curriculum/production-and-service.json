@@ -1,0 +1,465 @@
+{
+  "subjectId": "production-and-service",
+  "subjectName": "Quản trị sản xuất và dịch vụ",
+  "code": "OPS401",
+  "approvalNotice": "Khung đề cương 9 chương giữ nguyên theo cấu trúc gốc. Phần nội dung học thuật chi tiết, mô hình phân tích và ví dụ là tài liệu nghiên cứu bổ sung đang chờ giảng viên phê duyệt trước khi công nhận là giáo trình chính thức.",
+  "chapters": [
+    {
+      "chapterId": 1,
+      "title": "Chương 1: Bản chất và Đặc thù của Quản trị Dịch vụ",
+      "syllabusScope": "Vai trò kinh tế dịch vụ, gói dịch vụ (Service Package), 4 đặc tính cốt lõi của dịch vụ (IHIP: Vô hình, Không đồng nhất, Không tách rời, Dễ hỏng) và ma trận quy trình dịch vụ.",
+      "learningObjectives": [
+        "Phân tích 4 đặc tính đặc thù của dịch vụ và những thách thức quản trị tương ứng so với sản xuất hàng hóa vật chất.",
+        "Cấu trúc hóa một 'Gói dịch vụ' hoàn chỉnh gồm 5 yếu tố theo mô hình Fitzsimmons.",
+        "Phân loại doanh nghiệp dịch vụ theo Ma trận Quy trình dịch vụ của Roger Schmenner."
+      ],
+      "sections": [
+        {
+          "heading": "1.1. Bốn đặc tính cốt lõi của Dịch vụ (IHIP)",
+          "content": "Khác với hàng hóa vật chất có thể cầm nắm và lưu kho, dịch vụ mang 4 đặc tính cốt lõi: (1) Tính vô hình (Intangibility) khiến khách hàng khó đánh giá trước khi mua và phụ thuộc mạnh vào uy tín, bằng chứng hữu hình; (2) Tính không tách rời (Inseparability) vì sản xuất và tiêu dùng diễn ra đồng thời với sự tham gia trực tiếp của khách hàng; (3) Tính không đồng nhất (Heterogeneity) do chất lượng phụ thuộc vào trạng thái nhân viên phục vụ, thời điểm và chính khách hàng; (4) Tính dễ hỏng / Không thể lưu trữ (Perishability) nghĩa là công suất không bán được hôm nay (ghế máy bay trống, phòng khách sạn trống) sẽ mất vĩnh viễn."
+        },
+        {
+          "heading": "1.2. Gói dịch vụ (Service Package) và Ma trận Quy trình dịch vụ",
+          "content": "Theo Fitzsimmons, Gói dịch vụ gồm 5 thành phần đồng bộ: Cơ sở vật chất hỗ trợ, Hàng hóa đi kèm, Thông tin hỗ trợ, Dịch vụ hiện hữu (cốt lõi) và Dịch vụ ẩn (cảm nhận tâm lý như sự an tâm, sang trọng). Ma trận Quy trình dịch vụ (Schmenner) phân loại dịch vụ theo Mức độ sử dụng lao động và Mức độ tương tác/cá nhân hóa thành 4 nhóm: Nhà máy dịch vụ (hàng không, khách sạn tiêu chuẩn), Cửa hàng dịch vụ (bệnh viện, sửa chữa ô tô), Dịch vụ đại chúng (bán lẻ, trường học đại trà) và Dịch vụ chuyên nghiệp (luật sư, bác sĩ chuyên khoa, tư vấn quản trị)."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Nhận diện 4 đặc tính IHIP", "detail": "Vô hình, đồng thời, biến động và không lưu kho" },
+        { "step": "2. Thiết kế Gói dịch vụ", "detail": "Kết hợp hạ tầng, thông tin, dịch vụ cốt lõi và cảm xúc" },
+        { "step": "3. Định vị Ma trận dịch vụ", "detail": "Xác định mức độ tự động hóa so với cá nhân hóa" },
+        { "step": "4. Đồng sáng tạo giá trị", "detail": "Khách hàng trực tiếp tham gia hoàn thiện trải nghiệm" }
+      ],
+      "comparisonTable": {
+        "title": "So sánh Sản xuất Hàng hóa vật chất và Cung ứng Dịch vụ",
+        "headers": ["Tiêu chí", "Sản xuất Hàng hóa vật chất", "Cung ứng Dịch vụ"],
+        "rows": [
+          ["Khả năng lưu kho", "Có thể sản xuất trước và lưu kho dự trữ", "Không thể lưu trữ công suất dư thừa cho ngày mai"],
+          ["Tương tác khách hàng", "Thấp, khách hàng tách rời khỏi nhà máy", "Cao, khách hàng tham gia trực tiếp vào quy trình"],
+          ["Đo lường chất lượng", "Khách quan bằng thông số kỹ thuật đo đạc được", "Mang tính chủ quan cao qua cảm nhận trải nghiệm"]
+        ]
+      },
+      "caseExample": "Trong dịch vụ khám bệnh tại bệnh viện, Gói dịch vụ bao gồm: Cơ sở vật chất (phòng khám sạch sẽ, máy chẩn đoán hình ảnh), Hàng hóa đi kèm (thuốc, hồ sơ xét nghiệm), Thông tin (lịch hẹn điện tử, kết quả trực tuyến), Dịch vụ hiện hữu (chẩn đoán và điều trị chính xác) và Dịch vụ ẩn (cảm giác an tâm, sự ân cần của y bác sĩ).",
+      "commonMisconceptions": [
+        { "misconception": "Sản xuất và dịch vụ là hai lĩnh vực hoàn toàn tách biệt nhau.", "clarification": "Sai. Hầu hết doanh nghiệp hiện đại cung cấp một phổ kết hợp cả sản phẩm hữu hình và dịch vụ đi kèm (ví dụ bán ô tô gắn liền bảo hành, bảo dưỡng và tài chính)." }
+      ],
+      "glossary": [
+        { "term": "Tính dễ hỏng (Perishability)", "definition": "Đặc tính công suất dịch vụ không sử dụng ở hiện tại sẽ mất đi vĩnh viễn không thể tích trữ." },
+        { "term": "Gói dịch vụ", "definition": "Tập hợp hàng hóa, hạ tầng, thông tin và trải nghiệm cung cấp trọn gói cho khách hàng." }
+      ],
+      "reviewQuestions": [
+        "Phân tích chiến lược quản trị để khắc phục từng thách thức của 4 đặc tính IHIP trong ngành khách sạn.",
+        "Vị trí của dịch vụ ngân hàng số thay đổi như thế nào trên Ma trận Quy trình dịch vụ của Schmenner?"
+      ],
+      "references": [
+        "James A. Fitzsimmons, Mona J. Fitzsimmons và Sanjeev Bordoloi, Service Management: Operations, Strategy, Information Technology, McGraw-Hill."
+      ]
+    },
+    {
+      "chapterId": 2,
+      "title": "Chương 2: Thiết kế Quy trình dịch vụ và Sơ đồ dịch vụ (Service Blueprinting)",
+      "syllabusScope": "Cấu trúc Sơ đồ dịch vụ (Service Blueprint), 4 đường ranh giới phân tách (Tương tác, Nhìn thấy, Tương tác nội bộ), điểm tiếp xúc khách hàng (Touchpoints) và cơ chế chống sai lỗi Poka-yoke.",
+      "learningObjectives": [
+        "Thiết kế một Sơ đồ dịch vụ (Service Blueprint) hoàn chỉnh thể hiện rõ luồng hành động của khách hàng, tiền sảnh và hậu cần.",
+        "Phân biệt vai trò của Đường tương tác (Line of Interaction) và Đường nhìn thấy (Line of Visibility).",
+        "Nhận diện điểm dễ xảy ra sai lỗi (Fail Points) và thiết kế giải pháp phòng ngừa sai lỗi (Poka-yoke)."
+      ],
+      "sections": [
+        {
+          "heading": "2.1. Cấu trúc 5 tầng của Sơ đồ dịch vụ (Service Blueprinting)",
+          "content": "Sơ đồ dịch vụ là công cụ trực quan hóa toàn bộ hành trình trải nghiệm dịch vụ theo trục thời gian, chia thành 5 lớp ngăn cách bởi các đường ranh giới: (1) Bằng chứng hữu hình (những gì khách nhìn thấy như không gian, ứng dụng, hóa đơn); (2) Hành động của khách hàng; — ngăn bởi Đường tương tác — (3) Hành động tiền sảnh của nhân viên tiếp xúc trực tiếp (Onstage); — ngăn bởi Đường nhìn thấy (Line of Visibility) — (4) Hành động hậu trường phía sau khách hàng không nhìn thấy (Backstage); — ngăn bởi Đường tương tác nội bộ — (5) Các quy trình hỗ trợ hệ thống (IT, kế toán, cung ứng)."
+        },
+        {
+          "heading": "2.2. Quản trị Điểm dễ sai lỗi và Poka-yoke trong dịch vụ",
+          "content": "Trên Sơ đồ dịch vụ, nhà quản trị đánh dấu rõ các điểm dễ phát sinh lỗi (Fail Points - ký hiệu F) và điểm dễ chờ đợi kéo dài (W). Kỹ thuật Poka-yoke (chống sai lỗi của Shigeo Shingo) được ứng dụng cho cả nhân viên (danh mục kiểm tra điện tử bắt buộc, cảnh báo tự động nhập sai đơn) lẫn khách hàng (máy ATM nhả thẻ trước khi nhả tiền để khách không bao giờ quên thẻ)."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Hành động khách hàng", "detail": "Chuỗi bước từ đặt chỗ, tiếp nhận, sử dụng đến thanh toán" },
+        { "step": "2. Đường nhìn thấy", "detail": "Phân cách hoạt động tiền sảnh (Onstage) và hậu cần (Backstage)" },
+        { "step": "3. Quy trình hỗ trợ", "detail": "Phần mềm CRM, kho hàng và hạ tầng vận hành phía sau" },
+        { "step": "4. Điểm Poka-yoke", "detail": "Gắn cơ chế tự động chặn sai sót tại các điểm dễ lỗi" }
+      ],
+      "comparisonTable": {
+        "title": "Các đường ranh giới trong Sơ đồ dịch vụ (Service Blueprint)",
+        "headers": ["Đường ranh giới", "Phân tách hai khu vực nào?", "Ý nghĩa quản trị"],
+        "rows": [
+          ["Đường tương tác (Line of Interaction)", "Hành động khách hàng và Nhân viên tiền sảnh", "Xác định chính xác mọi điểm chạm (Moments of Truth)"],
+          ["Đường nhìn thấy (Line of Visibility)", "Hoạt động tiền sảnh (Onstage) và Hậu trường (Backstage)", "Quyết định phần nào khách hàng trực tiếp quan sát được"],
+          ["Đường tương tác nội bộ", "Nhân viên hậu trường và Quy trình hỗ trợ hệ thống", "Làm rõ trách nhiệm phối hợp giữa các bộ phận nội bộ"]
+        ]
+      },
+      "caseExample": "Một nhà hàng vẽ Service Blueprint và phát hiện 80% khiếu nại đến từ điểm sai lỗi ghi nhầm món khi khách gọi món lúc cao điểm. Nhà hàng bổ sung cơ chế Poka-yoke bằng máy tính bảng gọi món có hình ảnh minh họa xác nhận ngay tại bàn và tự động đồng bộ xuống màn hình bếp (Backstage), giúp giảm 95% lỗi nhầm món.",
+      "commonMisconceptions": [
+        { "misconception": "Sơ đồ dịch vụ (Service Blueprint) giống hệt lưu đồ quy trình (Flowchart) thông thường.", "clarification": "Sai. Service Blueprint lấy hành trình khách hàng làm trung tâm và phân tầng rõ ranh giới nhìn thấy/không nhìn thấy cùng bằng chứng hữu hình, điều mà Flowchart kỹ thuật thông thường không thể hiện." }
+      ],
+      "glossary": [
+        { "term": "Khoảnh khắc sự thật (Moment of Truth)", "definition": "Mỗi điểm tiếp xúc mà khách hàng hình thành ấn tượng quyết định về chất lượng dịch vụ." },
+        { "term": "Poka-yoke", "definition": "Cơ chế thiết kế thông minh ngăn chặn lỗi do sơ suất con người xảy ra ngay từ đầu." }
+      ],
+      "reviewQuestions": [
+        "Vẽ phác thảo 5 tầng của một Sơ đồ dịch vụ cho quy trình nhận phòng (Check-in) tại khách sạn.",
+        "Nêu 3 ví dụ thực tế về ứng dụng Poka-yoke dành cho khách hàng trong dịch vụ ngân hàng hoặc hàng không."
+      ],
+      "references": [
+        "James A. Fitzsimmons, Mona J. Fitzsimmons và Sanjeev Bordoloi, Service Management, McGraw-Hill."
+      ]
+    },
+    {
+      "chapterId": 3,
+      "title": "Chương 3: Đo lường và Đánh giá Chất lượng dịch vụ",
+      "syllabusScope": "Mô hình 5 khoảng cách chất lượng dịch vụ (GAP Model), thang đo 5 khía cạnh SERVQUAL, phục hồi dịch vụ (Service Recovery) và nghịch lý phục hồi dịch vụ.",
+      "learningObjectives": [
+        "Phân tích 5 khoảng cách (GAP 1 đến GAP 5) trong mô hình chất lượng dịch vụ của Parasuraman, Zeithaml và Berry.",
+        "Vận dụng 5 khía cạnh của thang đo SERVQUAL để thiết kế bảng khảo sát đánh giá chất lượng dịch vụ.",
+        "Xây dựng quy trình Phục hồi dịch vụ chuyên nghiệp nhằm biến sự cố thành cơ hội gia tăng lòng trung thành."
+      ],
+      "sections": [
+        {
+          "heading": "3.1. Mô hình 5 khoảng cách (GAP Model) và Thang đo SERVQUAL",
+          "content": "Chất lượng dịch vụ được định nghĩa là khoảng cách giữa Cảm nhận thực tế (P) và Kỳ vọng ban đầu của khách hàng (E) — đây là Khoảng cách 5 (GAP 5). Để thu hẹp GAP 5, doanh nghiệp phải khắc phục 4 khoảng cách nội bộ: GAP 1 (Khoảng cách lắng nghe: lãnh đạo hiểu sai kỳ vọng khách hàng); GAP 2 (Khoảng cách thiết kế tiêu chuẩn); GAP 3 (Khoảng cách thực thi cung ứng của nhân viên); GAP 4 (Khoảng cách truyền thông hứa hẹn quá mức so với thực tế). Thang đo SERVQUAL đo lường chất lượng qua 5 chiều kích: (1) Sự tin cậy (Reliability - thực hiện đúng cam kết ngay từ đầu, thường quan trọng nhất); (2) Khả năng đáp ứng (Responsiveness); (3) Sự đảm bảo (Assurance); (4) Sự thấu cảm (Empathy); (5) Phương tiện hữu hình (Tangibles)."
+        },
+        {
+          "heading": "3.2. Phục hồi dịch vụ (Service Recovery)",
+          "content": "Do tính không đồng nhất của dịch vụ, sai sót khó tránh khỏi hoàn toàn. Phục hồi dịch vụ là hành động chủ động xin lỗi, khắc phục nhanh, đền bù công bằng và rút kinh nghiệm hệ thống khi xảy ra sự cố. Nghịch lý phục hồi dịch vụ (Service Recovery Paradox) cho thấy một khách hàng gặp sự cố nhưng được xử lý xuất sắc, chân thành và vượt mong đợi có thể trở nên hài lòng và trung thành HƠN cả khách hàng chưa từng gặp sự cố."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. GAP 1: Hiểu khách hàng", "detail": "Nghiên cứu thị trường chuẩn xác kỳ vọng thực tế" },
+        { "step": "2. GAP 2: Thiết kế chuẩn", "detail": "Chuyển hóa kỳ vọng thành tiêu chuẩn quy trình rõ ràng" },
+        { "step": "3. GAP 3: Thực thi đồng nhất", "detail": "Đào tạo, trao quyền và hỗ trợ nhân viên tuyến đầu" },
+        { "step": "4. GAP 4: Truyền thông thật", "detail": "Cam kết quảng cáo khớp đúng năng lực cung ứng" }
+      ],
+      "comparisonTable": {
+        "title": "Năm khía cạnh đo lường chất lượng dịch vụ SERVQUAL",
+        "headers": ["Khía cạnh SERVQUAL", "Nội hàm cốt lõi", "Biểu hiện cụ thể"],
+        "rows": [
+          ["Tin cậy (Reliability)", "Thực hiện dịch vụ chính xác và đáng tin ngay lần đầu", "Giao hàng đúng hẹn, tính hóa đơn không sai sót"],
+          ["Đáp ứng (Responsiveness)", "Sẵn lòng giúp đỡ và phục vụ nhanh chóng", "Phản hồi thắc mắc trong 5 phút, xử lý linh hoạt"],
+          ["Đảm bảo (Assurance)", "Kiến thức, sự lịch thiệp và khả năng tạo niềm tin", "Nhân viên am hiểu chuyên môn, bảo mật dữ liệu tốt"],
+          ["Thấu cảm (Empathy)", "Quan tâm chu đáo và cá nhân hóa tới từng khách", "Nhớ sở thích khách hàng, hỗ trợ tận tình người cao tuổi"],
+          ["Hữu hình (Tangibles)", "Diện mạo cơ sở vật chất, trang thiết bị, nhân viên", "Không gian hiện đại, đồng phục chỉnh tề, ứng dụng mượt mà"]
+        ]
+      },
+      "caseExample": "Một khách sạn 4 sao vô tình gặp sự cố điều hòa ở phòng khách VIP vào buổi tối. Nhân viên lễ tân lập tức xin lỗi chân thành, chủ động nâng hạng miễn phí sang phòng Suite kèm giỏ trái cây và thư tay của quản lý trong vòng 10 phút. Khách hàng đánh giá 5 sao tuyệt đối và trở thành khách quen lâu năm của khách sạn.",
+      "commonMisconceptions": [
+        { "misconception": "Quảng cáo hứa hẹn càng hoành tráng thì càng tốt cho đánh giá chất lượng dịch vụ.", "clarification": "Sai. Hứa hẹn vượt quá năng lực thực tế làm đẩy Kỳ vọng (E) lên quá cao và tạo ra GAP 4 nghiêm trọng, khiến khách hàng thất vọng sâu sắc khi trải nghiệm thực tế (P < E)." }
+      ],
+      "glossary": [
+        { "term": "Thang đo SERVQUAL", "definition": "Bộ công cụ chuẩn hóa đo chất lượng dịch vụ dựa trên chênh lệch Cảm nhận trừ Kỳ vọng trên 5 khía cạnh." },
+        { "term": "Nghịch lý phục hồi dịch vụ", "definition": "Hiện tượng mức độ hài lòng sau khi sự cố được xử lý tuyệt vời còn cao hơn trước khi xảy ra sự cố." }
+      ],
+      "reviewQuestions": [
+        "Giải thích tại sao 'Sự tin cậy' (Reliability) thường chiếm trọng số quan trọng nhất trong 5 khía cạnh SERVQUAL.",
+        "Phân tích 4 bước xử lý khiếu nại hiệu quả giúp tạo ra hiệu ứng Phục hồi dịch vụ tích cực."
+      ],
+      "references": [
+        "Valarie A. Zeithaml, Mary Jo Bitner và Dwayne D. Gremler, Services Marketing, McGraw-Hill.",
+        "James A. Fitzsimmons, Mona J. Fitzsimmons và Sanjeev Bordoloi, Service Management, McGraw-Hill."
+      ]
+    },
+    {
+      "chapterId": 4,
+      "title": "Chương 4: Quản lý Công suất và Nhu cầu dịch vụ",
+      "syllabusScope": "Cân bằng công suất và nhu cầu dịch vụ, chiến lược điều phối nhu cầu (định giá phân tầng, đặt chỗ trước), chiến lược điều chỉnh công suất linh hoạt và Quản trị doanh thu (Yield/Revenue Management).",
+      "learningObjectives": [
+        "Phân tích các công cụ điều tiết nhu cầu (khuyến mãi giờ thấp điểm, đặt chỗ trước, dịch vụ bổ trợ) và điều chỉnh công suất linh hoạt.",
+        "Hiểu bản chất và điều kiện áp dụng thành công hệ thống Quản trị doanh thu (Yield Management).",
+        "Tính toán mức đặt vượt tối ưu (Overbooking) cân bằng giữa chi phí phòng trống và chi phí bồi thường từ chối khách."
+      ],
+      "sections": [
+        {
+          "heading": "4.1. Cân bằng Nhu cầu và Công suất dịch vụ",
+          "content": "Do tính không thể lưu trữ, mất cân bằng cung - cầu dịch vụ gây ra hai tổn thất: khi cầu vượt công suất sẽ mất khách và suy giảm chất lượng; khi công suất dư thừa sẽ lãng phí chi phí cố định. Để quản trị nhu cầu, doanh nghiệp dùng phân khúc thị trường, định giá khuyến mãi giờ thấp điểm (ví dụ vé xem phim sáng thứ 3 rẻ hơn cuối tuần), hệ thống đặt hẹn trước và phát triển dịch vụ bổ trợ. Để điều chỉnh công suất, doanh nghiệp áp dụng lịch ca làm việc linh hoạt theo giờ cao điểm, đào tạo nhân viên đa năng (Cross-training), sử dụng lao động bán thời gian và tăng mức độ tự phục vụ của khách hàng (Self-service)."
+        },
+        {
+          "heading": "4.2. Quản trị Doanh thu (Yield / Revenue Management)",
+          "content": "Quản trị doanh thu là nghệ thuật bán đúng công suất cho đúng khách hàng, vào đúng thời điểm, với mức giá tối đa hóa tổng doanh thu. Mô hình này đặc biệt hiệu quả khi thỏa mãn 5 điều kiện: công suất tương đối cố định, nhu cầu có thể phân đoạn rõ rệt (khách công vụ nhạy cảm thời gian so với khách du lịch nhạy cảm giá), dịch vụ dễ hỏng, có thể bán đặt trước và chi phí biến đổi cận biên rất thấp (hàng không, khách sạn, cho thuê xe). Chính sách Đặt vượt có kiểm soát (Overbooking) bù đắp tỷ lệ khách không đến (No-show) dựa trên xác suất tối ưu chi phí."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Dự báo cầu theo khung giờ", "detail": "Nhận diện giờ cao điểm, thấp điểm và tỷ lệ hủy/vắng mặt" },
+        { "step": "2. Phân đoạn và Định giá động", "detail": "Thiết lập rào cản giá (Rate Fences) giữa các nhóm khách" },
+        { "step": "3. Lập lịch công suất linh hoạt", "detail": "Bố trí nhân sự đa năng, ca kíp và tự phục vụ" },
+        { "step": "4. Tối ưu RevPAR / Yield", "detail": "Đo lường doanh thu trên mỗi đơn vị công suất khả dụng" }
+      ],
+      "comparisonTable": {
+        "title": "Hai nhóm Chiến lược Cân bằng Cung - Cầu Dịch vụ",
+        "headers": ["Hướng tiếp cận", "Các biện pháp thực thi điển hình"],
+        "rows": [
+          ["Quản trị Nhu cầu (Làm phẳng cầu)", "Giảm giá giờ thấp điểm, hệ thống đặt hẹn trước, tách phân khúc khách hàng, tạo dịch vụ thay thế"],
+          ["Quản trị Công suất (Co giãn cung)", "Sắp xếp ca kíp theo biểu đồ tải, nhân viên đa năng, cộng tác viên thời vụ, cho khách tự phục vụ (Kiosk)"]
+        ]
+      },
+      "caseExample": "Một khách sạn 100 phòng ghi nhận doanh thu trên mỗi phòng khả dụng (RevPAR). Thay vì bán đồng giá 1 triệu đồng (đạt 70% công suất = 70 triệu), khách sạn áp dụng Quản trị doanh thu: mở 40 phòng đặt sớm không hoàn hủy giá 850.000đ cho khách du lịch, giữ 50 phòng đặt sát ngày giá 1.350.000đ cho khách công tác, nâng công suất lên 90% và tăng doanh thu lên 101,5 triệu đồng/đêm.",
+      "commonMisconceptions": [
+        { "misconception": "Mục tiêu của Quản trị doanh thu là đạt tỷ lệ lấp đầy công suất 100% bằng mọi giá.", "clarification": "Sai. Lấp đầy 100% bằng cách bán giá quá rẻ làm mất cơ hội phục vụ nhóm khách sẵn lòng trả giá cao vào sát ngày; mục tiêu đúng là tối đa hóa TỔNG DOANH THU (hoặc RevPAR)." }
+      ],
+      "glossary": [
+        { "term": "RevPAR", "definition": "Doanh thu trên mỗi phòng khả dụng (bằng Giá phòng trung bình ADR nhân Tỷ lệ lấp đầy phòng)." },
+        { "term": "Rào cản giá (Rate Fences)", "definition": "Các điều kiện quy định (như đặt trước 14 ngày, không đổi trả) nhằm ngăn khách sẵn lòng trả cao chuyển sang mua vé giá rẻ." }
+      ],
+      "reviewQuestions": [
+        "Phân tích 5 điều kiện ngành để hệ thống Quản trị doanh thu (Yield Management) phát huy hiệu quả cao nhất.",
+        "Làm thế nào doanh nghiệp cân bằng giữa lợi ích kinh tế của chính sách Overbooking và rủi ro làm phật lòng khách hàng?"
+      ],
+      "references": [
+        "James A. Fitzsimmons, Mona J. Fitzsimmons và Sanjeev Bordoloi, Service Management, McGraw-Hill."
+      ]
+    },
+    {
+      "chapterId": 5,
+      "title": "Chương 5: Quản trị Hàng chờ (Queueing Theory)",
+      "syllabusScope": "Cấu trúc hệ thống xếp hàng, phân phối Poisson và hàm mũ, mô hình hàng chờ M/M/1 và M/M/s, định luật Little và tâm lý học chờ đợi của David Maister.",
+      "learningObjectives": [
+        "Phân tích các thành phần cơ bản của hệ thống hàng chờ (tốc độ đến lambda, tốc độ phục vụ mu, số kênh s và kỷ luật xếp hàng).",
+        "Tính toán các chỉ số vận hành cơ bản của mô hình M/M/1 (mức sử dụng rho, thời gian chờ trung bình Wq, độ dài hàng Lq) và vận dụng Định luật Little.",
+        "Áp dụng các nguyên lý tâm lý học chờ đợi để giảm cảm giác sốt ruột của khách hàng ngay cả khi không thể giảm thêm thời gian vật lý."
+      ],
+      "sections": [
+        {
+          "heading": "5.1. Mô hình toán học Hàng chờ (M/M/1) và Định luật Little",
+          "content": "Trong hệ thống xếp hàng 1 kênh tiêu chuẩn M/M/1 (khách đến theo phân phối Poisson tốc độ trung bình lambda, thời gian phục vụ phân phối hàm mũ tốc độ mu, điều kiện ổn định rho = lambda / mu < 1): Hệ số sử dụng quầy là rho = lambda / mu; Số khách trung bình trong hệ thống L = lambda / (mu - lambda); Độ dài hàng đợi trung bình Lq = lambda^2 / [mu * (mu - lambda)]; Thời gian chờ trung bình trong hàng Wq = Lq / lambda. Định luật Little thiết lập quan hệ phổ quát giữa số khách trung bình, tốc độ đến và thời gian lưu: L = lambda * W. Khi hệ số sử dụng tiến sát 100%, độ dài hàng chờ tăng vọt theo hàm phi tuyến."
+        },
+        {
+          "heading": "5.2. Tâm lý học Chờ đợi (David Maister) và Thiết kế hàng xếp",
+          "content": "Chất lượng trải nghiệm chờ đợi phụ thuộc vào 'thời gian cảm nhận' chứ không chỉ thời gian đồng hồ. Các nguyên lý nổi tiếng của David Maister chỉ ra: (1) Thời gian nhàn rỗi cảm thấy dài hơn thời gian bận rộn (đặt gương cạnh thang máy, phát màn hình thông tin, cho xem thực đơn khi chờ bàn); (2) Chờ đợi không rõ thời hạn dài hơn chờ đợi biết trước thời gian; (3) Chờ đợi không công bằng gây bức xúc hơn chờ đợi công bằng (sử dụng mô hình một hàng chung phân phối vào nhiều quầy thay vì nhiều hàng tách biệt dễ gây tâm lý 'hàng bên cạnh đi nhanh hơn' - Jockeying)."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Đo lambda và mu", "detail": "Thống kê tốc độ khách đến và tốc độ phục vụ thực tế" },
+        { "step": "2. Kiểm tra điều kiện ổn định", "detail": "Bảo đảm tổng công suất phục vụ s.mu > tốc độ đến lambda" },
+        { "step": "3. Tối ưu số kênh s", "detail": "Cân bằng chi phí mở thêm quầy với chi phí chờ của khách" },
+        { "step": "4. Cải thiện tâm lý chờ", "detail": "Báo số thứ tự minh bạch, không gian chờ tiện nghi" }
+      ],
+      "comparisonTable": {
+        "title": "Phân biệt ba hành vi tâm lý của khách hàng trong Hàng chờ",
+        "headers": ["Thuật ngữ", "Mô tả hành vi khách hàng", "Biện pháp quản trị khắc phục"],
+        "rows": [
+          ["Balking (Ngại không vào)", "Thấy hàng quá dài nên quyết định bỏ đi ngay không xếp hàng", "Hiển thị thời gian chờ ước tính, mở đặt lịch hẹn trước"],
+          ["Reneging (Bỏ cuộc giữa chừng)", "Đã vào hàng nhưng chờ quá lâu nên sốt ruột rời đi", "Thông báo tiến độ phục vụ minh bạch, bố trí thêm quầy cao điểm"],
+          ["Jockeying (Nhảy hàng)", "Chuyển qua lại giữa nhiều hàng song song để tìm hàng nhanh hơn", "Chuyển sang mô hình MỘT hàng chung cấp số tự động cho nhiều quầy"]
+        ]
+      },
+      "caseExample": "Tại một phòng giao dịch có 1 quầy phục vụ (M/M/1), trung bình có lambda = 12 khách/giờ đến và nhân viên phục vụ được mu = 15 khách/giờ. Mức độ sử dụng quầy là rho = 12 / 15 = 80%. Số khách trung bình trong hệ thống L = 12 / (15 - 12) = 4 khách; số khách trung bình đang xếp hàng Lq = 144 / (15 x 3) = 3,2 khách; thời gian chờ trung bình Wq = 3,2 / 12 = 0,267 giờ (khoảng 16 phút).",
+      "commonMisconceptions": [
+        { "misconception": "Để tiết kiệm chi phí nhất, nên thiết kế nhân viên quầy giao dịch bận rộn 98% đến 100% thời gian.", "clarification": "Sai. Trong lý thuyết hàng chờ ngẫu nhiên, khi mức độ sử dụng rho vượt quá 85% đến 90%, thời gian chờ và độ dài hàng đợi tăng vọt tiến ra vô cùng, gây mất khách nghiêm trọng." }
+      ],
+      "glossary": [
+        { "term": "Định luật Little", "definition": "Công thức L = lambda x W liên kết số đơn vị trung bình trong hệ thống với tốc độ đến và thời gian lưu trung bình." },
+        { "term": "Kỷ luật hàng chờ", "definition": "Quy tắc chọn người kế tiếp được phục vụ (thường là FCFS - đến trước phục vụ trước, hoặc ưu tiên cấp cứu)." }
+      ],
+      "reviewQuestions": [
+        "Giải thích tại sao mô hình một hàng chờ duy nhất phục vụ bởi 3 quầy (M/M/3) luôn cho thời gian chờ trung bình và phương sai thời gian chờ thấp hơn 3 hàng tách biệt.",
+        "Trình bày 5 nguyên lý tâm lý học chờ đợi của David Maister và ví dụ ứng dụng tại sân bay hoặc bệnh viện."
+      ],
+      "references": [
+        "James A. Fitzsimmons, Mona J. Fitzsimmons và Sanjeev Bordoloi, Service Management, McGraw-Hill.",
+        "David H. Maister, The Psychology of Waiting Lines."
+      ]
+    },
+    {
+      "chapterId": 6,
+      "title": "Chương 6: Tinh gọn trong Sản xuất và Dịch vụ (Lean và JIT)",
+      "syllabusScope": "Triết lý Hệ thống sản xuất Toyota (TPS), nhận diện và loại bỏ 7 loại lãng phí (Muda), hệ thống kéo Kanban, chuyển đổi nhanh SMED, sản xuất bình chuẩn hóa Heijunka và Lean Service.",
+      "learningObjectives": [
+        "Nhận diện đầy đủ 7 loại lãng phí kinh điển (Muda) trong cả nhà máy sản xuất và văn phòng dịch vụ.",
+        "Phân biệt cơ chế Đẩy (Push) với cơ chế Kéo (Pull) vận hành bằng thẻ Kanban.",
+        "Hiểu vai trò của chuyển đổi nhanh SMED và chuẩn hóa công việc trong mục tiêu sản xuất đúng thời điểm (Just-In-Time)."
+      ],
+      "sections": [
+        {
+          "heading": "6.1. Triết lý Lean và 7 Loại lãng phí (TIMWOOD)",
+          "content": "Sản xuất và dịch vụ Tinh gọn (Lean) bắt nguồn từ Hệ thống sản xuất Toyota (TPS), hướng tới tối đa hóa giá trị khách hàng thông qua việc loại bỏ triệt để mọi hoạt động không tạo ra giá trị gia tăng (Muda). Bảy loại lãng phí kinh điển (nhớ bằng cụm từ TIMWOOD) gồm: (1) Vận chuyển không cần thiết (Transportation); (2) Tồn kho dư thừa (Inventory); (3) Thao tác thừa của con người (Motion); (4) Chờ đợi (Waiting); (5) Sản xuất thừa (Overproduction - loại lãng phí tồi tệ nhất vì kéo theo mọi lãng phí khác); (6) Xử lý thừa / Gia công quá yêu cầu (Over-processing); (7) Sai lỗi và làm lại (Defects). Ngày nay thường bổ sung lãng phí thứ 8 là Không tận dụng trí tuệ nhân viên."
+        },
+        {
+          "heading": "6.2. Hệ thống Kéo Kanban, JIT và SMED",
+          "content": "Hệ thống Just-In-Time (JIT) chỉ sản xuất đúng mặt hàng, đúng số lượng, tại đúng thời điểm công đoạn sau yêu cầu. Khác với hệ thống Đẩy (sản xuất theo dự báo rồi đẩy sang khâu sau gây ứ đọng bán thành phẩm), hệ thống Kéo dùng thẻ tín hiệu Kanban truyền ngược từ khách hàng/công đoạn sau về công đoạn trước để kích hoạt sản xuất. Kỹ thuật SMED (Chuyển đổi khuôn dưới 10 phút) giúp giảm mạnh thời gian cài đặt máy, cho phép sản xuất lô nhỏ linh hoạt và đáp ứng nhanh đơn hàng đa dạng."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Xác định giá trị", "detail": "Định nghĩa chính xác thứ khách hàng sẵn sàng trả tiền" },
+        { "step": "2. Vẽ Sơ đồ dòng giá trị (VSM)", "detail": "Phơi bày mọi nút thắt và 7 loại lãng phí Muda" },
+        { "step": "3. Tạo dòng chảy và Hệ kéo", "detail": "Áp dụng Kanban, SMED và cân bằng tải Heijunka" },
+        { "step": "4. Theo đuổi sự hoàn hảo", "detail": "Cải tiến liên tục gắn với quyền dừng chuyền Andon" }
+      ],
+      "comparisonTable": {
+        "title": "So sánh Hệ thống Đẩy (Push) và Hệ thống Kéo (Pull / Kanban)",
+        "headers": ["Tiêu chí", "Hệ thống Đẩy (Push)", "Hệ thống Kéo (Pull - Lean/JIT)"],
+        "rows": [
+          ["Tín hiệu kích hoạt", "Lịch sản xuất dựa trên dự báo nhu cầu (MRP)", "Nhu cầu thực tế phát sinh từ công đoạn sau hoặc khách hàng"],
+          ["Mức tồn kho bán thành phẩm", "Cao, dùng tồn kho che giấu trục trặc quy trình", "Rất thấp, phơi bày ngay lỗi chất lượng để xử lý tận gốc"],
+          ["Kích cỡ lô sản xuất", "Lô lớn để giảm số lần chuyển đổi máy", "Lô nhỏ nhờ kỹ thuật chuyển đổi nhanh SMED"]
+        ]
+      },
+      "caseExample": "Một bệnh viện áp dụng Lean Service vào quy trình tiếp nhận xét nghiệm máu: vẽ Sơ đồ dòng giá trị phát hiện mẫu bệnh phẩm bị gom chờ đủ 30 ống mới chuyển xuống phòng xét nghiệm (lãng phí chờ đợi và vận chuyển lô lớn). Khi chuyển sang vận chuyển liên tục từng lô nhỏ và bố trí trạm lấy mẫu sát phòng xét nghiệm, thời gian trả kết quả giảm từ 120 phút xuống còn 35 phút.",
+      "commonMisconceptions": [
+        { "misconception": "Lean có nghĩa là cắt giảm nhân sự và ép công nhân làm việc cật lực hơn.", "clarification": "Sai hoàn toàn. Lean tôn trọng con người, tập trung loại bỏ các thao tác vô ích, chờ đợi và quy trình rườm rà để nhân viên làm việc THÔNG MINH hơn, an toàn hơn và tạo nhiều giá trị hơn." }
+      ],
+      "glossary": [
+        { "term": "Kanban", "definition": "Thẻ tín hiệu trực quan điều phối dòng vật tư và giới hạn mức bán thành phẩm trong hệ thống kéo." },
+        { "term": "Jidoka", "definition": "Tự động hóa có trí tuệ con người: máy móc tự động dừng ngay lập tức khi phát hiện lỗi để không tạo hàng phế phẩm." }
+      ],
+      "reviewQuestions": [
+        "Giải thích lý do 'Sản xuất thừa' (Overproduction) được Toyota xem là nguồn gốc nghiêm trọng nhất trong 7 loại lãng phí.",
+        "Nêu 3 ví dụ về lãng phí Muda trong quy trình hành chính văn phòng hoặc dịch vụ tài chính và cách khắc phục bằng Lean."
+      ],
+      "references": [
+        "James P. Womack và Daniel T. Jones, Lean Thinking, Free Press.",
+        "Jeffrey K. Liker, The Toyota Way, McGraw-Hill."
+      ]
+    },
+    {
+      "chapterId": 7,
+      "title": "Chương 7: Phương pháp 5S và Cải tiến liên tục Kaizen",
+      "syllabusScope": "Năm bước thực hành 5S (Seiri, Seiton, Seiso, Seiketsu, Shitsuke), quản lý trực quan (Visual Management), triết lý Kaizen, Gemba và nhóm chất lượng QCC.",
+      "learningObjectives": [
+        "Giải thích chính xác ý nghĩa và nội dung thực hành của từng bước trong 5S từ Sàng lọc đến Sẵn sàng.",
+        "Phân biệt cải tiến liên tục Kaizen (từng bước nhỏ, mọi người tham gia) với đổi mới đột phá Innovation.",
+        "Vận dụng nguyên tắc 'Đi đến hiện trường Gemba' để giải quyết vấn đề thực chất thay vì chỉ xem báo cáo trên giấy."
+      ],
+      "sections": [
+        {
+          "heading": "7.1. Phương pháp quản lý nơi làm việc 5S",
+          "content": "5S là nền tảng kỷ luật trực quan cho mọi hệ thống Lean và TQM, gồm 5 bước liên hoàn: (1) Sàng lọc (Seiri) — phân loại và loại bỏ mọi vật dụng không cần thiết khỏi khu vực làm việc bằng kỹ thuật 'Thẻ đỏ'; (2) Sắp xếp (Seiton) — quy định vị trí cố định cho mọi thứ còn lại theo nguyên tắc 'dễ tìm, dễ thấy, dễ lấy, dễ trả lại' trong 30 giây; (3) Sạch sẽ (Seiso) — vệ sinh máy móc và môi trường gắn liền với kiểm tra phát hiện sớm hư hỏng, rò rỉ; (4) Săn sóc (Seiketsu) — chuẩn hóa 3S đầu tiên thành quy trình, bảng trực quan và lịch kiểm tra; (5) Sẵn sàng (Shitsuke) — rèn luyện ý thức tự giác và thói quen duy trì bền vững hàng ngày."
+        },
+        {
+          "heading": "7.2. Triết lý Cải tiến liên tục Kaizen và Gemba",
+          "content": "Kaizen (Kai = thay đổi, Zen = tốt hơn) là triết lý cải tiến nhỏ, liên tục, ít tốn kém nhưng diễn ra hàng ngày với sự tham gia của tất cả nhân viên từ tổng giám đốc đến công nhân trực tiếp. Trung tâm của Kaizen là Gemba — nơi thực sự diễn ra hoạt động tạo giá trị (phân xưởng, quầy giao dịch, bệnh phòng). Khi có sự cố, nhà quản trị phải đi xuống Gemba, quan sát hiện vật thực tế (Gembutsu) và kiểm chứng dữ liệu thực (Genjitsu) theo nguyên tắc '3 Hiện' thay vì ngồi phòng họp suy đoán."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Sàng lọc (Seiri)", "detail": "Loại bỏ hoàn toàn đồ thừa bằng kỹ thuật dán thẻ đỏ" },
+        { "step": "2. Sắp xếp (Seiton)", "detail": "Kẻ vạch, đánh nhãn và bố trí dụng cụ tìm trong 30 giây" },
+        { "step": "3. Sạch sẽ (Seiso)", "detail": "Vệ sinh kết hợp bảo dưỡng phòng ngừa phát hiện lỗi sớm" },
+        { "step": "4. Săn sóc và Sẵn sàng", "detail": "Chuẩn hóa trực quan và hình thành văn hóa tự giác bền vững" }
+      ],
+      "comparisonTable": {
+        "title": "So sánh Cải tiến liên tục (Kaizen) và Đổi mới đột phá (Innovation)",
+        "headers": ["Tiêu chí", "Kaizen (Cải tiến liên tục)", "Innovation (Đổi mới đột phá)"],
+        "rows": [
+          ["Nhịp độ và Quy mô", "Các bước nhỏ, diễn ra đều đặn hàng ngày", "Bước nhảy lớn, diễn ra theo từng giai đoạn dự án"],
+          ["Chi phí đầu tư", "Thấp, tận dụng sáng kiến và nguồn lực hiện có", "Cao, đòi hỏi đầu tư lớn về vốn và công nghệ mới"],
+          ["Chủ thể tham gia", "Toàn bộ nhân viên ở mọi cấp bậc", "Chủ yếu do đội ngũ R&D, chuyên gia và ban lãnh đạo"]
+        ]
+      },
+      "caseExample": "Một xưởng bảo dưỡng ô tô triển khai 5S bằng cách làm bảng treo dụng cụ có vẽ bóng hình (Shadow Board) ngay cạnh cầu nâng. Kỹ thuật viên không còn mất trung bình 12 phút mỗi ca để đi tìm cờ-lê hay thiết bị đo, đồng thời phát hiện ngay lập tức nếu có dụng cụ bị thất lạc vào cuối ngày.",
+      "commonMisconceptions": [
+        { "misconception": "5S chỉ là chiến dịch tổng vệ sinh quét dọn nhà xưởng đón đoàn kiểm tra.", "clarification": "Sai. Vệ sinh chỉ là S3 (Seiso). Mục tiêu sâu xa của 5S là chuẩn hóa quản lý trực quan, rút ngắn thời gian thao tác, nâng cao an toàn lao động và phát hiện sớm bất thường thiết bị." }
+      ],
+      "glossary": [
+        { "term": "Gemba", "definition": "Nơi thực tế diễn ra quá trình sản xuất sản phẩm hoặc phục vụ khách hàng." },
+        { "term": "Thẻ đỏ (Red Tagging)", "definition": "Công cụ trong bước Sàng lọc dùng đánh dấu vật dụng không rõ nhu cầu để xem xét thanh lý hoặc di dời." }
+      ],
+      "reviewQuestions": [
+        "Tại sao bước S5 (Sẵn sàng - Shitsuke) thường được đánh giá là bước khó duy trì nhất khi triển khai 5S tại doanh nghiệp?",
+        "Phân tích mối quan hệ bổ trợ giữa Kaizen và Đổi mới đột phá trong chiến lược duy trì lợi thế cạnh tranh dài hạn."
+      ],
+      "references": [
+        "Masaaki Imai, Gemba Kaizen: A Commonsense Approach to a Continuous Improvement Strategy, McGraw-Hill."
+      ]
+    },
+    {
+      "chapterId": 8,
+      "title": "Chương 8: Quản trị Chuỗi cung ứng tích hợp (SCM)",
+      "syllabusScope": "Cấu trúc chuỗi cung ứng, hiệu ứng cái roi da (Bullwhip Effect), chiến lược thu mua và lựa chọn nhà cung cấp, mô hình SCOR, logistics ngược và chuỗi cung ứng xanh bền vững.",
+      "learningObjectives": [
+        "Giải thích cơ chế hình thành Hiệu ứng cái roi da (Bullwhip Effect) và 4 nhóm giải pháp khắc phục.",
+        "So sánh các chiến lược chuỗi cung ứng (nhiều nhà cung cấp, ít nhà cung cấp chiến lược, tích hợp dọc, mạng lưới Keiretsu).",
+        "Hiểu vai trò của Logistics ngược (Reverse Logistics) và mô hình tham chiếu SCOR trong đo lường hiệu suất chuỗi cung ứng."
+      ],
+      "sections": [
+        {
+          "heading": "8.1. Quản trị Chuỗi cung ứng và Hiệu ứng cái roi da (Bullwhip Effect)",
+          "content": "Quản trị chuỗi cung ứng (SCM) tích hợp dòng vật chất, dòng thông tin và dòng tài chính xuyên suốt từ nhà cung cấp nguyên liệu thô, nhà sản xuất, trung tâm phân phối, nhà bán lẻ đến khách hàng cuối cùng. Một hiện tượng kinh điển gây thiệt hại lớn trong chuỗi cung ứng là Hiệu ứng cái roi da (Bullwhip Effect): biến động nhỏ về nhu cầu ở khâu bán lẻ bị khuếch đại ngày càng dữ dội khi truyền ngược lên nhà phân phối, nhà máy và nhà cung ứng nguyên liệu. Bốn nguyên nhân chính gồm: cập nhật dự báo tách rời từng khâu, đặt hàng theo lô lớn, biến động giá do khuyến mãi đột xuất và tâm lý đặt khống tranh giành nguồn hàng khi lo thiếu hụt. Giải pháp cốt lõi là chia sẻ dữ liệu bán hàng điểm bán (POS) theo thời gian thực, áp dụng chính sách giá ổn định hàng ngày (EDLP) và cơ chế Nhà cung cấp quản lý tồn kho (VMI)."
+        },
+        {
+          "heading": "8.2. Mô hình SCOR và Chuỗi cung ứng bền vững",
+          "content": "Mô hình SCOR chuẩn hóa các quy trình chuỗi cung ứng theo 5 trụ cột: Hoạch định (Plan), Thu mua (Source), Sản xuất (Make), Giao nhận (Deliver) và Thu hồi trả lại (Return). Chuỗi cung ứng hiện đại ngày càng chú trọng Logistics ngược (thu hồi sản phẩm lỗi, bao bì tái sử dụng, tái chế linh kiện theo mô hình kinh tế tuần hoàn) và đo lường bằng các chỉ tiêu như Vòng quay hàng tồn kho và Thời gian chuyển đổi tiền mặt (Cash-to-Cash Cycle Time)."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Plan (Hoạch định)", "detail": "Cân đối cung cầu toàn chuỗi dựa trên dữ liệu POS chung" },
+        { "step": "2. Source (Thu mua)", "detail": "Đánh giá, chọn lọc và phát triển đối tác cung ứng tin cậy" },
+        { "step": "3. Make và Deliver", "detail": "Sản xuất tinh gọn và tối ưu vận tải, kho bãi đa phương thức" },
+        { "step": "4. Return (Logistics ngược)", "detail": "Quản lý đổi trả, bảo hành và tái chế bền vững" }
+      ],
+      "comparisonTable": {
+        "title": "So sánh Chiến lược Nhiều nhà cung cấp và Ít nhà cung cấp chiến lược",
+        "headers": ["Đặc điểm", "Nhiều nhà cung cấp", "Ít nhà cung cấp đối tác dài hạn"],
+        "rows": [
+          ["Tiêu chí chọn chính", "Cạnh tranh báo giá thấp nhất theo từng đợt", "Chất lượng ổn định, giao hàng JIT, đồng phát triển sản phẩm"],
+          ["Mối quan hệ", "Ngắn hạn, giao dịch tách biệt", "Hợp tác chiến lược lâu dài, chia sẻ dữ liệu tồn kho và công nghệ"],
+          ["Rủi ro chính", "Chất lượng thiếu đồng đều, thiếu gắn kết khi khan hiếm", "Chi phí chuyển đổi cao nếu đối tác gặp gián đoạn cung ứng"]
+        ]
+      },
+      "caseExample": "Một chuỗi siêu thị lớn kết nối trực tiếp dữ liệu bán lẻ tại quầy thu ngân (POS) với hệ thống kế hoạch của nhà sản xuất hàng tiêu dùng qua cơ chế VMI (Vendor-Managed Inventory). Nhờ thấy ngay sức mua thực từng ngày thay vì chờ đơn hàng gộp theo tháng, nhà sản xuất giảm được 32% tồn kho an toàn và xóa bỏ tình trạng đứt hàng dịp lễ.",
+      "commonMisconceptions": [
+        { "misconception": "Logistics và Quản trị chuỗi cung ứng (SCM) là hai khái niệm đồng nghĩa.", "clarification": "Sai. Logistics tập trung vào vận tải, lưu kho, giao nhận và đóng gói; còn SCM có phạm vi rộng hơn nhiều, bao trùm cả logistics, hoạch định sản xuất, thu mua, hợp tác đối tác và tích hợp dòng thông tin/tài chính xuyên suốt." }
+      ],
+      "glossary": [
+        { "term": "Hiệu ứng Bullwhip", "definition": "Hiện tượng dao động đơn đặt hàng bị khuếch đại dần khi đi ngược dòng chuỗi cung ứng từ người tiêu dùng về nhà cung cấp." },
+        { "term": "VMI (Vendor-Managed Inventory)", "definition": "Mô hình trong đó nhà cung cấp chịu trách nhiệm theo dõi và chủ động bổ sung hàng tồn kho tại điểm bán của khách hàng." }
+      ],
+      "reviewQuestions": [
+        "Phân tích 4 nguyên nhân gây ra Hiệu ứng cái roi da (Bullwhip Effect) và đề xuất giải pháp cụ thể cho từng nguyên nhân.",
+        "Trình bày sự khác biệt giữa chuỗi cung ứng hiệu quả chi phí (Efficient) và chuỗi cung ứng đáp ứng nhanh (Responsive) theo Marshall Fisher."
+      ],
+      "references": [
+        "Sunil Chopra, Supply Chain Management: Strategy, Planning, and Operation, Pearson.",
+        "Jay Heizer, Barry Render và Chuck Munson, Operations Management, Pearson."
+      ]
+    },
+    {
+      "chapterId": 9,
+      "title": "Chương 9: Chuyển đổi số và Tự động hóa trong Dịch vụ và Sản xuất",
+      "syllabusScope": "Công nghiệp 4.0 trong sản xuất thông minh, Internet vạn vật (IoT), Trí tuệ nhân tạo (AI) trong dự báo và bảo trì dự đoán, tự động hóa quy trình nghiệp vụ (RPA), Bản sao số (Digital Twin) và trải nghiệm đa kênh hợp nhất (Omnichannel).",
+      "learningObjectives": [
+        "Phân tích ứng dụng thực tiễn của IoT, AI và Digital Twin trong nâng cao năng suất và giảm thời gian dừng máy.",
+        "Hiểu cơ chế hoạt động của Tự động hóa quy trình bằng robot phần mềm (RPA) trong các dịch vụ tài chính, hành chính và chăm sóc khách hàng.",
+        "Phân biệt bán hàng đa kênh rời rạc (Multichannel) với đa kênh hợp nhất (Omnichannel) lấy dữ liệu khách hàng làm trung tâm."
+      ],
+      "sections": [
+        {
+          "heading": "9.1. Công nghiệp 4.0 trong Sản xuất thông minh",
+          "content": "Chuyển đổi số sản xuất kết hợp công nghệ vật lý và công nghệ số: Cảm biến Internet vạn vật (IoT) thu thập liên tục nhiệt độ, độ rung và năng lượng tiêu thụ của máy móc; Trí tuệ nhân tạo (AI) phân tích dữ liệu đó để thực hiện Bảo trì dự đoán (Predictive Maintenance - cảnh báo linh kiện sắp hỏng trước khi gây dừng chuyền thay vì chờ hỏng mới sửa); Bản sao số (Digital Twin) mô phỏng toàn bộ dây chuyền trên máy tính để thử nghiệm tối ưu kịch bản vận hành mà không tốn chi phí gián đoạn thực tế."
+        },
+        {
+          "heading": "9.2. Tự động hóa Dịch vụ (RPA) và Trải nghiệm Đa kênh hợp nhất (Omnichannel)",
+          "content": "Trong lĩnh vực dịch vụ, Tự động hóa quy trình bằng robot phần mềm (RPA) tự động hóa các tác vụ văn phòng lặp đi lặp lại theo quy tắc (nhập liệu hóa đơn, đối soát giao dịch, xử lý hồ sơ bảo hiểm), giúp giảm sai sót xuống gần bằng 0 và giải phóng nhân viên cho công việc tư vấn sáng tạo. Về trải nghiệm khách hàng, mô hình Đa kênh hợp nhất (Omnichannel) đồng bộ xuyên suốt dữ liệu giữa website, ứng dụng di động, mạng xã hội và cửa hàng vật lý (ví dụ mua trực tuyến nhận tại cửa hàng, đổi trả bất kỳ điểm bán nào với lịch sử khách hàng liền mạch)."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Số hóa dữ liệu", "detail": "Chuyển hồ sơ giấy và cảm biến hiện trường thành dữ liệu số" },
+        { "step": "2. Kết nối IoT và ERP", "detail": "Đồng bộ thời gian thực giữa xưởng, kho và điểm bán" },
+        { "step": "3. Phân tích AI và RPA", "detail": "Dự báo cầu thông minh, bảo trì dự đoán và tự động nghiệp vụ" },
+        { "step": "4. Trải nghiệm Omnichannel", "detail": "Phục vụ cá nhân hóa liền mạch trên mọi điểm chạm" }
+      ],
+      "comparisonTable": {
+        "title": "Phân biệt Bán hàng Đa kênh (Multichannel) và Đa kênh hợp nhất (Omnichannel)",
+        "headers": ["Tiêu chí", "Đa kênh tách rời (Multichannel)", "Đa kênh hợp nhất (Omnichannel)"],
+        "rows": [
+          ["Trọng tâm", "Tập trung vào từng kênh bán độc lập", "Lấy trải nghiệm liền mạch của khách hàng làm trung tâm"],
+          ["Đồng bộ dữ liệu", "Dữ liệu tồn kho, giỏ hàng và điểm thưởng tách rời giữa web và cửa hàng", "Đồng bộ tức thời trên một hồ sơ khách hàng duy nhất"],
+          ["Ví dụ trải nghiệm", "Mua trên web không được đổi trả trực tiếp tại cửa hàng gần nhà", "Đặt trên ứng dụng, kiểm tra tồn kho thực và nhận hàng tại cửa hàng sau 30 phút"]
+        ]
+      },
+      "caseExample": "Một nhà máy chế biến thực phẩm gắn cảm biến IoT đo độ rung và nhiệt độ lên 40 động cơ băng tải kết hợp thuật toán học máy. Hệ thống phát hiện dấu hiệu mòn vòng bi sớm trước 14 ngày, giúp đội bảo trì thay thế vào ngày nghỉ định kỳ và tránh được sự cố dừng dây chuyền đột xuất trị giá hàng trăm triệu đồng.",
+      "commonMisconceptions": [
+        { "misconception": "Chuyển đổi số đơn giản là mua phần mềm đắt tiền hoặc cài đặt máy móc tự động mới.", "clarification": "Sai. Công nghệ chỉ là công cụ; chuyển đổi số thành công đòi hỏi đồng thời tái thiết kế quy trình nghiệp vụ, nâng cấp năng lực số cho nhân sự và xây dựng văn hóa ra quyết định dựa trên dữ liệu." }
+      ],
+      "glossary": [
+        { "term": "Bảo trì dự đoán (Predictive Maintenance)", "definition": "Sử dụng cảm biến IoT và phân tích dữ liệu để dự báo chính xác thời điểm thiết bị cần bảo dưỡng trước khi hỏng hóc." },
+        { "term": "RPA (Robotic Process Automation)", "definition": "Công nghệ sử dụng phần mềm tự động thực hiện các thao tác lặp lại có quy tắc trên giao diện ứng dụng doanh nghiệp." },
+        { "term": "Bản sao số (Digital Twin)", "definition": "Mô hình ảo đồng bộ thời gian thực với tài sản hoặc quy trình vật lý phục vụ mô phỏng và tối ưu hóa." }
+      ],
+      "reviewQuestions": [
+        "So sánh Bảo trì khắc phục (chờ hỏng mới sửa), Bảo trì phòng ngừa định kỳ và Bảo trì dự đoán dựa trên IoT và AI.",
+        "Phân tích những thách thức về bảo mật dữ liệu và đào tạo nhân lực khi doanh nghiệp dịch vụ triển khai chuyển đổi số."
+      ],
+      "references": [
+        "Klaus Schwab, The Fourth Industrial Revolution, Crown Business.",
+        "James A. Fitzsimmons, Mona J. Fitzsimmons và Sanjeev Bordoloi, Service Management, McGraw-Hill."
+      ]
+    }
+  ]
+}

@@ -82,7 +82,7 @@ export default function HomePage({ onNavigate }) {
       
       {/* 1. HERO BANNER - 3D DEPTH */}
       <section className="relative overflow-hidden bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 text-white rounded-3xl mx-4 sm:mx-6 lg:mx-8 mt-6 p-8 sm:p-12 lg:p-16 border border-slate-800 shadow-2xl">
-        {/* Glow & 3D background shapes */}
+        {/* Glow và 3D background shapes */}
         <div className="absolute top-0 right-0 -mt-10 -mr-10 w-96 h-96 bg-blue-600/20 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute bottom-0 left-1/4 -mb-10 w-80 h-80 bg-cyan-500/20 rounded-full blur-3xl pointer-events-none" />
 
@@ -100,7 +100,7 @@ export default function HomePage({ onNavigate }) {
           </h1>
 
           <p className="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
-            Nền tảng số hóa kiến thức quản trị kinh doanh hiện đại, tích hợp ngân hàng <strong>1.500 câu hỏi trắc nghiệm</strong> phân tầng Bloom, thư viện giáo trình đầy đủ định dạng và công cụ luyện thi thông minh.
+            Nền tảng số hóa kiến thức quản trị kinh doanh hiện đại, tích hợp ngân hàng <strong>450 câu hỏi trắc nghiệm</strong> phân tầng Bloom chuẩn hóa, thư viện giáo trình 45 chương chuyên sâu và công cụ luyện thi thông minh.
           </p>
 
           {/* Quick CTA Actions */}
@@ -110,7 +110,7 @@ export default function HomePage({ onNavigate }) {
               className="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-blue-600 via-blue-500 to-cyan-500 hover:from-blue-700 hover:to-cyan-600 text-white font-bold text-sm sm:text-base shadow-xl shadow-blue-500/30 flex items-center space-x-2.5 transition-all transform hover:-translate-y-0.5"
             >
               <CheckCircle2 className="w-5 h-5 text-cyan-200" />
-              <span>Bắt đầu Luyện thi 1.500 câu</span>
+              <span>Bắt đầu Luyện thi 450 câu</span>
               <ArrowRight className="w-4 h-4 ml-1" />
             </button>
 
@@ -126,20 +126,20 @@ export default function HomePage({ onNavigate }) {
           {/* Quick Stats Badges */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-8 border-t border-slate-800/80">
             <div className="bg-slate-900/60 p-3.5 rounded-2xl border border-slate-800">
-              <span className="text-2xl sm:text-3xl font-extrabold text-cyan-400">1.500</span>
-              <span className="block text-xs text-slate-400 mt-0.5">Câu hỏi trắc nghiệm</span>
+              <span className="text-2xl sm:text-3xl font-extrabold text-cyan-400">450</span>
+              <span className="block text-xs text-slate-400 mt-0.5">Câu hỏi chuẩn hóa</span>
             </div>
             <div className="bg-slate-900/60 p-3.5 rounded-2xl border border-slate-800">
               <span className="text-2xl sm:text-3xl font-extrabold text-blue-400">5 Môn</span>
               <span className="block text-xs text-slate-400 mt-0.5">Chuyên ngành độc lập</span>
             </div>
             <div className="bg-slate-900/60 p-3.5 rounded-2xl border border-slate-800">
-              <span className="text-2xl sm:text-3xl font-extrabold text-emerald-400">300</span>
-              <span className="block text-xs text-slate-400 mt-0.5">Câu chuẩn mỗi môn</span>
+              <span className="text-2xl sm:text-3xl font-extrabold text-emerald-400">90</span>
+              <span className="block text-xs text-slate-400 mt-0.5">Câu học thuật/môn</span>
             </div>
             <div className="bg-slate-900/60 p-3.5 rounded-2xl border border-slate-800">
               <span className="text-2xl sm:text-3xl font-extrabold text-amber-400">100%</span>
-              <span className="block text-xs text-slate-400 mt-0.5">Có đáp án & giải thích</span>
+              <span className="block text-xs text-slate-400 mt-0.5">Có đáp án và giải thích</span>
             </div>
           </div>
 
@@ -205,7 +205,7 @@ export default function HomePage({ onNavigate }) {
             {searchResults.materials.length > 0 && (
               <div>
                 <h4 className="text-xs font-bold uppercase tracking-wider text-emerald-600 mb-2">
-                  Tài liệu & Giáo trình ({searchResults.materials.length})
+                  Tài liệu và Giáo trình ({searchResults.materials.length})
                 </h4>
                 <div className="space-y-2">
                   {searchResults.materials.map(m => (
@@ -245,7 +245,7 @@ export default function HomePage({ onNavigate }) {
               5 Môn học chuyên ngành trọng tâm
             </h2>
             <p className="text-slate-500 text-sm mt-1">
-              Mỗi môn học được xây dựng độc lập gồm mục tiêu, 9 chương bài giảng, giáo trình và đúng 300 câu hỏi trắc nghiệm riêng biệt.
+              Mỗi môn học được xây dựng độc lập gồm mục tiêu, 9 chương bài giảng, giáo trình và đúng 90 câu hỏi trắc nghiệm riêng biệt.
             </p>
           </div>
         </div>
@@ -293,7 +293,7 @@ export default function HomePage({ onNavigate }) {
                     </span>
                     <span className="flex items-center space-x-1 text-emerald-600 font-bold">
                       <CheckCircle2 className="w-3.5 h-3.5" />
-                      <span>300 Câu hỏi</span>
+                      <span>90 Câu hỏi</span>
                     </span>
                   </div>
                 </div>
@@ -319,7 +319,7 @@ export default function HomePage({ onNavigate }) {
         </div>
       </section>
 
-      {/* 4. KHO GIÁO TRÌNH & HỌC LIỆU SPOTLIGHT */}
+      {/* 4. KHO GIÁO TRÌNH và HỌC LIỆU SPOTLIGHT */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="bg-gradient-to-r from-blue-900 via-indigo-950 to-slate-900 rounded-3xl p-8 sm:p-12 text-white shadow-2xl relative overflow-hidden">
           <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
@@ -329,7 +329,7 @@ export default function HomePage({ onNavigate }) {
                 Học liệu số phong phú
               </span>
               <h2 className="text-2xl sm:text-4xl font-extrabold tracking-tight">
-                Kho Giáo Trình & Tài Liệu Số Chuyên Ngành
+                Kho Giáo Trình và Tài Liệu Số Chuyên Ngành
               </h2>
               <p className="text-slate-300 text-sm leading-relaxed">
                 Hỗ trợ toàn diện các định dạng tài liệu học thuật: <strong>PDF, DOC, DOCX, PPT, PPTX, XLS, XLSX</strong>. Đọc trực tuyến, tải xuống nhanh chóng và kiểm tra định dạng an toàn trước khi upload.
@@ -370,7 +370,7 @@ export default function HomePage({ onNavigate }) {
         </div>
       </section>
 
-      {/* 5. THỐNG KÊ TIẾN ĐỘ & LỊCH SỬ HỌC TẬP */}
+      {/* 5. THỐNG KÊ TIẾN ĐỘ và LỊCH SỬ HỌC TẬP */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-3 gap-8">
         
         {/* Real-time Question Stats */}

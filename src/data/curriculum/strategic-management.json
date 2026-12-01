@@ -1,0 +1,503 @@
+{
+  "subjectId": "strategic-management",
+  "subjectName": "Quản trị chiến lược",
+  "code": "MGT301",
+  "approvalNotice": "Khung đề cương 9 chương giữ nguyên theo cấu trúc gốc. Phần nội dung học thuật chi tiết, mô hình phân tích và ví dụ là tài liệu nghiên cứu bổ sung đang chờ giảng viên phê duyệt trước khi công nhận là giáo trình chính thức.",
+  "chapters": [
+    {
+      "chapterId": 1,
+      "title": "Chương 1: Tổng quan về Quản trị chiến lược",
+      "syllabusScope": "Khái niệm chiến lược, quy trình quản trị chiến lược, tầm nhìn, sứ mệnh, mục tiêu chiến lược và ba cấp bậc chiến lược trong doanh nghiệp.",
+      "learningObjectives": [
+        "Giải thích bản chất quản trị chiến lược và vai trò tạo dựng lợi thế cạnh tranh bền vững.",
+        "Phân biệt rõ ràng giữa Tầm nhìn (Vision), Sứ mệnh (Mission), Giá trị cốt lõi và Mục tiêu chiến lược.",
+        "Nhận diện mối liên kết giữa ba cấp chiến lược: cấp công ty, cấp kinh doanh và cấp chức năng."
+      ],
+      "sections": [
+        {
+          "heading": "1.1. Khái niệm và Quy trình Quản trị chiến lược",
+          "content": "Quản trị chiến lược là nghệ thuật và khoa học xây dựng, thực thi và đánh giá các quyết định đa chức năng nhằm giúp tổ chức đạt được các mục tiêu dài hạn. Quy trình quản trị chiến lược gồm ba giai đoạn liên hoàn: (1) Hoạch định chiến lược (xác định tầm nhìn, sứ mệnh, phân tích môi trường bên ngoài và nội bộ, lựa chọn chiến lược); (2) Thực thi chiến lược (thiết lập mục tiêu hàng năm, chính sách, cơ cấu tổ chức, văn hóa và phân bổ nguồn lực); (3) Đánh giá và kiểm soát chiến lược (đo lường kết quả thực tế so với mục tiêu và điều chỉnh kịp thời)."
+        },
+        {
+          "heading": "1.2. Tầm nhìn, Sứ mệnh và Mục tiêu chiến lược",
+          "content": "Tuyên bố tầm nhìn trả lời câu hỏi 'Doanh nghiệp muốn trở thành gì trong tương lai dài hạn?', tạo cảm hứng và định hướng phát triển. Tuyên bố sứ mệnh trả lời câu hỏi 'Lĩnh vực kinh doanh hiện tại của chúng ta là gì? Chúng ta phục vụ ai và mang lại giá trị gì?'. Theo Fred R. David, một tuyên bố sứ mệnh toàn diện thường bao gồm 9 thành phần: khách hàng, sản phẩm/dịch vụ, thị trường, công nghệ, mục tiêu sinh tồn và tăng trưởng, triết lý, bản sắc riêng, hình ảnh cộng đồng và mối quan tâm tới nhân viên."
+        },
+        {
+          "heading": "1.3. Ba cấp độ chiến lược trong tổ chức",
+          "content": "Chiến lược cấp công ty (Corporate Strategy) quyết định doanh nghiệp nên kinh doanh trong những ngành nào và phân bổ nguồn lực giữa các đơn vị kinh doanh chiến lược (SBU) ra sao. Chiến lược cấp đơn vị kinh doanh (Business Strategy) xác định cách thức cạnh tranh hiệu quả trong từng ngành cụ thể (dẫn đầu chi phí, khác biệt hóa hay tập trung). Chiến lược cấp chức năng (Functional Strategy) cụ thể hóa các kế hoạch hành động cho từng phòng ban như marketing, sản xuất, tài chính, nhân sự và nghiên cứu phát triển."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Tầm nhìn và Sứ mệnh", "detail": "Định vị khát vọng tương lai và lý do tồn tại" },
+        { "step": "2. Phân tích chiến lược", "detail": "Đánh giá môi trường vĩ mô, ngành và năng lực nội bộ" },
+        { "step": "3. Hoạch định lựa chọn", "detail": "Thiết kế chiến lược cấp công ty, kinh doanh và chức năng" },
+        { "step": "4. Thực thi và Kiểm soát", "detail": "Triển khai nguồn lực và đo lường phản hồi liên tục" }
+      ],
+      "comparisonTable": {
+        "title": "Phân biệt Tầm nhìn và Sứ mệnh chiến lược",
+        "headers": ["Tiêu chí", "Tầm nhìn (Vision)", "Sứ mệnh (Mission)"],
+        "rows": [
+          ["Câu hỏi cốt lõi", "Chúng ta muốn trở thành ai trong 5 đến 10 năm tới?", "Chúng ta đang làm gì, cho ai và vì sao tồn tại?"],
+          ["Chiều thời gian", "Hướng tới tương lai dài hạn", "Gắn chặt với hiện tại và dẫn dắt hoạt động thường ngày"],
+          ["Đặc trưng diễn đạt", "Ngắn gọn (1 đến 2 câu), truyền cảm hứng cao", "Cụ thể hơn, phản ánh khách hàng, giá trị và phạm vi ngành"]
+        ]
+      },
+      "caseExample": "Một tập đoàn công nghệ Việt Nam xác định tầm nhìn trở thành doanh nghiệp chuyển đổi số đẳng cấp quốc tế vào năm 2035, đồng thời tuyên bố sứ mệnh cung cấp giải pháp phần mềm, hạ tầng viễn thông và giáo dục công nghệ giúp nâng cao năng suất cho doanh nghiệp và cộng đồng. Từ đó, cấp công ty quyết định mở rộng thị trường Nhật Bản và Mỹ, còn các công ty thành viên tập trung chiến lược khác biệt hóa năng lực AI.",
+      "commonMisconceptions": [
+        { "misconception": "Chiến lược chỉ đơn thuần là kế hoạch tài chính dài hạn 5 năm.", "clarification": "Sai. Chiến lược cốt lõi là sự lựa chọn cách tạo ra giá trị khác biệt để thắng đối thủ cạnh tranh bền vững, không chỉ là dự phóng số liệu ngân sách." },
+        { "misconception": "Hoạch định xong chiến lược là xong 90% công việc.", "clarification": "Sai. Thực tế cho thấy khâu thực thi chiến lược khó khăn và dễ thất bại hơn nhiều nếu thiếu văn hóa, cơ cấu và hệ thống đo lường đồng bộ." }
+      ],
+      "glossary": [
+        { "term": "Lợi thế cạnh tranh", "definition": "Bất kỳ điều gì doanh nghiệp làm tốt hơn đáng kể so với đối thủ hoặc sở hữu nguồn lực khó thay thế." },
+        { "term": "Đơn vị kinh doanh chiến lược (SBU)", "definition": "Một bộ phận hoặc dòng sản phẩm độc lập có thị trường, đối thủ và kế hoạch chiến lược riêng." },
+        { "term": "Quản trị chiến lược", "definition": "Quá trình hoạch định, thực thi và kiểm soát quyết định liên chức năng nhằm đạt mục tiêu dài hạn." }
+      ],
+      "reviewQuestions": [
+        "Phân tích mối quan hệ nhân quả giữa chiến lược cấp công ty, chiến lược cấp kinh doanh và chiến lược cấp chức năng.",
+        "Tại sao lợi thế cạnh tranh chỉ mang tính tạm thời nếu doanh nghiệp không liên tục đổi mới?",
+        "Đánh giá 9 yếu tố của một bản tuyên bố sứ mệnh chuẩn mực theo Fred R. David."
+      ],
+      "references": [
+        "Fred R. David và Forest R. David, Strategic Management: A Competitive Advantage Approach, Pearson.",
+        "Giáo trình Quản trị chiến lược, Trường Đại học Kinh tế Quốc dân."
+      ]
+    },
+    {
+      "chapterId": 2,
+      "title": "Chương 2: Phân tích Môi trường vĩ mô (PESTEL)",
+      "syllabusScope": "Phân tích sáu nhóm yếu tố môi trường vĩ mô: Chính trị, Kinh tế, Xã hội, Công nghệ, Môi trường tự nhiên và Pháp lý; xây dựng ma trận EFE.",
+      "learningObjectives": [
+        "Nhận diện đầy đủ 6 nhóm nhân tố của khung phân tích PESTEL tác động đến doanh nghiệp.",
+        "Chuyển hóa các xu hướng vĩ mô thành danh mục Cơ hội (Opportunities) và Thách thức (Threats) cụ thể.",
+        "Thiết lập và diễn giải kết quả Ma trận đánh giá các yếu tố bên ngoài (EFE)."
+      ],
+      "sections": [
+        {
+          "heading": "2.1. Khung phân tích 6 nhóm yếu tố PESTEL",
+          "content": "Môi trường vĩ mô bao gồm các lực lượng rộng lớn nằm ngoài tầm kiểm soát trực tiếp của một doanh nghiệp đơn lẻ nhưng ảnh hưởng sâu sắc đến mọi ngành kinh tế. Mô hình PESTEL phân tích 6 khía cạnh: Chính trị (Political - ổn định chính trị, chính sách thuế, thương mại quốc tế), Kinh tế (Economic - tăng trưởng GDP, lạm phát, lãi suất, tỷ giá), Xã hội (Social - cơ cấu dân số, lối sống, trình độ học vấn, thói quen tiêu dùng), Công nghệ (Technological - tự động hóa, AI, tốc độ lỗi thời công nghệ), Môi trường tự nhiên (Environmental - biến đổi khí hậu, tiêu chuẩn phát thải ròng bằng 0, năng lượng tái tạo) và Pháp lý (Legal - luật lao động, luật cạnh tranh, bảo vệ dữ liệu cá nhân)."
+        },
+        {
+          "heading": "2.2. Xây dựng Ma trận đánh giá các yếu tố bên ngoài (EFE)",
+          "content": "Ma trận EFE (External Factor Evaluation) giúp lượng hóa khả năng phản ứng của doanh nghiệp trước các cơ hội và thách thức từ môi trường bên ngoài qua 5 bước: (1) Liệt kê 10 đến 20 yếu tố trọng yếu gồm cơ hội và thách thức; (2) Gán trọng số từ 0,0 đến 1,0 theo mức độ ảnh hưởng đến thành công của ngành (tổng trọng số bằng 1,0); (3) Chấm điểm phản ứng của doanh nghiệp từ 1 (kém) đến 4 (rất tốt); (4) Nhân trọng số với điểm số; (5) Cộng tổng điểm có trọng số (mức trung bình là 2,5)."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Thu thập dữ liệu vĩ mô", "detail": "Quét 6 nhóm nhân tố PESTEL có liên quan trực tiếp đến ngành" },
+        { "step": "2. Lọc Cơ hội và Thách thức", "detail": "Xác định biến động nào mở ra thị trường, biến động nào gây rủi ro" },
+        { "step": "3. Lượng hóa bằng EFE", "detail": "Phân bổ trọng số ngành và điểm phản ứng doanh nghiệp" },
+        { "step": "4. Định hướng thích ứng", "detail": "Chủ động đón đầu xu hướng thay vì phản ứng bị động" }
+      ],
+      "comparisonTable": {
+        "title": "Tác động điển hình của các yếu tố PESTEL đến doanh nghiệp sản xuất xuất khẩu",
+        "headers": ["Nhóm PESTEL", "Ví dụ biến động thực tế", "Tác động chiến lược"],
+        "rows": [
+          ["Kinh tế (E)", "Tỷ giá biến động, lãi suất tăng", "Ảnh hưởng trực tiếp chi phí vốn vay và biên lợi nhuận xuất khẩu"],
+          ["Công nghệ (T)", "Ứng dụng robot và trí tuệ nhân tạo", "Tăng năng suất lao động, giảm sai lỗi nhưng đòi hỏi vốn đầu tư lớn"],
+          ["Môi trường (E)", "Cơ chế điều chỉnh biên giới carbon (CBAM) của EU", "Bắt buộc xanh hóa quy trình sản xuất để giữ thị trường xuất khẩu"]
+        ]
+      },
+      "caseExample": "Ngành dệt may Việt Nam xuất khẩu sang châu Âu đối mặt đồng thời với yếu tố Môi trường và Pháp lý (tiêu chuẩn truy xuất nguồn gốc xanh, giảm phát thải carbon), yếu tố Kinh tế (sức mua thị trường Âu Mỹ phục hồi chậm) và yếu tố Công nghệ (tự động hóa khâu cắt may). Doanh nghiệp chủ động đầu tư điện mặt trời áp mái và đạt chứng chỉ tái chế đã biến thách thức xanh hóa thành cơ hội giành đơn hàng từ các đối thủ chậm chuyển đổi.",
+      "commonMisconceptions": [
+        { "misconception": "Trọng số trong ma trận EFE phản ánh mức độ quan trọng của yếu tố đối với riêng công ty.", "clarification": "Sai. Trọng số trong EFE phản ánh tầm quan trọng đối với NGÀNH kinh doanh, còn điểm đánh giá từ 1 đến 4 mới phản ánh mức độ phản ứng hiệu quả của riêng doanh nghiệp." },
+        { "misconception": "Phân tích PESTEL chỉ cần liệt kê thật nhiều sự kiện thời sự.", "clarification": "Sai. Phân tích PESTEL tốt phải sàng lọc những biến số có tác động thực chất đến cấu trúc chi phí, cầu thị trường hoặc rào cản pháp lý của ngành." }
+      ],
+      "glossary": [
+        { "term": "Mô hình PESTEL", "definition": "Công cụ phân tích 6 nhóm yếu tố môi trường vĩ mô tác động tới hoạt động kinh doanh." },
+        { "term": "Ma trận EFE", "definition": "Công cụ tóm tắt và lượng hóa mức độ phản ứng của doanh nghiệp trước cơ hội và thách thức bên ngoài." }
+      ],
+      "reviewQuestions": [
+        "Phân biệt tác động của yếu tố Xã hội và yếu tố Công nghệ đến mô hình kinh doanh thương mại điện tử tại Việt Nam.",
+        "Trình bày quy trình 5 bước lập ma trận EFE và ý nghĩa của ngưỡng tổng điểm 2,5.",
+        "Tại sao xu hướng chuyển đổi xanh (ESG) lại đồng thời tạo ra cả cơ hội lẫn thách thức cho doanh nghiệp?"
+      ],
+      "references": [
+        "Fred R. David và Forest R. David, Strategic Management, Pearson.",
+        "Gerry Johnson, Richard Whittington và Kevan Scholes, Exploring Strategy, Pearson."
+      ]
+    },
+    {
+      "chapterId": 3,
+      "title": "Chương 3: Phân tích Môi trường ngành (Mô hình 5 áp lực cạnh tranh)",
+      "syllabusScope": "Mô hình 5 lực lượng cạnh tranh của Michael Porter, phân tích nhóm chiến lược và ma trận hình ảnh cạnh tranh CPM.",
+      "learningObjectives": [
+        "Phân tích đầy đủ 5 lực lượng cạnh tranh quyết định mức độ hấp dẫn và biên lợi nhuận bình quân của một ngành.",
+        "Xác định các rào cản gia nhập ngành và chi phí chuyển đổi của khách hàng.",
+        "Vận dụng Ma trận hình ảnh cạnh tranh (CPM) để so sánh vị thế doanh nghiệp với đối thủ trực tiếp."
+      ],
+      "sections": [
+        {
+          "heading": "3.1. Mô hình 5 áp lực cạnh tranh của Michael Porter",
+          "content": "Michael Porter khẳng định mức sinh lời dài hạn của một ngành phụ thuộc vào cường độ của 5 lực lượng cạnh tranh: (1) Cạnh tranh giữa các đối thủ hiện tại (gay gắt khi ngành tăng trưởng chậm, nhiều đối thủ ngang tầm, chi phí cố định cao, rào cản rút lui lớn); (2) Nguy cơ từ đối thủ tiềm năng mới gia nhập (phụ thuộc vào rào cản gia nhập như tính kinh tế theo quy mô, yêu cầu vốn, thương hiệu, kênh phân phối và giấy phép); (3) Áp lực từ sản phẩm thay thế (giới hạn mức giá trần ngành có thể đặt); (4) Quyền lực thương lượng của khách hàng (cao khi khách mua khối lượng lớn, sản phẩm ít khác biệt, chi phí chuyển đổi thấp); (5) Quyền lực thương lượng của nhà cung ứng (cao khi ít nhà cung cấp độc quyền hoặc đầu vào có tính quyết định)."
+        },
+        {
+          "heading": "3.2. Ma trận hình ảnh cạnh tranh (CPM) và Nhóm chiến lược",
+          "content": "Ma trận CPM (Competitive Profile Matrix) so sánh trực diện doanh nghiệp với 2 đến 3 đối thủ cạnh tranh chính dựa trên các yếu tố then chốt thành công (CSF) như thị phần, năng lực giá, chất lượng sản phẩm, hệ thống phân phối, lòng trung thành khách hàng và sức mạnh tài chính. Trong khi đó, bản đồ nhóm chiến lược (Strategic Group Mapping) phân loại các doanh nghiệp trong cùng ngành theo những chiều chiến lược giống nhau (ví dụ giá bán và phạm vi sản phẩm) để nhận diện đối thủ cạnh tranh trực tiếp nhất."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Xác định ranh giới ngành", "detail": "Nhận diện đúng phạm vi thị trường và đối thủ chính" },
+        { "step": "2. Đánh giá 5 áp lực Porter", "detail": "Chấm mức độ Thấp / Trung bình / Cao cho từng áp lực" },
+        { "step": "3. Lập Ma trận CPM", "detail": "So sánh điểm mạnh yếu trực diện với đối thủ đầu ngành" },
+        { "step": "4. Định vị chiến lược", "detail": "Chọn vị trí ít chịu áp lực cạnh tranh nhất để tối ưu lợi nhuận" }
+      ],
+      "comparisonTable": {
+        "title": "Yếu tố làm tăng cường độ của 5 áp lực cạnh tranh",
+        "headers": ["Áp lực cạnh tranh", "Điều kiện khiến áp lực CAO (bất lợi)", "Giải pháp phòng thủ chiến lược"],
+        "rows": [
+          ["Đối thủ mới gia nhập", "Vốn khởi đầu thấp, dễ tiếp cận kênh bán, ít bảo hộ", "Xây dựng thương hiệu mạnh, tăng quy mô và chi phí chuyển đổi"],
+          ["Khách hàng", "Ít khách hàng lớn, dễ so sánh giá, ít khác biệt", "Khác biệt hóa sản phẩm, xây dựng hệ sinh thái gắn kết"],
+          ["Nhà cung ứng", "Nguồn cung độc quyền, khó tìm nguyên liệu thay thế", "Đa dạng hóa nguồn cung hoặc tích hợp dọc về phía sau"],
+          ["Sản phẩm thay thế", "Sản phẩm thay thế rẻ hơn, tiện lợi hơn, hiệu năng tốt", "Liên tục cải tiến giá trị sử dụng và đổi mới công nghệ"]
+        ]
+      },
+      "caseExample": "Trong ngành hàng không thương mại, tất cả 5 lực lượng cạnh tranh đều ở mức rất cao: nhà cung cấp máy bay gần như độc quyền nhị đầu (Boeing và Airbus), khách hàng dễ so sánh giá vé trực tuyến với chi phí chuyển đổi gần bằng 0, cạnh tranh nội ngành khốc liệt do chi phí cố định cao, và sự thay thế từ đường sắt cao tốc ở chặng ngắn. Điều này lý giải vì sao biên lợi nhuận bình quân toàn ngành hàng không toàn cầu thường thấp hơn nhiều ngành phần mềm.",
+      "commonMisconceptions": [
+        { "misconception": "Áp lực cạnh tranh cao là tốt cho lợi nhuận của doanh nghiệp trong ngành.", "clarification": "Sai. Áp lực từ 5 lực lượng càng mạnh thì biên lợi nhuận bình quân của ngành càng bị bào mòn (dù người tiêu dùng được hưởng lợi về giá)." },
+        { "misconception": "Sản phẩm thay thế là sản phẩm của đối thủ cạnh tranh cùng ngành (ví dụ Pepsi là hàng thay thế của Coca-Cola).", "clarification": "Chưa chuẩn xác theo mô hình Porter. Pepsi là đối thủ CẠNH TRANH TRỰC TIẾP của Coca-Cola; sản phẩm thay thế theo nghĩa rộng là trà đóng chai, nước ép trái cây hay cà phê giải khát (từ phân ngành khác nhưng đáp ứng cùng nhu cầu giải khát)." }
+      ],
+      "glossary": [
+        { "term": "Rào cản gia nhập ngành", "definition": "Các trở ngại về vốn, công nghệ, pháp lý hoặc quy mô gây khó khăn cho doanh nghiệp mới tham gia thị trường." },
+        { "term": "Chi phí chuyển đổi (Switching Cost)", "definition": "Tổn thất về tiền bạc, thời gian hoặc công sức học lại khi khách hàng đổi sang dùng sản phẩm của hãng khác." },
+        { "term": "Ma trận CPM", "definition": "Bảng đối chiếu năng lực của doanh nghiệp so với đối thủ chính trên các yếu tố thành công then chốt." }
+      ],
+      "reviewQuestions": [
+        "Phân tích 5 lực lượng cạnh tranh của Michael Porter đối với ngành bán lẻ chuỗi cà phê tại Việt Nam hiện nay.",
+        "Rào cản rút lui khỏi ngành cao tác động như thế nào đến cường độ cạnh tranh nội ngành?",
+        "So sánh mục đích sử dụng giữa Ma trận EFE và Ma trận CPM."
+      ],
+      "references": [
+        "Michael E. Porter, Competitive Strategy: Techniques for Analyzing Industries and Competitors, Free Press.",
+        "Fred R. David và Forest R. David, Strategic Management, Pearson."
+      ]
+    },
+    {
+      "chapterId": 4,
+      "title": "Chương 4: Phân tích Môi trường nội bộ và Chuỗi giá trị",
+      "syllabusScope": "Nguồn lực hữu hình và vô hình, khung phân tích năng lực cốt lõi VRIO, chuỗi giá trị của Michael Porter và ma trận đánh giá yếu tố nội bộ IFE.",
+      "learningObjectives": [
+        "Phân biệt nguồn lực (Resources), năng lực (Capabilities) và năng lực cốt lõi (Core Competencies).",
+        "Áp dụng khung phân tích VRIO để xác định nguồn lực tạo lợi thế cạnh tranh bền vững.",
+        "Phân tách các hoạt động chính và hoạt động hỗ trợ trong Chuỗi giá trị Porter và xây dựng Ma trận IFE."
+      ],
+      "sections": [
+        {
+          "heading": "4.1. Quan điểm dựa trên nguồn lực (RBV) và Khung VRIO",
+          "content": "Theo quan điểm dựa trên nguồn lực (Resource-Based View), hiệu suất vượt trội của doanh nghiệp bắt nguồn từ các nguồn lực bên trong độc đáo gồm nguồn lực hữu hình (tài chính, nhà xưởng, thiết bị) và nguồn lực vô hình (thương hiệu, bằng sáng chế, văn hóa tổ chức, bí quyết công nghệ). Khung VRIO (Barney) kiểm định 4 câu hỏi liên tiếp: Giá trị (Valuable - giúp khai thác cơ hội hoặc giảm rủi ro), Khan hiếm (Rare - ít đối thủ sở hữu), Khó bắt chước (Inimitable - do lịch sử đặc thù, tính mơ hồ nhân quả hoặc phức tạp xã hội), và Tổ chức (Organized - doanh nghiệp có hệ thống quản trị để khai thác trọn vẹn). Chỉ khi đáp ứng đủ cả 4 tiêu chí, doanh nghiệp mới có lợi thế cạnh tranh bền vững."
+        },
+        {
+          "heading": "4.2. Chuỗi giá trị của Michael Porter và Ma trận IFE",
+          "content": "Chuỗi giá trị (Value Chain) mô tả tập hợp các hoạt động tạo ra giá trị cho khách hàng và tạo nên biên lợi nhuận, chia thành 2 nhóm: 5 Hoạt động chính (Hậu cần đầu vào, Vận hành sản xuất, Hậu cần đầu ra, Marketing và bán hàng, Dịch vụ sau bán hàng) và 4 Hoạt động hỗ trợ (Cơ sở hạ tầng doanh nghiệp, Quản trị nguồn nhân lực, Phát triển công nghệ, Thu mua). Ma trận IFE (Internal Factor Evaluation) lượng hóa 10 đến 20 điểm mạnh và điểm yếu nội bộ (điểm 1 là điểm yếu lớn, 2 là điểm yếu nhỏ, 3 là điểm mạnh nhỏ, 4 là điểm mạnh lớn) nhằm đánh giá tổng thể sức khỏe nội tại."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Kiểm kê nguồn lực", "detail": "Liệt kê tài sản hữu hình, vô hình và kỹ năng tổ chức" },
+        { "step": "2. Kiểm định VRIO", "detail": "Sàng lọc năng lực cốt lõi thực sự khó bị sao chép" },
+        { "step": "3. Giải phẫu Chuỗi giá trị", "detail": "Xác định khâu tạo giá trị cao và khâu gây lãng phí chi phí" },
+        { "step": "4. Tổng hợp Ma trận IFE", "detail": "Lượng hóa điểm mạnh và điểm yếu làm đầu vào ma trận SWOT" }
+      ],
+      "comparisonTable": {
+        "title": "Diễn giải kết quả phân tích khung VRIO",
+        "headers": ["Có giá trị (V)", "Hiếm (R)", "Khó bắt chước (I)", "Tổ chức tốt (O)", "Hệ quả cạnh tranh"],
+        "rows": [
+          ["Không", "-", "-", "-", "Bất lợi cạnh tranh"],
+          ["Có", "Không", "-", "-", "Ngang bằng cạnh tranh"],
+          ["Có", "Có", "Không", "-", "Lợi thế cạnh tranh tạm thời"],
+          ["Có", "Có", "Có", "Có", "Lợi thế cạnh tranh BỀN VỮNG"]
+        ]
+      },
+      "caseExample": "Một chuỗi bán lẻ dược phẩm xây dựng năng lực cốt lõi không chỉ ở việc nhập thuốc giá tốt (dễ bị đối thủ sao chép) mà ở hệ thống dữ liệu dự báo tồn kho theo từng khu dân cư kết hợp đội ngũ dược sĩ tư vấn chuẩn hóa và tốc độ mở rộng điểm bán đồng bộ. Hệ sinh thái phối hợp phức tạp này đáp ứng đủ 4 tiêu chí VRIO, giúp doanh nghiệp duy trì tốc độ tăng trưởng vượt trội.",
+      "commonMisconceptions": [
+        { "misconception": "Mọi điểm mạnh của doanh nghiệp đều là năng lực cốt lõi.", "clarification": "Sai. Năng lực cốt lõi phải mang lại giá trị nổi trội cho khách hàng, hiếm có trên thị trường và khó bị đối thủ sao chép trong ngắn hạn." },
+        { "misconception": "Hoạt động hỗ trợ trong Chuỗi giá trị ít quan trọng hơn hoạt động chính.", "clarification": "Sai. Quản trị nhân lực, phát triển công nghệ và thu mua là nền tảng nâng cao hiệu suất cho toàn bộ 5 hoạt động chính." }
+      ],
+      "glossary": [
+        { "term": "Năng lực cốt lõi", "definition": "Tổ hợp kỹ năng, công nghệ và quy trình vượt trội tạo ra lợi thế cạnh tranh đặc trưng cho doanh nghiệp." },
+        { "term": "Chuỗi giá trị (Value Chain)", "definition": "Mô hình phân tách các hoạt động chiến lược của doanh nghiệp để tối ưu hóa chi phí và gia tăng giá trị khách hàng." },
+        { "term": "Ma trận IFE", "definition": "Công cụ lượng hóa tổng hợp các điểm mạnh và điểm yếu bên trong tổ chức." }
+      ],
+      "reviewQuestions": [
+        "Giải thích lý do các nguồn lực vô hình (văn hóa, thương hiệu, bí quyết) thường tạo lợi thế cạnh tranh bền vững hơn nguồn lực hữu hình.",
+        "Phân tích 5 hoạt động chính và 4 hoạt động hỗ trợ trong Chuỗi giá trị của một doanh nghiệp sản xuất thực phẩm đóng gói.",
+        "Trình bày ý nghĩa của điểm đánh giá 1, 2, 3, 4 trong Ma trận IFE."
+      ],
+      "references": [
+        "Jay B. Barney và William S. Hesterly, Strategic Management and Competitive Advantage, Pearson.",
+        "Michael E. Porter, Competitive Advantage: Creating and Sustaining Superior Performance, Free Press."
+      ]
+    },
+    {
+      "chapterId": 5,
+      "title": "Chương 5: Các công cụ xây dựng và lựa chọn chiến lược",
+      "syllabusScope": "Khung phân tích 3 giai đoạn hoạch định: Ma trận SWOT, Ma trận BCG, Ma trận bên trong - bên ngoài (IE), Ma trận SPACE và Ma trận hoạch định chiến lược có thể định lượng QSPM.",
+      "learningObjectives": [
+        "Kết hợp các cặp yếu tố trong Ma trận SWOT (SO, WO, ST, WT) để đề xuất phương án chiến lược khả thi.",
+        "Phân tích danh mục đầu tư đa ngành bằng Ma trận BCG và Ma trận IE.",
+        "Sử dụng Ma trận QSPM để so sánh tính hấp dẫn tương đối và ra quyết định lựa chọn chiến lược ưu tiên."
+      ],
+      "sections": [
+        {
+          "heading": "5.1. Ma trận SWOT và Ma trận SPACE",
+          "content": "Ma trận SWOT (hay TOWS) kết hợp các yếu tố nội bộ (Strengths, Weaknesses) với yếu tố bên ngoài (Opportunities, Threats) nhằm hình thành 4 nhóm chiến lược: SO (dùng điểm mạnh tận dụng cơ hội), WO (khắc phục điểm yếu để nắm bắt cơ hội), ST (dùng điểm mạnh hóa giải thách thức) và WT (phòng thủ giảm thiểu điểm yếu và tránh thách thức). Ma trận SPACE đánh giá 2 trục nội bộ (Sức mạnh tài chính FS, Lợi thế cạnh tranh CA) và 2 trục bên ngoài (Sự ổn định môi trường ES, Sức mạnh ngành IS) để xác định thế chiến lược phù hợp: Tấn công, Thận trọng, Phòng thủ hay Cạnh tranh."
+        },
+        {
+          "heading": "5.2. Ma trận BCG và Ma trận IE",
+          "content": "Ma trận BCG phân loại các đơn vị kinh doanh (SBU) theo Thị phần tương đối (trục ngang) và Tốc độ tăng trưởng ngành (trục dọc) thành 4 ô: Dấu hỏi (thị phần thấp, tăng trưởng cao - cần chọn lọc đầu tư), Ngôi sao (thị phần cao, tăng trưởng cao - đầu tư phát triển), Bò sữa (thị phần cao, tăng trưởng chậm - khai thác dòng tiền nuôi các SBU khác) và Chó mực (thị phần thấp, tăng trưởng chậm - thu hẹp hoặc thoái vốn). Ma trận IE gồm 9 ô dựa trên tổng điểm IFE và EFE, chia thành 3 vùng hành động: Phát triển và xây dựng (ô I, II, IV), Nắm giữ và duy trì (ô III, V, VII) và Thu hoạch hoặc loại bỏ (ô VI, VIII, IX)."
+        },
+        {
+          "heading": "5.3. Ma trận hoạch định chiến lược định lượng QSPM",
+          "content": "Ở giai đoạn quyết định cuối cùng, Ma trận QSPM (Quantitative Strategic Planning Matrix) đánh giá khách quan các chiến lược thay thế dựa trên trọng số từ IFE/EFE và Điểm hấp dẫn (AS từ 1 đến 4). Tổng số điểm hấp dẫn (TAS) giúp ban lãnh đạo xếp hạng phương án tối ưu nhất trên cơ sở định lượng rõ ràng thay vì cảm tính."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Giai đoạn đầu vào", "detail": "Lập Ma trận EFE, IFE và CPM" },
+        { "step": "2. Giai đoạn kết hợp", "detail": "Triển khai Ma trận SWOT, SPACE, BCG và IE" },
+        { "step": "3. Giai đoạn quyết định", "detail": "Chấm điểm QSPM để chọn chiến lược có TAS cao nhất" },
+        { "step": "4. Phê duyệt thực thi", "detail": "Kiểm tra tính khả thi tài chính, văn hóa và nguồn lực" }
+      ],
+      "comparisonTable": {
+        "title": "Đặc trưng 4 nhóm SBU trong Ma trận BCG",
+        "headers": ["Nhóm SBU", "Thị phần tương đối", "Tăng trưởng ngành", "Dòng tiền và Định hướng chiến lược"],
+        "rows": [
+          ["Ngôi sao (Stars)", "Cao", "Cao", "Cần vốn lớn để giữ vị thế dẫn đầu; tương lai trở thành Bò sữa"],
+          ["Bò sữa (Cash Cows)", "Cao", "Thấp", "Tạo dòng tiền dương dồi dào; dùng tài trợ cho Ngôi sao và Dấu hỏi"],
+          ["Dấu hỏi (Question Marks)", "Thấp", "Cao", "Ngốn tiền; cần phân tích kỹ để đầu tư bứt phá hoặc thoái vốn"],
+          ["Chó mực (Dogs)", "Thấp", "Thấp", "Sinh lời kém; ưu tiên cắt giảm chi phí, thu hoạch hoặc bán lại"]
+        ]
+      },
+      "caseExample": "Một tập đoàn hàng tiêu dùng có mảng nước mắm truyền thống chiếm 45% thị phần trong ngành tăng trưởng 4%/năm (Bò sữa) và mảng đồ uống thực vật chiếm 8% thị phần trong ngành tăng trưởng 25%/năm (Dấu hỏi). Tập đoàn sử dụng dòng tiền ổn định từ mảng nước mắm để tài trợ nghiên cứu sản phẩm và phân phối cho mảng đồ uống thực vật nhằm đưa nó lên vị thế Ngôi sao.",
+      "commonMisconceptions": [
+        { "misconception": "Ma trận SWOT chỉ cần liệt kê 4 ô S, W, O, T là hoàn thành.", "clarification": "Sai. Giá trị thực sự của SWOT nằm ở bước kết hợp tạo thành các phương án chiến lược cụ thể SO, WO, ST, WT có hành động rõ ràng." },
+        { "misconception": "Mọi SBU nằm ở ô Chó mực đều phải đóng cửa ngay lập tức.", "clarification": "Không hẳn. Nếu SBU đó vẫn tạo dòng tiền dương nhẹ hoặc đóng vai trò hỗ trợ chuỗi giá trị/thương hiệu cho các SBU chủ lực khác thì vẫn có thể duy trì có kiểm soát." }
+      ],
+      "glossary": [
+        { "term": "Thị phần tương đối", "definition": "Tỷ số giữa doanh thu của SBU so với doanh thu của đối thủ dẫn đầu ngành." },
+        { "term": "Điểm hấp dẫn (AS) trong QSPM", "definition": "Thang điểm từ 1 đến 4 phản ánh mức độ một yếu tố nội bộ hay bên ngoài ủng hộ phương án chiến lược đó." }
+      ],
+      "reviewQuestions": [
+        "Giải thích sự cân bằng danh mục đầu tư lý tưởng giữa 4 ô của Ma trận BCG.",
+        "Trình bày các hạn chế của Ma trận BCG khi chỉ dựa vào hai biến số thị phần và tốc độ tăng trưởng.",
+        "Tại sao trong Ma trận QSPM không được gán cùng một mức điểm hấp dẫn AS cho hai chiến lược trên cùng một dòng yếu tố?"
+      ],
+      "references": [
+        "Fred R. David và Forest R. David, Strategic Management, Pearson.",
+        "Giáo trình Quản trị chiến lược, Trường Đại học Ngoại thương."
+      ]
+    },
+    {
+      "chapterId": 6,
+      "title": "Chương 6: Chiến lược cấp công ty (Corporate Strategy)",
+      "syllabusScope": "Chiến lược tăng trưởng tập trung (Ansoff), chiến lược tích hợp dọc và ngang, chiến lược đa dạng hóa liên quan và không liên quan, liên minh chiến lược và tái cấu trúc phòng thủ.",
+      "learningObjectives": [
+        "Vận dụng Ma trận sản phẩm - thị trường của Ansoff để lựa chọn hướng tăng trưởng tập trung.",
+        "Phân biệt tích hợp dọc về phía trước, tích hợp dọc về phía sau và tích hợp ngang.",
+        "Đánh giá rủi ro và hiệu ứng cộng hưởng (Synergy) của chiến lược đa dạng hóa liên quan và không liên quan."
+      ],
+      "sections": [
+        {
+          "heading": "6.1. Chiến lược tăng trưởng tập trung (Ma trận Ansoff)",
+          "content": "Ma trận Ansoff đề xuất 4 hướng mở rộng: (1) Thâm nhập thị trường (sản phẩm hiện tại - thị trường hiện tại, tăng thị phần nhờ marketing và khuyến mãi); (2) Phát triển thị trường (sản phẩm hiện tại - thị trường địa lý hoặc phân khúc mới); (3) Phát triển sản phẩm (cải tiến hoặc tung sản phẩm mới cho khách hàng hiện tại); (4) Đa dạng hóa (sản phẩm mới - thị trường mới, rủi ro cao nhất)."
+        },
+        {
+          "heading": "6.2. Chiến lược tích hợp và Đa dạng hóa",
+          "content": "Tích hợp dọc về phía trước là tăng quyền kiểm soát kênh phân phối hoặc bán lẻ trực tiếp; Tích hợp dọc về phía sau là sở hữu hoặc kiểm soát nhà cung cấp nguyên liệu đầu vào nhằm đảm bảo nguồn cung và giảm chi phí; Tích hợp ngang là mua lại hoặc sáp nhập đối thủ cạnh tranh cùng ngành để mở rộng quy mô và thị phần. Chiến lược đa dạng hóa liên quan khai thác hiệu ứng cộng hưởng về công nghệ, thương hiệu hoặc hệ thống phân phối chung; đa dạng hóa không liên quan nhằm phân tán rủi ro ngành và tối ưu hóa phân bổ vốn nội bộ."
+        },
+        {
+          "heading": "6.3. Chiến lược phòng thủ và Liên minh chiến lược",
+          "content": "Khi gặp khó khăn hoặc tái cấu trúc, doanh nghiệp sử dụng nhóm chiến lược phòng thủ: Thu hẹp hoạt động (cắt giảm chi phí, tinh gọn bộ máy), Thoái vốn (bán đi SBU không hiệu quả để tập trung cốt lõi) hoặc Thanh lý (giải thể để bảo toàn phần tài sản còn lại). Ngoài ra, Liên doanh (Joint Venture) và Liên minh chiến lược cho phép các doanh nghiệp chia sẻ công nghệ, rủi ro và tiếp cận thị trường quốc tế nhanh chóng."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Tối ưu ngành lõi", "detail": "Thâm nhập thị trường, phát triển thị trường và sản phẩm" },
+        { "step": "2. Kiểm soát chuỗi giá trị", "detail": "Tích hợp dọc (đầu vào/đầu ra) và tích hợp ngang" },
+        { "step": "3. Mở rộng đa ngành", "detail": "Đa dạng hóa dựa trên cộng hưởng năng lực cốt lõi" },
+        { "step": "4. Tái cấu trúc linh hoạt", "detail": "Thu hẹp hoặc thoái vốn khỏi mảng mất lợi thế" }
+      ],
+      "comparisonTable": {
+        "title": "So sánh ba hình thức Chiến lược Tích hợp",
+        "headers": ["Hình thức tích hợp", "Đối tượng kiểm soát hoặc M&A", "Mục tiêu trọng tâm"],
+        "rows": [
+          ["Tích hợp dọc phía trước", "Nhà phân phối, đại lý, chuỗi bán lẻ", "Kiểm soát trải nghiệm khách hàng, giữ biên lợi nhuận phân phối"],
+          ["Tích hợp dọc phía sau", "Nhà cung cấp nguyên liệu, trang trại, linh kiện", "Chủ động nguồn cung ổn định, kiểm soát chất lượng đầu vào"],
+          ["Tích hợp ngang", "Đối thủ cạnh tranh trực tiếp cùng ngành", "Tăng nhanh thị phần, đạt tính kinh tế theo quy mô"]
+        ]
+      },
+      "caseExample": "Một doanh nghiệp sản xuất sữa lớn tại Việt Nam thực hiện tích hợp dọc về phía sau bằng cách đầu tư các trang trại bò sữa công nghệ cao đạt chuẩn quốc tế để chủ động nguồn sữa tươi sạch, đồng thời triển khai tích hợp dọc về phía trước qua hệ thống cửa hàng giới thiệu sản phẩm và kênh bán hàng trực tuyến riêng.",
+      "commonMisconceptions": [
+        { "misconception": "Đa dạng hóa càng nhiều ngành thì doanh nghiệp càng an toàn.", "clarification": "Sai. Đa dạng hóa tràn lan ngoài năng lực quản trị dẫn đến phân tán nguồn lực tài chính, thiếu chiều sâu chuyên môn và suy giảm hiệu quả tổng thể (hiện tượng chiết khấu tập đoàn)." },
+        { "misconception": "Thoái vốn là dấu hiệu thất bại hoàn toàn của doanh nghiệp.", "clarification": "Sai. Thoái vốn chủ động khỏi các mảng không còn phù hợp là bước đi chiến lược sáng suốt giúp giải phóng vốn để tái đầu tư vào lĩnh vực tăng trưởng cao hơn." }
+      ],
+      "glossary": [
+        { "term": "Hiệu ứng cộng hưởng (Synergy)", "definition": "Trạng thái giá trị tổng hợp của các đơn vị khi kết hợp lớn hơn tổng giá trị khi hoạt động riêng lẻ (2 + 2 = 5)." },
+        { "term": "M&A", "definition": "Hoạt động mua bán và sáp nhập doanh nghiệp để tăng trưởng nhanh bên ngoài." }
+      ],
+      "reviewQuestions": [
+        "Phân tích 3 bài kiểm định của Michael Porter trước khi doanh nghiệp quyết định đa dạng hóa (độ hấp dẫn ngành, chi phí gia nhập và khả năng tạo giá trị gia tăng).",
+        "So sánh ưu và nhược điểm giữa tăng trưởng nội sinh và tăng trưởng thông qua M&A.",
+        "Nêu điều kiện để chiến lược tích hợp dọc về phía sau phát huy hiệu quả tối đa."
+      ],
+      "references": [
+        "Fred R. David và Forest R. David, Strategic Management, Pearson.",
+        "Michael A. Hitt, R. Duane Ireland và Robert E. Hoskisson, Strategic Management: Competitiveness and Globalization, Cengage."
+      ]
+    },
+    {
+      "chapterId": 7,
+      "title": "Chương 7: Chiến lược cấp kinh doanh (Business Strategy)",
+      "syllabusScope": "Ba chiến lược cạnh tranh tổng quát của Michael Porter (Dẫn đầu chi phí, Khác biệt hóa, Tập trung hóa), rủi ro bị kẹt ở giữa và chiến lược Đại dương xanh.",
+      "learningObjectives": [
+        "Phân tích cơ chế tạo lợi thế và yêu cầu nguồn lực của chiến lược Dẫn đầu về chi phí, Khác biệt hóa và Tập trung hóa.",
+        "Nhận diện rủi ro 'Bị kẹt ở giữa' (Stuck in the Middle) và điều kiện áp dụng chiến lược kết hợp giá trị tốt nhất.",
+        "Hiểu tư duy kiến tạo thị trường mới thông qua khung 4 hành động của Chiến lược Đại dương xanh."
+      ],
+      "sections": [
+        {
+          "heading": "7.1. Các chiến lược cạnh tranh tổng quát của Michael Porter",
+          "content": "Để vượt trội đối thủ trong một ngành, Michael Porter xác định hai nguồn lợi thế cơ bản (chi phí thấp hoặc khác biệt hóa) kết hợp hai phạm vi thị trường (rộng hoặc hẹp), hình thành các chiến lược tổng quát: (1) Dẫn đầu về chi phí (Cost Leadership) tập trung tối ưu quy mô, tự động hóa, kiểm soát chặt chi phí để cung cấp sản phẩm chuẩn hóa với giá thấp nhất ngành; (2) Khác biệt hóa (Differentiation) tạo ra tính năng, thiết kế, thương hiệu hoặc dịch vụ độc đáo mà khách hàng sẵn sàng trả giá cao (premium price); (3) Tập trung hóa (Focus) phục vụ xuất sắc một phân khúc thị trường ngách chuyên biệt bằng chi phí thấp hoặc khác biệt hóa."
+        },
+        {
+          "heading": "7.2. Rủi ro 'Bị kẹt ở giữa' và Chiến lược Đại dương xanh",
+          "content": "Doanh nghiệp không đủ quy mô để có chi phí thấp nhất, đồng thời cũng không đủ độc đáo để khách hàng chấp nhận trả giá cao sẽ rơi vào trạng thái 'Bị kẹt ở giữa' với biên lợi nhuận thấp. Tuy nhiên, trong kỷ nguyên hiện đại, chiến lược Đại dương xanh (W. Chan Kim và Renée Mauborgne) chứng minh doanh nghiệp có thể đồng thời theo đuổi cả khác biệt hóa và chi phí thấp thông qua đổi mới giá trị (Value Innovation) bằng khung 4 hành động: Loại bỏ, Giảm bớt, Gia tăng và Sáng tạo."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Chọn phạm vi thị trường", "detail": "Phục vụ đại chúng toàn ngành hay phân khúc ngách?" },
+        { "step": "2. Chọn nguồn lợi thế", "detail": "Chi phí đơn vị thấp nhất hay giá trị khác biệt vượt trội?" },
+        { "step": "3. Căn chỉnh chuỗi giá trị", "detail": "Thiết kế sản xuất, R&D và marketing nhất quán với lựa chọn" },
+        { "step": "4. Bảo vệ vị thế", "detail": "Ngăn chặn đối thủ sao chép và tránh bẫy bị kẹt ở giữa" }
+      ],
+      "comparisonTable": {
+        "title": "So sánh Chiến lược Dẫn đầu chi phí và Chiến lược Khác biệt hóa",
+        "headers": ["Tiêu chí", "Dẫn đầu về chi phí", "Khác biệt hóa"],
+        "rows": [
+          ["Trọng tâm năng lực", "Quy mô sản xuất, hiệu suất quy trình, chuỗi cung ứng tinh gọn", "Nghiên cứu phát triển (R&D), thiết kế, thương hiệu, trải nghiệm khách hàng"],
+          ["Đặc điểm sản phẩm", "Chuẩn hóa, đáp ứng tính năng cốt lõi với mức giá cạnh tranh", "Độc đáo, chất lượng cao, nhiều tính năng giá trị gia tăng"],
+          ["Rủi ro chính", "Chiến tranh giá, đối thủ có công nghệ rẻ hơn, bỏ quên thị hiếu mới", "Chênh lệch giá quá cao so với giá trị cảm nhận, bị hàng nhái bắt chước"]
+        ]
+      },
+      "caseExample": "Trong ngành hàng không, hãng hàng không giá rẻ theo đuổi chiến lược Dẫn đầu về chi phí bằng cách chỉ dùng một dòng máy bay đồng nhất để giảm chi phí bảo dưỡng, tối ưu thời gian quay đầu tại sân bay và tách riêng dịch vụ hành lý/suất ăn. Trong khi đó, hãng hàng không 5 sao truyền thống theo đuổi Khác biệt hóa qua khoang thương gia sang trọng, phòng chờ cao cấp và mạng lưới đường bay liên kết toàn cầu.",
+      "commonMisconceptions": [
+        { "misconception": "Chiến lược Dẫn đầu về chi phí đồng nghĩa với việc bán hàng chất lượng kém.", "clarification": "Sai. Sản phẩm vẫn phải đảm bảo mức chất lượng tối thiểu mà khách hàng chấp nhận; lợi thế đến từ việc TỐI ƯU HÓA CHI PHÍ vận hành chứ không phải cắt xén chất lượng cốt lõi." },
+        { "misconception": "Khác biệt hóa chỉ cần tập trung vào quảng cáo thật rầm rộ.", "clarification": "Sai. Khác biệt hóa bền vững phải dựa trên giá trị sử dụng thực chất, thiết kế, dịch vụ hoặc công nghệ mà khách hàng thực sự sẵn lòng chi trả thêm." }
+      ],
+      "glossary": [
+        { "term": "Đổi mới giá trị (Value Innovation)", "definition": "Nền tảng của chiến lược Đại dương xanh, đồng thời nâng cao giá trị cho người mua và cắt giảm chi phí không cần thiết." },
+        { "term": "Thị trường ngách (Niche Market)", "definition": "Phân khúc khách hàng nhỏ có nhu cầu đặc thù chưa được các đối thủ lớn đáp ứng tốt." }
+      ],
+      "reviewQuestions": [
+        "Phân tích điều kiện thị trường và yêu cầu nội bộ để doanh nghiệp thực thi thành công chiến lược Khác biệt hóa.",
+        "Trình bày 4 câu hỏi trong Khung 4 hành động (Loại bỏ, Giảm bớt, Gia tăng, Sáng tạo) của chiến lược Đại dương xanh.",
+        "Tại sao chiến lược Tập trung hóa thường phù hợp với các doanh nghiệp vừa và nhỏ khi mới gia nhập thị trường?"
+      ],
+      "references": [
+        "Michael E. Porter, Competitive Advantage, Free Press.",
+        "W. Chan Kim và Renée Mauborgne, Blue Ocean Strategy, Harvard Business Review Press."
+      ]
+    },
+    {
+      "chapterId": 8,
+      "title": "Chương 8: Thực thi chiến lược và Cấu trúc tổ chức",
+      "syllabusScope": "Mối quan hệ giữa chiến lược và cơ cấu tổ chức, phân bổ nguồn lực, xây dựng văn hóa doanh nghiệp hỗ trợ chiến lược và quản trị sự thay đổi.",
+      "learningObjectives": [
+        "Hiểu quy luật 'Cấu trúc theo sau chiến lược' của Alfred Chandler và lựa chọn mô hình cơ cấu phù hợp.",
+        "Trình bày cách thức phân bổ nguồn lực tài chính, nhân lực và công nghệ gắn với mục tiêu hàng năm.",
+        "Áp dụng quy trình quản trị thay đổi để vượt qua sức ỳ tổ chức khi triển khai chiến lược mới."
+      ],
+      "sections": [
+        {
+          "heading": "8.1. Cấu trúc tổ chức và Phân bổ nguồn lực",
+          "content": "Nhà sử học kinh doanh Alfred Chandler đã chứng minh nguyên tắc 'Cấu trúc đi theo chiến lược' (Structure Follows Strategy): khi doanh nghiệp thay đổi chiến lược (ví dụ từ một sản phẩm sang đa dạng hóa nhiều ngành hoặc mở rộng quốc tế), cơ cấu tổ chức phải được điều chỉnh tương ứng từ cấu trúc chức năng sang cấu trúc theo bộ phận (Divisional), theo khu vực địa lý hoặc cấu trúc ma trận để tránh tắc nghẽn thông tin và quan liêu. Song song đó, phân bổ nguồn lực phải căn cứ vào mức độ ưu tiên của mục tiêu chiến lược thay vì phân chia bình quân theo thói quen lịch sử."
+        },
+        {
+          "heading": "8.2. Văn hóa doanh nghiệp và Quản trị thay đổi",
+          "content": "Văn hóa doanh nghiệp có thể là đòn bẩy mạnh mẽ hoặc rào cản lớn nhất khi thực thi chiến lược. Lãnh đạo cần gắn kết hệ thống khen thưởng, thăng tiến và truyền thông nội bộ với các hành vi chiến lược mong muốn. Theo mô hình 8 bước dẫn dắt thay đổi của John Kotter, doanh nghiệp cần bắt đầu từ việc tạo cảm giác cấp bách, xây dựng liên minh dẫn đường, truyền thông tầm nhìn thay đổi, tạo thắng lợi ngắn hạn và cuối cùng thể chế hóa phương thức làm việc mới vào văn hóa."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Cụ thể hóa mục tiêu năm", "detail": "Chuyển hóa mục tiêu chiến lược 5 năm thành KPI từng phòng ban" },
+        { "step": "2. Thiết kế cơ cấu phù hợp", "detail": "Căn chỉnh sơ đồ tổ chức, phân quyền và luồng phối hợp" },
+        { "step": "3. Phân bổ ngân sách nguồn lực", "detail": "Ưu tiên vốn, nhân sự và công nghệ cho dự án trọng điểm" },
+        { "step": "4. Dẫn dắt văn hóa và thay đổi", "detail": "Gắn chính sách đãi ngộ và đào tạo để nhân viên đồng thuận" }
+      ],
+      "comparisonTable": {
+        "title": "Sự tương thích giữa Chiến lược và Cấu trúc tổ chức",
+        "headers": ["Chiến lược doanh nghiệp", "Cấu trúc tổ chức phù hợp", "Lý do tương thích"],
+        "rows": [
+          ["Kinh doanh đơn ngành, tập trung chi phí", "Cấu trúc chức năng tập trung", "Tối ưu chuyên môn hóa, kiểm soát chặt chi phí và quy trình chuẩn"],
+          ["Đa dạng hóa nhiều dòng sản phẩm", "Cấu trúc theo bộ phận (SBU/Sản phẩm)", "Mỗi bộ phận tự chủ linh hoạt, phản ứng nhanh với thị trường riêng"],
+          ["Triển khai nhiều dự án công nghệ phức tạp", "Cấu trúc Ma trận (Matrix)", "Chia sẻ hiệu quả chuyên gia đa lĩnh vực giữa các dự án"]
+        ]
+      },
+      "caseExample": "Khi một ngân hàng thương mại chuyển dịch chiến lược sang ngân hàng số lấy khách hàng làm trung tâm, cơ cấu phòng ban chức năng tách rời truyền thống khiến thời gian ra mắt tính năng ứng dụng kéo dài 9 tháng. Ban lãnh đạo đã thiết lập các đội nhóm liên chức năng (Agile Squads) kết hợp nhân sự kinh doanh, công nghệ thông tin và trải nghiệm khách hàng, giúp rút ngắn thời gian tung sản phẩm xuống còn 6 tuần.",
+      "commonMisconceptions": [
+        { "misconception": "Chỉ cần ban lãnh đạo ra quyết định là toàn bộ tổ chức sẽ tự động thay đổi theo chiến lược mới.", "clarification": "Sai. Nhân viên thường kháng cự thay đổi do lo sợ mất quyền lợi hoặc thiếu kỹ năng mới; cần truyền thông minh bạch, đào tạo và cơ chế khuyến khích rõ ràng." }
+      ],
+      "glossary": [
+        { "term": "Cấu trúc theo sau chiến lược", "definition": "Nguyên tắc tổ chức bộ máy quản lý phải phục vụ và thay đổi tương ứng với định hướng chiến lược." },
+        { "term": "Văn hóa tổ chức", "definition": "Hệ thống giá trị, niềm tin và chuẩn mực ứng xử chung định hình cách làm việc trong doanh nghiệp." }
+      ],
+      "reviewQuestions": [
+        "Trình bày sự khác biệt giữa hoạch định chiến lược và thực thi chiến lược về kỹ năng quản trị yêu cầu.",
+        "Phân tích các nguyên nhân khiến nhân viên kháng cự thay đổi và biện pháp khắc phục theo mô hình của John Kotter.",
+        "Làm thế nào để liên kết hệ thống đánh giá thành tích và khen thưởng với mục tiêu chiến lược dài hạn?"
+      ],
+      "references": [
+        "Fred R. David và Forest R. David, Strategic Management, Pearson.",
+        "John P. Kotter, Leading Change, Harvard Business Review Press."
+      ]
+    },
+    {
+      "chapterId": 9,
+      "title": "Chương 9: Đánh giá và Kiểm soát chiến lược",
+      "syllabusScope": "Quy trình đánh giá chiến lược 3 hoạt động cốt lõi, Thẻ điểm cân bằng (Balanced Scorecard - BSC), hệ thống chỉ số KPI và kiểm toán chiến lược.",
+      "learningObjectives": [
+        "Trình bày 3 hoạt động nền tảng của đánh giá chiến lược: rà soát cơ sở nền tảng, đo lường hiệu suất và điều chỉnh.",
+        "Thiết kế khung Thẻ điểm cân bằng (BSC) trên 4 khía cạnh Tài chính, Khách hàng, Quy trình nội bộ và Học hỏi phát triển.",
+        "Xây dựng bộ chỉ số KPI đo lường hiệu quả thực thi chiến lược và cơ chế lập kế hoạch dự phòng."
+      ],
+      "sections": [
+        {
+          "heading": "9.1. Ba hoạt động cốt lõi của Đánh giá chiến lược",
+          "content": "Môi trường kinh doanh luôn biến động khiến chiến lược tốt nhất hôm nay có thể trở nên lỗi thời vào ngày mai. Đánh giá chiến lược gồm 3 bước liên tục: (1) Xem xét lại các yếu tố nội bộ và bên ngoài làm nền tảng cho chiến lược hiện tại (liệu đối thủ, công nghệ hay năng lực nội bộ có thay đổi đáng kể không?); (2) Đo lường kết quả thực hiện so với mục tiêu đề ra theo các tiêu chuẩn định lượng và định tính; (3) Thực hiện hành động điều chỉnh kịp thời (như tái phân bổ nguồn lực, thay đổi chính sách, điều chỉnh mục tiêu hoặc sửa đổi chiến lược)."
+        },
+        {
+          "heading": "9.2. Thẻ điểm cân bằng (Balanced Scorecard - BSC) và KPI",
+          "content": "Phát triển bởi Robert Kaplan và David Norton, Thẻ điểm cân bằng (BSC) khắc phục hạn chế của việc chỉ nhìn vào các chỉ số tài chính quá khứ bằng cách kết hợp 4 khía cạnh có quan hệ nhân quả chặt chẽ: (1) Học hỏi và phát triển (năng lực nhân sự, công nghệ, văn hóa) thúc đẩy (2) Quy trình nội bộ (năng suất, chất lượng, tốc độ đổi mới), từ đó nâng cao giá trị cho (3) Khách hàng (sự hài lòng, thị phần, tỷ lệ giữ chân) và cuối cùng tạo kết quả vượt trội về (4) Tài chính (doanh thu, lợi nhuận, ROE, dòng tiền). Các chỉ số đo lường hiệu suất cốt yếu (KPI) được gắn cho từng mục tiêu trong 4 khía cạnh này."
+        }
+      ],
+      "diagramSteps": [
+        { "step": "1. Học hỏi và Phát triển", "detail": "Đào tạo nhân sự, hệ thống dữ liệu và văn hóa đổi mới" },
+        { "step": "2. Quy trình nội bộ", "detail": "Rút ngắn thời gian giao hàng, giảm tỷ lệ sản phẩm lỗi" },
+        { "step": "3. Khách hàng", "detail": "Tăng chỉ số hài lòng NPS và tỷ lệ khách hàng quay lại" },
+        { "step": "4. Tài chính", "detail": "Tăng trưởng doanh thu, biên lợi nhuận và tỷ suất sinh lời" }
+      ],
+      "comparisonTable": {
+        "title": "Hệ thống chỉ số mẫu theo 4 khía cạnh Thẻ điểm cân bằng (BSC)",
+        "headers": ["Khía cạnh BSC", "Mục tiêu chiến lược tiêu biểu", "Chỉ số KPI đo lường"],
+        "rows": [
+          ["Tài chính", "Tăng trưởng bền vững và tối ưu vốn", "Tốc độ tăng doanh thu, Biên lợi nhuận ròng, ROA, ROE"],
+          ["Khách hàng", "Nâng cao trải nghiệm và giữ chân khách hàng", "Chỉ số hài lòng (CSAT/NPS), Tỷ lệ giữ chân khách hàng, Thị phần"],
+          ["Quy trình nội bộ", "Nâng cao hiệu suất vận hành và chất lượng", "Tỷ lệ giao hàng đúng hạn, Tỷ lệ sai lỗi (DPMO), Thời gian chu kỳ"],
+          ["Học hỏi và phát triển", "Xây dựng đội ngũ chất lượng cao", "Số giờ đào tạo/nhân viên, Tỷ lệ gắn kết nhân sự, Tỷ lệ số hóa quy trình"]
+        ]
+      },
+      "caseExample": "Một doanh nghiệp logistics chỉ thưởng giám đốc chi nhánh dựa trên lợi nhuận quý hiện tại dẫn đến việc cắt giảm bảo trì đội xe và đào tạo tài xế. Sau khi áp dụng BSC với 4 khía cạnh cân bằng (lợi nhuận, tỷ lệ giao đúng hẹn 98%, tỷ lệ tai nạn bằng 0, giờ đào tạo vận hành phần mềm), chi nhánh vừa đảm bảo an toàn dài hạn vừa tăng trưởng khách hàng doanh nghiệp ổn định.",
+      "commonMisconceptions": [
+        { "misconception": "Đánh giá chiến lược chỉ thực hiện vào cuối năm tài chính.", "clarification": "Sai. Đánh giá chiến lược phải diễn ra liên tục theo chu kỳ tháng/quý để phát hiện sớm sai lệch trước khi gây tổn thất lớn." },
+        { "misconception": "Càng đặt nhiều chỉ số KPI cho mỗi nhân viên thì kiểm soát càng chặt chẽ.", "clarification": "Sai. Quá nhiều KPI gây phân tán sự tập trung và tăng chi phí báo cáo; mỗi vị trí chỉ nên tập trung vào 3 đến 5 KPI thực sự trọng yếu." }
+      ],
+      "glossary": [
+        { "term": "Thẻ điểm cân bằng (BSC)", "definition": "Hệ thống quản trị và đo lường chiến lược dựa trên 4 khía cạnh tài chính và phi tài chính." },
+        { "term": "Kế hoạch dự phòng (Contingency Plan)", "definition": "Phương án hành động chuẩn bị sẵn để kích hoạt khi các giả định chiến lược trọng yếu thay đổi đột ngột." }
+      ],
+      "reviewQuestions": [
+        "Phân tích chuỗi quan hệ nhân quả giữa 4 khía cạnh trong Thẻ điểm cân bằng (BSC) của Kaplan và Norton.",
+        "Trình bày 4 tiêu chí đánh giá chiến lược của Richard Rumelt: Nhất quán, Hòa hợp, Khả thi và Lợi thế.",
+        "Tại sao kế hoạch dự phòng lại đặc biệt quan trọng trong bối cảnh kinh tế toàn cầu nhiều bất định?"
+      ],
+      "references": [
+        "Robert S. Kaplan và David P. Norton, The Balanced Scorecard, Harvard Business School Press.",
+        "Fred R. David và Forest R. David, Strategic Management, Pearson."
+      ]
+    }
+  ]
+}

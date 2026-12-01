@@ -83,7 +83,7 @@
       {
         "id": 4,
         "title": "Chương 4: Phân tích Môi trường nội bộ và Chuỗi giá trị",
-        "topic": "Năng lực cốt lõi (VRIO), chuỗi giá trị Porter, phân tích tài chính & tổ chức"
+        "topic": "Năng lực cốt lõi (VRIO), chuỗi giá trị Porter, phân tích tài chính và tổ chức"
       },
       {
         "id": 5,
@@ -149,7 +149,7 @@
       },
       {
         "id": 6,
-        "title": "Chương 6: Hoạch định nhu cầu nguyên vật liệu (MRP & ERP)",
+        "title": "Chương 6: Hoạch định nhu cầu nguyên vật liệu (MRP và ERP)",
         "topic": "Cây kết cấu sản phẩm BOM, lịch sản xuất tổng thể MPS, tính nhu cầu thực tế và thời điểm phát đơn"
       },
       {
@@ -182,7 +182,7 @@
       {
         "id": 1,
         "title": "Chương 1: Đại cương về Quản trị và Nhà quản trị",
-        "topic": "Khái niệm tổ chức, hiệu quả & hiệu suất, 3 cấp quản trị, 3 kỹ năng cốt lõi (Katz)"
+        "topic": "Khái niệm tổ chức, hiệu quả và hiệu suất, 3 cấp quản trị, 3 kỹ năng cốt lõi (Katz)"
       },
       {
         "id": 2,
@@ -202,7 +202,7 @@
       {
         "id": 5,
         "title": "Chương 5: Chức năng Tổ chức",
-        "topic": "Tầm hạn quản trị, phân quyền & ủy quyền, các mô hình cơ cấu tổ chức (chức năng, sản phẩm, ma trận)"
+        "topic": "Tầm hạn quản trị, phân quyền và ủy quyền, các mô hình cơ cấu tổ chức (chức năng, sản phẩm, ma trận)"
       },
       {
         "id": 6,
@@ -212,7 +212,7 @@
       {
         "id": 7,
         "title": "Chương 7: Chức năng Lãnh đạo",
-        "topic": "Phong cách lãnh đạo (độc đoán, dân chủ, tự do), mô hình Lưới quản trị Blake & Mouton, lãnh đạo tình huống"
+        "topic": "Phong cách lãnh đạo (độc đoán, dân chủ, tự do), mô hình Lưới quản trị Blake và Mouton, lãnh đạo tình huống"
       },
       {
         "id": 8,
@@ -263,7 +263,7 @@
       },
       {
         "id": 6,
-        "title": "Chương 6: Tinh gọn trong Sản xuất và Dịch vụ (Lean & JIT)",
+        "title": "Chương 6: Tinh gọn trong Sản xuất và Dịch vụ (Lean và JIT)",
         "topic": "Loại bỏ 7 lãng phí (Muda), hệ thống kéo Kanban, chuyển đổi nhanh SMED, chuẩn hóa công việc"
       },
       {
@@ -278,10 +278,10 @@
       },
       {
         "id": 9,
-        "title": "Chương 9: Chuyển đổi số và Tự động hóa trong Dịch vụ & Sản xuất",
+        "title": "Chương 9: Chuyển đổi số và Tự động hóa trong Dịch vụ và Sản xuất",
         "topic": "Internet vạn vật (IoT), AI trong dự báo, tự động hóa quy trình nghiệp vụ RPA, Omnichannel"
       }
     ],
-    "reference": "Giáo trình Quản trị Dịch vụ & Sản xuất - Fitzsimmons Service Management / ĐH Quốc gia"
+    "reference": "Giáo trình Quản trị Dịch vụ và Sản xuất - Fitzsimmons Service Management / ĐH Quốc gia"
   }
 ]

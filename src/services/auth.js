@@ -1,4 +1,4 @@
-// Authentication & Role-Based Access Control (RBAC) Service
+// Authentication và Role-Based Access Control (RBAC) Service
 // Passwords are securely hashed using Web Crypto API SHA-256
 
 export async function hashPassword(password) {

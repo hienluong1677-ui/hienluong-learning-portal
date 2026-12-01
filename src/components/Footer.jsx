@@ -24,7 +24,7 @@ export default function Footer({ onNavigate }) {
             </p>
             <div className="flex items-center space-x-2 text-xs text-cyan-400 font-medium">
               <ShieldCheck className="w-4 h-4" />
-              <span>Bảo vệ quyền tác giả & Học liệu chính quy</span>
+              <span>Bảo vệ quyền tác giả và Học liệu chính quy</span>
             </div>
           </div>
 
@@ -56,7 +56,7 @@ export default function Footer({ onNavigate }) {
               </li>
               <li>
                 <button onClick={() => onNavigate('subject', 'production-and-service')} className="hover:text-cyan-400 transition-colors text-left">
-                  5. Quản trị sản xuất & dịch vụ (OPS401)
+                  5. Quản trị sản xuất và dịch vụ (OPS401)
                 </button>
               </li>
             </ul>
@@ -75,7 +75,7 @@ export default function Footer({ onNavigate }) {
               </li>
               <li>
                 <button onClick={() => onNavigate('materials')} className="hover:text-cyan-400 transition-colors">
-                  Thư viện giáo trình & Slide bài giảng
+                  Thư viện giáo trình và Slide bài giảng
                 </button>
               </li>
               <li>
@@ -103,7 +103,7 @@ export default function Footer({ onNavigate }) {
               </div>
               <div className="flex items-start space-x-2">
                 <Globe className="w-4 h-4 text-blue-400 mt-0.5 shrink-0" />
-                <span>Cloudflare Pages & GitHub Deployment</span>
+                <span>Cloudflare Pages và GitHub Deployment</span>
               </div>
               <div className="mt-4 p-3 rounded-xl bg-slate-800/80 border border-slate-700/60 text-xs">
                 <span className="font-semibold text-slate-200 block mb-1">Mục tiêu hệ thống:</span>

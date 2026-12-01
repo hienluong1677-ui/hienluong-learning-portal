@@ -35,7 +35,7 @@ export default function Navbar({ currentTab, setCurrentTab, onOpenLogin, subject
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           
-          {/* Logo & Portal Identity */}
+          {/* Logo và Portal Identity */}
           <div 
             onClick={() => handleNavClick('home')}
             className="flex items-center space-x-3 cursor-pointer group"

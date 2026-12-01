@@ -1,12 +1,19 @@
 import subjectsData from '../data/subjects.json';
 import materialsData from '../data/materials.json';
 
-// Import all 5 subject questions
+// Import all 5 subject questions (90 unique verified academic questions each = 450 total)
 import microQuestions from '../data/questions/microeconomics.json';
 import stratQuestions from '../data/questions/strategic-management.json';
 import opsQuestions from '../data/questions/operations-management.json';
 import mgmtQuestions from '../data/questions/management-principles.json';
 import servQuestions from '../data/questions/production-and-service.json';
+
+// Import deep 45-chapter academic curriculums
+import microCurriculum from '../data/curriculum/microeconomics.json';
+import stratCurriculum from '../data/curriculum/strategic-management.json';
+import opsCurriculum from '../data/curriculum/operations-management.json';
+import mgmtCurriculum from '../data/curriculum/management-principles.json';
+import servCurriculum from '../data/curriculum/production-and-service.json';
 
 const ALL_QUESTIONS_MAP = {
   'microeconomics': microQuestions,
@@ -16,8 +23,17 @@ const ALL_QUESTIONS_MAP = {
   'production-and-service': servQuestions,
 };
 
+const ALL_CURRICULUM_MAP = {
+  'microeconomics': microCurriculum,
+  'strategic-management': stratCurriculum,
+  'operations-management': opsCurriculum,
+  'management-principles': mgmtCurriculum,
+  'production-and-service': servCurriculum,
+};
+
 const DB_NAME = 'HienLuong_LearningPortal_DB';
-const DB_VERSION = 1;
+// Bump version to 2 to automatically refresh questions in client browsers
+const DB_VERSION = 2;
 
 class DatabaseService {
   constructor() {
@@ -40,11 +56,20 @@ class DatabaseService {
         }
 
         // 2. Questions store
+        let qStore;
         if (!db.objectStoreNames.contains('questions')) {
-          const qStore = db.createObjectStore('questions', { keyPath: 'id' });
+          qStore = db.createObjectStore('questions', { keyPath: 'id' });
           qStore.createIndex('subjectId', 'subjectId', { unique: false });
           qStore.createIndex('chapterId', 'chapterId', { unique: false });
           qStore.createIndex('level', 'level', { unique: false });
+          qStore.createIndex('status', 'status', { unique: false });
+        } else {
+          qStore = event.target.transaction.objectStore('questions');
+          if (!qStore.indexNames.contains('status')) {
+            qStore.createIndex('status', 'status', { unique: false });
+          }
+          // Clear legacy questions when upgrading to version 2
+          qStore.clear();
         }
 
         // 3. Materials store
@@ -91,7 +116,7 @@ class DatabaseService {
   async seedInitialDataIfEmpty() {
     const qCount = await this.count('questions');
     if (qCount === 0) {
-      console.log('Seeding initial 1,500 questions and curriculum...');
+      console.log('Seeding initial 450 verified questions and curriculum...');
       const tx = this.db.transaction(['subjects', 'questions', 'materials', 'users'], 'readwrite');
       
       // Seed subjects
@@ -131,7 +156,7 @@ class DatabaseService {
       });
 
       await new Promise(res => tx.oncomplete = res);
-      console.log('IndexedDB seed complete.');
+      console.log('IndexedDB seed complete (450 questions loaded).');
     }
   }
 
@@ -172,6 +197,16 @@ class DatabaseService {
     });
   }
 
+  // Get academic curriculum for a subject
+  getCurriculum(subjectId) {
+    return ALL_CURRICULUM_MAP[subjectId] || null;
+  }
+
+  // Get all academic curriculums
+  getAllCurriculums() {
+    return ALL_CURRICULUM_MAP;
+  }
+
   // Get questions by filter
   async getQuestions(filter = {}) {
     await this.init();
@@ -196,6 +231,13 @@ class DatabaseService {
         if (filter.level && filter.level !== 'all') {
           results = results.filter(q => q.level === filter.level);
         }
+        // Filter by approval status
+        if (filter.status && filter.status !== 'all') {
+          results = results.filter(q => (q.status || 'approved') === filter.status);
+        } else if (filter.onlyApproved) {
+          results = results.filter(q => (q.status || 'approved') === 'approved');
+        }
+
         if (filter.search) {
           const s = filter.search.toLowerCase();
           results = results.filter(q => 
@@ -221,7 +263,12 @@ class DatabaseService {
       const lStore = tx.objectStore('admin_logs');
 
       const id = question.id || `${question.subjectId}_${Date.now()}`;
-      const newQ = { ...question, id, createdAt: new Date().toISOString() };
+      const newQ = { 
+        ...question, 
+        id, 
+        status: question.status || 'approved',
+        createdAt: new Date().toISOString() 
+      };
 
       qStore.put(newQ);
       lStore.add({
@@ -257,6 +304,36 @@ class DatabaseService {
     });
   }
 
+  // Update question status (approved, pending, hidden)
+  async updateQuestionStatus(id, newStatus) {
+    await this.init();
+    return new Promise((resolve, reject) => {
+      const tx = this.db.transaction(['questions', 'admin_logs'], 'readwrite');
+      const qStore = tx.objectStore('questions');
+      const lStore = tx.objectStore('admin_logs');
+
+      const getReq = qStore.get(id);
+      getReq.onsuccess = () => {
+        const item = getReq.result;
+        if (!item) {
+          reject(new Error('Question not found'));
+          return;
+        }
+        item.status = newStatus;
+        qStore.put(item);
+        lStore.add({
+          action: 'STATUS_CHANGE',
+          targetId: id,
+          details: `Đổi trạng thái câu hỏi ${id} thành: ${newStatus}`,
+          timestamp: new Date().toISOString()
+        });
+      };
+
+      tx.oncomplete = () => resolve(true);
+      tx.onerror = () => reject(tx.error);
+    });
+  }
+
   // Delete question
   async deleteQuestion(id) {
     await this.init();
@@ -284,8 +361,11 @@ class DatabaseService {
     const questions = await this.getQuestions();
     const stats = {
       total: questions.length,
+      approvedCount: questions.filter(q => (q.status || 'approved') === 'approved').length,
+      pendingCount: questions.filter(q => q.status === 'pending').length,
+      hiddenCount: questions.filter(q => q.status === 'hidden').length,
       bySubject: {},
-      byLevel: { 'Nhận biết': 0, 'Thông hiểu': 0, 'Vận dụng': 0 }
+      byLevel: { 'Nhận biết': 0, 'Thông hiểu': 0, 'Vận dụng': 0, 'Vận dụng cao': 0 }
     };
 
     subjectsData.forEach(s => {
@@ -384,7 +464,7 @@ class DatabaseService {
     });
   }
 
-  // Get user exam history
+  // Get user exam history (strictly user-scoped for privacy)
   async getExamAttempts(userId = null) {
     await this.init();
     return new Promise((resolve, reject) => {
@@ -422,7 +502,7 @@ class DatabaseService {
     });
   }
 
-  // Reset database back to default 1,500 questions
+  // Reset database back to default 450 verified academic questions
   async resetToDefault() {
     await this.init();
     const tx = this.db.transaction(['questions', 'materials', 'exam_attempts', 'admin_logs'], 'readwrite');
