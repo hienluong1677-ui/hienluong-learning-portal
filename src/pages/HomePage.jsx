@@ -414,15 +414,15 @@ export default function HomePage({ onNavigate }) {
           <div className="pt-4 border-t border-slate-100 grid grid-cols-3 gap-2 text-center text-xs">
             <div className="p-3 bg-slate-50 rounded-xl">
               <span className="text-slate-500 block">Nhận biết</span>
-              <span className="font-extrabold text-slate-800 text-base">500 câu</span>
+              <span className="font-extrabold text-slate-800 text-base">{stats?.byLevel?.['Nhận biết'] || 109} câu</span>
             </div>
             <div className="p-3 bg-slate-50 rounded-xl">
               <span className="text-slate-500 block">Thông hiểu</span>
-              <span className="font-extrabold text-blue-600 text-base">500 câu</span>
+              <span className="font-extrabold text-blue-600 text-base">{stats?.byLevel?.['Thông hiểu'] || 189} câu</span>
             </div>
             <div className="p-3 bg-slate-50 rounded-xl">
-              <span className="text-slate-500 block">Vận dụng</span>
-              <span className="font-extrabold text-emerald-600 text-base">500 câu</span>
+              <span className="text-slate-500 block">Vận dụng và Nâng cao</span>
+              <span className="font-extrabold text-emerald-600 text-base">{(stats?.byLevel?.['Vận dụng'] || 107) + (stats?.byLevel?.['Vận dụng cao'] || 45)} câu</span>
             </div>
           </div>
         </div>

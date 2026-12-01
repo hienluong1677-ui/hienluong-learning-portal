@@ -746,7 +746,7 @@ export default function QuizPracticePage({
         </div>
 
         {/* Right: Sticky Jump Navigator Palette (Desktop) */}
-        <div className="hidden lg:block lg:col-span-1 sticky top-44 z-20 space-y-4">
+        <div className="hidden lg:block lg:col-span-1 sticky top-[170px] z-20 space-y-4 self-start">
           <div className="bg-white rounded-3xl p-5 border border-slate-200/90 shadow-3d space-y-5">
             <div className="flex items-center justify-between pb-3 border-b border-slate-100">
               <h4 className="font-black text-slate-900 text-sm">
