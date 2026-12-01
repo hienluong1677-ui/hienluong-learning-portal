@@ -155,6 +155,11 @@ export default function SubjectDetailPage({ subjectId, onBack, onStartQuiz }) {
             {chaptersList.map((ch, idx) => {
               const chNumber = ch.chapterId || (idx + 1);
               const isExpanded = expandedChapter === chNumber;
+              const displayTitle = ch.title.startsWith(`Chương ${chNumber}:`) 
+                ? ch.title 
+                : ch.title.startsWith(`Chương `) 
+                  ? ch.title 
+                  : `Chương ${chNumber}: ${ch.title}`;
 
               return (
                 <div 
@@ -175,7 +180,7 @@ export default function SubjectDetailPage({ subjectId, onBack, onStartQuiz }) {
                       </span>
                       <div>
                         <h3 className="font-extrabold text-slate-900 text-base sm:text-lg">
-                          Chương {chNumber}: {ch.title}
+                          {displayTitle}
                         </h3>
                         {ch.syllabusScope && (
                           <p className="text-xs text-slate-500 mt-0.5 line-clamp-1">
