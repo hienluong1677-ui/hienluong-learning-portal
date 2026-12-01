@@ -611,6 +611,105 @@ class DatabaseService {
     }
     return true;
   }
+
+  // SECURE EXAM ENGINE (Strip correctAnswer, explanation, and references from client paper)
+  async generateSecureQuizPaper({ subjectId, chapterId, mode, count = 20 }) {
+    await this.init();
+    const allQuestions = await this.getQuestions({ subjectId, onlyApproved: true });
+    
+    let rawPicked = [];
+    if (mode === 'CHAPTER_PRACTICE') {
+      const chNum = Number(chapterId);
+      const chQuestions = allQuestions.filter(q => Number(q.chapterId) === chNum);
+      const shuffled = [...chQuestions].sort(() => Math.random() - 0.5);
+      rawPicked = shuffled.slice(0, Math.min(count, shuffled.length));
+    } else {
+      // FULL_EXAM (40 questions distributed across 9 chapters)
+      const targetCount = count || 40;
+      const byChapter = {};
+      for (let ch = 1; ch <= 9; ch++) {
+        byChapter[ch] = allQuestions.filter(q => Number(q.chapterId) === ch);
+      }
+      const picked = [];
+      const perChapter = Math.floor(targetCount / 9);
+      const remainder = targetCount % 9;
+      for (let ch = 1; ch <= 9; ch++) {
+        const pool = [...(byChapter[ch] || [])].sort(() => Math.random() - 0.5);
+        const need = perChapter + (ch <= remainder ? 1 : 0);
+        picked.push(...pool.slice(0, need));
+      }
+      if (picked.length < targetCount) {
+        const usedIds = new Set(picked.map(q => q.id));
+        const leftover = allQuestions.filter(q => !usedIds.has(q.id)).sort(() => Math.random() - 0.5);
+        picked.push(...leftover.slice(0, targetCount - picked.length));
+      }
+      rawPicked = picked.sort(() => Math.random() - 0.5);
+    }
+
+    // STRICT SANITIZATION: Never send correctAnswer, explanation, or reference to client
+    const sanitizedPaper = rawPicked.map((q, idx) => ({
+      id: q.id,
+      subjectId: q.subjectId,
+      chapterId: q.chapterId,
+      question: q.question,
+      options: q.options,
+      originalIndex: idx
+    }));
+
+    return sanitizedPaper;
+  }
+
+  // SECURE GRADING ENGINE: Grades against database questions; returns ONLY score and summary
+  async gradeSecureQuizSubmission({ userAnswers = {}, questionIds = [], subjectId, mode, durationSpentSeconds = 0, userId = 'user' }) {
+    await this.init();
+    const allQuestions = await this.getQuestions({ subjectId });
+    const questionMap = new Map(allQuestions.map(q => [q.id, q]));
+
+    let correctCount = 0;
+    questionIds.forEach(id => {
+      const original = questionMap.get(id);
+      if (original && userAnswers[id] && userAnswers[id] === original.correctAnswer) {
+        correctCount++;
+      }
+    });
+
+    const totalQuestions = questionIds.length;
+    const pointsPerQuestion = totalQuestions > 0 ? 100 / totalQuestions : 0;
+    const score100 = Number((correctCount * pointsPerQuestion).toFixed(1));
+    const score10 = Number((score100 / 10).toFixed(2));
+
+    const result = {
+      subjectId,
+      mode,
+      totalQuestions,
+      correctCount,
+      incorrectCount: totalQuestions - correctCount,
+      unansweredCount: totalQuestions - Object.keys(userAnswers).length,
+      pointsPerQuestion: Number(pointsPerQuestion.toFixed(2)),
+      score100,
+      score10,
+      durationSpentSeconds,
+      status: 'HOÀN THÀNH BÀI LÀM',
+      completedAt: new Date().toISOString()
+    };
+
+    // Save record to DB
+    await this.saveExamAttempt({
+      ...result,
+      userId
+    });
+
+    // Return ONLY score and status summary, never revealing the question answers
+    return {
+      score100,
+      score10,
+      totalQuestions,
+      correctCount,
+      durationSpentSeconds,
+      status: 'HOÀN THÀNH BÀI LÀM',
+      completedAt: result.completedAt
+    };
+  }
 }
 
 export const dbService = new DatabaseService();

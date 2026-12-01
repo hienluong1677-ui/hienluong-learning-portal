@@ -10,6 +10,10 @@
   --color-brand-cyan: #06b6d4;
   --color-brand-emerald: #10b981;
   --color-brand-teal: #14b8a6;
+  --color-brand-purple: #7c3aed;
+  --color-brand-purple-dark: #5b21b6;
+  --color-brand-lavender: #f3e8ff;
+  --color-brand-lavender-light: #faf5ff;
 }
 
 html {
@@ -43,7 +47,15 @@ body {
 
 .card-3d:hover {
   transform: translateY(-4px);
-  box-shadow: 0 20px 30px -10px rgba(30, 58, 138, 0.12), 0 10px 10px -5px rgba(15, 23, 42, 0.04);
+  box-shadow: 0 20px 30px -10px rgba(124, 58, 237, 0.12), 0 10px 10px -5px rgba(15, 23, 42, 0.04);
+}
+
+/* Exam security: disable text selection and user copy during quiz */
+.exam-secure {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
 }
 
 /* Custom crisp scrollbars */

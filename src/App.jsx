@@ -55,16 +55,16 @@ export default function App() {
   if (isLoading) {
     return (
       <div className="min-h-screen bg-slate-900 flex flex-col items-center justify-center text-white space-y-4">
-        <div className="w-12 h-12 border-4 border-blue-500 border-t-cyan-400 rounded-full animate-spin" />
-        <p className="text-sm font-semibold tracking-wide text-slate-300">
-          Đang khởi tạo Không gian học tập Nguyễn Thị Hiền Lương...
+        <div className="w-12 h-12 border-4 border-purple-500 border-t-purple-300 rounded-full animate-spin" />
+        <p className="text-sm font-semibold tracking-wide text-purple-200">
+          Đang khởi tạo Không gian học tập Hiền Lương...
         </p>
       </div>
     );
   }
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50 selection:bg-blue-600 selection:text-white">
+    <div className="min-h-screen flex flex-col bg-slate-50 selection:bg-purple-600 selection:text-white">
       {/* Navigation Header */}
       <Navbar 
         currentTab={currentTab} 
@@ -97,6 +97,7 @@ export default function App() {
             initialSubjectId={quizParams.subjectId}
             initialChapterId={quizParams.chapterId}
             initialMode={quizParams.mode}
+            onBackToHome={() => handleNavigate('home')}
           />
         )}
 

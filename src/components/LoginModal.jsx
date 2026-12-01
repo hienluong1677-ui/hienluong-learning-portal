@@ -47,18 +47,18 @@ export default function LoginModal({ isOpen, onClose, onSuccess }) {
       <div className="bg-white w-full max-w-md rounded-3xl shadow-2xl border border-slate-100 overflow-hidden relative">
         
         {/* Header decoration */}
-        <div className="bg-gradient-to-r from-slate-900 via-blue-900 to-indigo-950 p-6 text-white relative">
+        <div className="bg-gradient-to-r from-slate-900 via-indigo-950 to-purple-950 p-6 text-white relative">
           <button
             onClick={onClose}
             className="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition-colors"
           >
             <X className="w-5 h-5" />
           </button>
-          <div className="w-12 h-12 rounded-2xl bg-blue-500/20 border border-blue-400/30 flex items-center justify-center text-cyan-400 mb-3">
+          <div className="w-12 h-12 rounded-2xl bg-purple-500/20 border border-purple-400/30 flex items-center justify-center text-purple-300 mb-3">
             <Lock className="w-6 h-6" />
           </div>
           <h3 className="text-xl font-bold">Đăng nhập Không gian học tập</h3>
-          <p className="text-xs text-slate-300 mt-1">
+          <p className="text-xs text-purple-200 mt-1">
             Đăng nhập tài khoản Quản trị viên (Admin) hoặc Học viên (User)
           </p>
         </div>
@@ -109,7 +109,7 @@ export default function LoginModal({ isOpen, onClose, onSuccess }) {
           <button
             type="submit"
             disabled={loading}
-            className="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold text-sm shadow-lg shadow-blue-500/25 flex items-center justify-center space-x-2 transition-all disabled:opacity-50"
+            className="w-full py-3 px-4 rounded-xl bg-purple-700 hover:bg-purple-800 text-white font-bold text-sm shadow-lg shadow-purple-600/25 flex items-center justify-center space-x-2 transition-all disabled:opacity-50"
           >
             <span>{loading ? 'Đang xác thực...' : 'Đăng nhập ngay'}</span>
             <ArrowRight className="w-4 h-4" />
