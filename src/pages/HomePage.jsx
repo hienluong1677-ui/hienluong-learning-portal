@@ -379,7 +379,7 @@ export default function HomePage({ onNavigate }) {
             <div>
               <h3 className="text-lg font-bold text-slate-900 flex items-center space-x-2">
                 <BarChart3 className="w-5 h-5 text-blue-600" />
-                <span>Bảng Thống Kê Ngân Hàng 1.500 Câu Hỏi Thực Tế</span>
+                <span>Bảng Thống Kê Ngân Hàng 450 Câu Hỏi Chuẩn Hóa</span>
               </h3>
               <p className="text-xs text-slate-500 mt-0.5">
                 Được biên soạn phân chia chuẩn mực theo từng môn học và mức độ tư duy
@@ -392,13 +392,13 @@ export default function HomePage({ onNavigate }) {
 
           <div className="space-y-4">
             {subjects.map((sub) => {
-              const count = stats?.bySubject[sub.id]?.count || 300;
-              const percent = Math.min(100, Math.round((count / 300) * 100));
+              const count = stats?.bySubject[sub.id]?.count || 90;
+              const percent = Math.min(100, Math.round((count / 90) * 100));
               return (
                 <div key={sub.id} className="space-y-1.5">
                   <div className="flex items-center justify-between text-xs sm:text-sm font-semibold">
                     <span className="text-slate-800">{sub.name}</span>
-                    <span className="text-blue-600 font-extrabold">{count} / 300 câu</span>
+                    <span className="text-blue-600 font-extrabold">{count} / 90 câu</span>
                   </div>
                   <div className="w-full h-2.5 rounded-full bg-slate-100 overflow-hidden">
                     <div 

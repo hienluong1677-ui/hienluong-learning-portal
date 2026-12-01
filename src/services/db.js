@@ -31,8 +31,8 @@ const ALL_CURRICULUM_MAP = {
   'production-and-service': servCurriculum,
 };
 
-const DB_NAME = 'HienLuong_LearningPortal_DB';
-const DB_VERSION = 2;
+const DB_NAME = 'HienLuong_LearningPortal_DB_v3';
+const DB_VERSION = 1;
 
 class DatabaseService {
   constructor() {

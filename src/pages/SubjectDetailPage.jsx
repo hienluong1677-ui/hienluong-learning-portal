@@ -158,7 +158,7 @@ export default function SubjectDetailPage({ subjectId, onBack, onStartQuiz }) {
               : 'border-transparent text-slate-500 hover:text-slate-900'
           }`}
         >
-          📊 Ngân hàng câu hỏi ({questions.length} câu)
+          📊 Ngân hàng 90 câu hỏi chuẩn hóa
         </button>
       </div>
 
@@ -253,7 +253,7 @@ export default function SubjectDetailPage({ subjectId, onBack, onStartQuiz }) {
                       {ch.sections && ch.sections.map((sec, secIdx) => (
                         <div key={secIdx} className="space-y-3">
                           <h4 className="text-base sm:text-lg font-black text-slate-900 border-l-4 border-blue-600 pl-3">
-                            {sec.sectionTitle}
+                            {sec.sectionTitle || sec.heading || sec.title || `Mục ${secIdx + 1}`}
                           </h4>
                           <p className="text-sm text-slate-700 leading-relaxed font-normal whitespace-pre-line">
                             {sec.content}
@@ -261,10 +261,10 @@ export default function SubjectDetailPage({ subjectId, onBack, onStartQuiz }) {
                           {sec.subsections && sec.subsections.map((sub, subIdx) => (
                             <div key={subIdx} className="pl-4 sm:pl-6 border-l-2 border-slate-100 space-y-1.5 mt-3">
                               <h5 className="text-sm font-bold text-slate-800">
-                                {sub.subtitle}
+                                {sub.subtitle || sub.title}
                               </h5>
                               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-                                {sub.text}
+                                {sub.text || sub.content}
                               </p>
                             </div>
                           ))}
@@ -285,7 +285,7 @@ export default function SubjectDetailPage({ subjectId, onBack, onStartQuiz }) {
                                   {sIdx + 1}
                                 </span>
                                 <h5 className="font-bold text-xs text-slate-900">{step.step}</h5>
-                                <p className="text-[11px] text-slate-600 leading-normal">{step.description}</p>
+                                <p className="text-[11px] text-slate-600 leading-normal">{step.detail || step.description}</p>
                               </div>
                             ))}
                           </div>
@@ -329,14 +329,16 @@ export default function SubjectDetailPage({ subjectId, onBack, onStartQuiz }) {
                         <div className="p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-slate-800 space-y-2">
                           <div className="flex items-center space-x-2 text-amber-900 font-bold text-xs uppercase tracking-wider">
                             <Bookmark className="w-4 h-4 text-amber-700" />
-                            <span>Tình huống thực tiễn ({ch.caseExample.title})</span>
+                            <span>Tình huống thực tiễn ({typeof ch.caseExample === 'object' && ch.caseExample.title ? ch.caseExample.title : 'Nghiên cứu ứng dụng điển hình'})</span>
                           </div>
                           <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-normal">
-                            {ch.caseExample.scenario}
+                            {typeof ch.caseExample === 'string' ? ch.caseExample : (ch.caseExample.scenario || ch.caseExample.text)}
                           </p>
-                          <div className="pt-2 text-xs font-semibold text-amber-950 border-t border-amber-200/60">
-                            <strong>Bài học quản trị:</strong> {ch.caseExample.takeaway}
-                          </div>
+                          {(typeof ch.caseExample === 'object' && ch.caseExample.takeaway) && (
+                            <div className="pt-2 text-xs font-semibold text-amber-950 border-t border-amber-200/60">
+                              <strong>Bài học quản trị:</strong> {ch.caseExample.takeaway}
+                            </div>
+                          )}
                         </div>
                       )}
 
@@ -375,6 +377,21 @@ export default function SubjectDetailPage({ subjectId, onBack, onStartQuiz }) {
                               </div>
                             ))}
                           </div>
+                        </div>
+                      )}
+
+                      {/* Inline Review Questions List */}
+                      {ch.reviewQuestions && ch.reviewQuestions.length > 0 && (
+                        <div className="p-5 rounded-2xl bg-blue-50/50 border border-blue-200/70 space-y-3">
+                          <h4 className="font-bold text-xs uppercase tracking-wider text-blue-900 flex items-center space-x-1.5">
+                            <HelpCircle className="w-4 h-4 text-blue-700" />
+                            <span>Câu hỏi định hướng ôn tập chương ({ch.reviewQuestions.length} câu)</span>
+                          </h4>
+                          <ol className="list-decimal list-inside space-y-2 text-xs sm:text-sm text-slate-800 font-medium">
+                            {ch.reviewQuestions.map((rq, rIdx) => (
+                              <li key={rIdx} className="leading-relaxed">{rq}</li>
+                            ))}
+                          </ol>
                         </div>
                       )}
 

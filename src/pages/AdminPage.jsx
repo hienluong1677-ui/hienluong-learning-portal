@@ -268,9 +268,9 @@ export default function AdminPage({ onOpenLogin }) {
 
   // Reset database back to default 1,500 questions
   const handleResetDatabase = async () => {
-    if (confirm('CẢNH BÁO: Thao tác này sẽ đặt lại toàn bộ hệ thống về 1.500 câu hỏi học thuật mặc định ban đầu. Bạn có chắc chắn muốn thực hiện?')) {
+    if (confirm('CẢNH BÁO: Thao tác này sẽ đặt lại toàn bộ hệ thống về 450 câu hỏi học thuật mặc định ban đầu. Bạn có chắc chắn muốn thực hiện?')) {
       await dbService.resetToDefault();
-      showNotification('Đã khôi phục cơ sở dữ liệu về 1.500 câu hỏi chuẩn mực ban đầu!');
+      showNotification('Đã khôi phục cơ sở dữ liệu về 450 câu hỏi chuẩn mực ban đầu!');
       loadAdminData();
     }
   };
@@ -287,7 +287,7 @@ export default function AdminPage({ onOpenLogin }) {
             Khu vực Quản trị viên (Admin Only)
           </h2>
           <p className="text-slate-500 text-sm max-w-md mx-auto">
-            Trang này chỉ dành riêng cho Quản trị viên hệ thống Nguyễn Thị Hiền Lương để quản lý môn học, giáo trình và ngân hàng 1.500 câu hỏi.
+            Trang này chỉ dành riêng cho Quản trị viên hệ thống Nguyễn Thị Hiền Lương để quản lý môn học, giáo trình và ngân hàng 450 câu hỏi.
           </p>
         </div>
         <div>
@@ -317,7 +317,7 @@ export default function AdminPage({ onOpenLogin }) {
             Bảng Điều Khiển Quản Trị Hệ Thống
           </h1>
           <p className="text-slate-400 text-xs sm:text-sm mt-1">
-            Toàn quyền quản lý 5 môn học, kho giáo trình và ngân hàng 1.500 câu hỏi trắc nghiệm
+            Toàn quyền quản lý 5 môn học, kho giáo trình và ngân hàng 450 câu hỏi trắc nghiệm chuẩn hóa
           </p>
         </div>
 
@@ -623,7 +623,7 @@ export default function AdminPage({ onOpenLogin }) {
                       <td className="py-3.5 px-4 font-bold text-slate-900">{s.name}</td>
                       <td className="py-3.5 px-4 font-semibold text-slate-500">{s.code}</td>
                       <td className="py-3.5 px-4 font-extrabold text-blue-600 text-center">{c} câu</td>
-                      <td className="py-3.5 px-4 font-semibold text-slate-700 text-center">300 câu</td>
+                      <td className="py-3.5 px-4 font-semibold text-slate-700 text-center">90 câu</td>
                       <td className="py-3.5 px-4 text-right">
                         <span className="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 font-extrabold text-[11px]">
                           ✓ Đủ chỉ tiêu
@@ -670,7 +670,7 @@ export default function AdminPage({ onOpenLogin }) {
               <span>Cơ sở dữ liệu Cloudflare D1 và IndexedDB</span>
             </h3>
             <p className="text-xs text-slate-500 mt-1">
-              Schema D1 và dữ liệu 1.500 câu hỏi được đồng bộ hoàn toàn.
+              Schema D1 và dữ liệu 450 câu hỏi được đồng bộ hoàn toàn.
             </p>
           </div>
 
@@ -680,13 +680,13 @@ export default function AdminPage({ onOpenLogin }) {
               <span>Khôi phục dữ liệu gốc</span>
             </h4>
             <p className="leading-relaxed">
-              Nếu bạn đã xóa hoặc thêm nhiều câu hỏi thử nghiệm và muốn đặt lại cơ sở dữ liệu về chính xác 1.500 câu hỏi học thuật ban đầu, hãy nhấn nút bên dưới.
+              Nếu bạn đã xóa hoặc thêm nhiều câu hỏi thử nghiệm và muốn đặt lại cơ sở dữ liệu về chính xác 450 câu hỏi học thuật ban đầu, hãy nhấn nút bên dưới.
             </p>
             <button
               onClick={handleResetDatabase}
               className="px-4 py-2 bg-amber-600 hover:bg-amber-700 text-white font-bold rounded-xl text-xs transition-colors shadow-sm"
             >
-              Đặt lại 1.500 câu hỏi mặc định
+              Đặt lại 450 câu hỏi mặc định
             </button>
           </div>
         </div>

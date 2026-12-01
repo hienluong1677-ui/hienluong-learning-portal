@@ -20,7 +20,7 @@ export default function Footer({ onNavigate }) {
               </span>
             </div>
             <p className="text-sm text-slate-400 leading-relaxed">
-              Hệ thống không gian học tập trực tuyến cá nhân hóa, cung cấp học liệu số, ngân hàng 1.500 câu hỏi trắc nghiệm học thuật chuẩn mực và công cụ luyện thi chuyên sâu.
+              Hệ thống không gian học tập trực tuyến cá nhân hóa, cung cấp học liệu số, ngân hàng 450 câu hỏi trắc nghiệm học thuật chuẩn mực và công cụ luyện thi chuyên sâu.
             </p>
             <div className="flex items-center space-x-2 text-xs text-cyan-400 font-medium">
               <ShieldCheck className="w-4 h-4" />
@@ -70,7 +70,7 @@ export default function Footer({ onNavigate }) {
             <ul className="space-y-2 text-sm text-slate-400">
               <li>
                 <button onClick={() => onNavigate('quiz')} className="hover:text-cyan-400 transition-colors">
-                  Ngân hàng 1.500 câu trắc nghiệm
+                  Ngân hàng 450 câu trắc nghiệm chuẩn hóa
                 </button>
               </li>
               <li>
@@ -122,7 +122,7 @@ export default function Footer({ onNavigate }) {
           <div className="mt-4 sm:mt-0 flex items-center space-x-4">
             <span className="text-slate-400">Thiết kế bởi Full-stack AI</span>
             <span>•</span>
-            <span className="text-emerald-400">Chuẩn mực 1.500 câu trắc nghiệm</span>
+            <span className="text-emerald-400">Chuẩn mực 450 câu trắc nghiệm</span>
           </div>
         </div>
       </div>
