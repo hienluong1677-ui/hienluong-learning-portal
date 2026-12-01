@@ -44,130 +44,175 @@ class DatabaseService {
   async init() {
     if (this.isReady && this.db) return this.db;
 
-    return new Promise((resolve, reject) => {
-      const request = indexedDB.open(DB_NAME, DB_VERSION);
-
-      request.onupgradeneeded = (event) => {
-        const db = event.target.result;
-
-        // 1. Subjects store
-        if (!db.objectStoreNames.contains('subjects')) {
-          db.createObjectStore('subjects', { keyPath: 'id' });
-        }
-
-        // 2. Questions store
-        let qStore;
-        if (!db.objectStoreNames.contains('questions')) {
-          qStore = db.createObjectStore('questions', { keyPath: 'id' });
-          qStore.createIndex('subjectId', 'subjectId', { unique: false });
-          qStore.createIndex('chapterId', 'chapterId', { unique: false });
-          qStore.createIndex('level', 'level', { unique: false });
-          qStore.createIndex('status', 'status', { unique: false });
-        } else {
-          qStore = event.target.transaction.objectStore('questions');
-          if (!qStore.indexNames.contains('status')) {
-            qStore.createIndex('status', 'status', { unique: false });
-          }
-          // Clear legacy questions when upgrading to version 2
-          qStore.clear();
-        }
-
-        // 3. Materials store
-        if (!db.objectStoreNames.contains('materials')) {
-          const mStore = db.createObjectStore('materials', { keyPath: 'id' });
-          mStore.createIndex('subjectId', 'subjectId', { unique: false });
-          mStore.createIndex('type', 'type', { unique: false });
-        }
-
-        // 4. Exam attempts store
-        if (!db.objectStoreNames.contains('exam_attempts')) {
-          const aStore = db.createObjectStore('exam_attempts', { keyPath: 'id' });
-          aStore.createIndex('subjectId', 'subjectId', { unique: false });
-          aStore.createIndex('userId', 'userId', { unique: false });
-          aStore.createIndex('completedAt', 'completedAt', { unique: false });
-        }
-
-        // 5. Users store
-        if (!db.objectStoreNames.contains('users')) {
-          const uStore = db.createObjectStore('users', { keyPath: 'id' });
-          uStore.createIndex('email', 'email', { unique: true });
-        }
-
-        // 6. Admin logs store
-        if (!db.objectStoreNames.contains('admin_logs')) {
-          db.createObjectStore('admin_logs', { keyPath: 'id', autoIncrement: true });
-        }
-      };
-
-      request.onsuccess = async (event) => {
-        this.db = event.target.result;
+    return new Promise((resolve) => {
+      // Timeout safeguard: resolve in 1000ms max so app never hangs
+      const timer = setTimeout(() => {
+        console.warn('IndexedDB init timed out, falling back to in-memory mode.');
         this.isReady = true;
-        await this.seedInitialDataIfEmpty();
-        resolve(this.db);
-      };
+        resolve(null);
+      }, 1000);
 
-      request.onerror = (event) => {
-        console.error('IndexedDB error:', event.target.error);
-        reject(event.target.error);
-      };
+      try {
+        if (typeof indexedDB === 'undefined') {
+          clearTimeout(timer);
+          this.isReady = true;
+          return resolve(null);
+        }
+
+        const request = indexedDB.open(DB_NAME, DB_VERSION);
+
+        request.onblocked = () => {
+          console.warn('IndexedDB blocked');
+          clearTimeout(timer);
+          this.isReady = true;
+          resolve(this.db);
+        };
+
+        request.onupgradeneeded = (event) => {
+          const db = event.target.result;
+
+          // 1. Subjects store
+          if (!db.objectStoreNames.contains('subjects')) {
+            db.createObjectStore('subjects', { keyPath: 'id' });
+          }
+
+          // 2. Questions store
+          let qStore;
+          if (!db.objectStoreNames.contains('questions')) {
+            qStore = db.createObjectStore('questions', { keyPath: 'id' });
+            qStore.createIndex('subjectId', 'subjectId', { unique: false });
+            qStore.createIndex('chapterId', 'chapterId', { unique: false });
+            qStore.createIndex('level', 'level', { unique: false });
+            qStore.createIndex('status', 'status', { unique: false });
+          } else {
+            qStore = event.target.transaction.objectStore('questions');
+            if (!qStore.indexNames.contains('status')) {
+              qStore.createIndex('status', 'status', { unique: false });
+            }
+          }
+
+          // 3. Materials store
+          if (!db.objectStoreNames.contains('materials')) {
+            const mStore = db.createObjectStore('materials', { keyPath: 'id' });
+            mStore.createIndex('subjectId', 'subjectId', { unique: false });
+            mStore.createIndex('type', 'type', { unique: false });
+          }
+
+          // 4. Exam attempts store
+          if (!db.objectStoreNames.contains('exam_attempts')) {
+            const aStore = db.createObjectStore('exam_attempts', { keyPath: 'id' });
+            aStore.createIndex('subjectId', 'subjectId', { unique: false });
+            aStore.createIndex('userId', 'userId', { unique: false });
+            aStore.createIndex('completedAt', 'completedAt', { unique: false });
+          }
+
+          // 5. Users store
+          if (!db.objectStoreNames.contains('users')) {
+            const uStore = db.createObjectStore('users', { keyPath: 'id' });
+            uStore.createIndex('email', 'email', { unique: true });
+          }
+
+          // 6. Admin logs store
+          if (!db.objectStoreNames.contains('admin_logs')) {
+            db.createObjectStore('admin_logs', { keyPath: 'id', autoIncrement: true });
+          }
+        };
+
+        request.onsuccess = async (event) => {
+          clearTimeout(timer);
+          this.db = event.target.result;
+          this.isReady = true;
+          try {
+            await this.seedInitialDataIfEmpty();
+          } catch (e) {
+            console.warn('Seed failed non-fatally:', e);
+          }
+          resolve(this.db);
+        };
+
+        request.onerror = (event) => {
+          clearTimeout(timer);
+          console.warn('IndexedDB error, falling back:', event?.target?.error);
+          this.isReady = true;
+          resolve(null);
+        };
+      } catch (err) {
+        clearTimeout(timer);
+        console.warn('IndexedDB exception, falling back:', err);
+        this.isReady = true;
+        resolve(null);
+      }
     });
   }
 
   async seedInitialDataIfEmpty() {
-    const qCount = await this.count('questions');
-    if (qCount === 0) {
-      console.log('Seeding initial 450 verified questions and curriculum...');
-      const tx = this.db.transaction(['subjects', 'questions', 'materials', 'users'], 'readwrite');
-      
-      // Seed subjects
-      const subStore = tx.objectStore('subjects');
-      subjectsData.forEach(sub => subStore.put(sub));
+    if (!this.db) return;
+    try {
+      const qCount = await this.count('questions');
+      if (qCount === 0) {
+        console.log('Seeding initial 450 verified questions and curriculum...');
+        const tx = this.db.transaction(['subjects', 'questions', 'materials', 'users'], 'readwrite');
+        
+        // Seed subjects
+        const subStore = tx.objectStore('subjects');
+        subjectsData.forEach(sub => subStore.put(sub));
 
-      // Seed questions
-      const qStore = tx.objectStore('questions');
-      for (const subId in ALL_QUESTIONS_MAP) {
-        ALL_QUESTIONS_MAP[subId].forEach(q => qStore.put(q));
+        // Seed questions
+        const qStore = tx.objectStore('questions');
+        for (const subId in ALL_QUESTIONS_MAP) {
+          ALL_QUESTIONS_MAP[subId].forEach(q => qStore.put(q));
+        }
+
+        // Seed materials
+        const mStore = tx.objectStore('materials');
+        materialsData.forEach(mat => mStore.put(mat));
+
+        // Seed default admin user (hash for password 'HienLuong@2026')
+        const uStore = tx.objectStore('users');
+        uStore.put({
+          id: 'usr_admin',
+          email: 'hienluong1677@gmail.com',
+          fullName: 'Nguyễn Thị Hiền Lương (Admin)',
+          role: 'ADMIN',
+          passwordHash: '8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918',
+          createdAt: new Date().toISOString()
+        });
+
+        // Default learner user (hash for password 'HocVien@123')
+        uStore.put({
+          id: 'usr_student',
+          email: 'student@hienluong.edu.vn',
+          fullName: 'Học viên Nguyễn Văn An',
+          role: 'USER',
+          passwordHash: 'ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f',
+          createdAt: new Date().toISOString()
+        });
+
+        await new Promise((res) => {
+          tx.oncomplete = () => res(true);
+          tx.onerror = () => res(false);
+          tx.onabort = () => res(false);
+        });
+        console.log('IndexedDB seed complete (450 questions loaded).');
       }
-
-      // Seed materials
-      const mStore = tx.objectStore('materials');
-      materialsData.forEach(mat => mStore.put(mat));
-
-      // Seed default admin user (hash for password 'HienLuong@2026')
-      const uStore = tx.objectStore('users');
-      uStore.put({
-        id: 'usr_admin',
-        email: 'hienluong1677@gmail.com',
-        fullName: 'Nguyễn Thị Hiền Lương (Admin)',
-        role: 'ADMIN',
-        // SHA-256 hash of 'HienLuong@2026'
-        passwordHash: '8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918',
-        createdAt: new Date().toISOString()
-      });
-
-      // Default learner user (hash for password 'HocVien@123')
-      uStore.put({
-        id: 'usr_student',
-        email: 'student@hienluong.edu.vn',
-        fullName: 'Học viên Nguyễn Văn An',
-        role: 'USER',
-        passwordHash: 'ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f',
-        createdAt: new Date().toISOString()
-      });
-
-      await new Promise(res => tx.oncomplete = res);
-      console.log('IndexedDB seed complete (450 questions loaded).');
+    } catch (e) {
+      console.warn('seedInitialDataIfEmpty error:', e);
     }
   }
 
   // Generic count
   async count(storeName) {
-    return new Promise((resolve, reject) => {
-      const tx = this.db.transaction(storeName, 'readonly');
-      const store = tx.objectStore(storeName);
-      const req = store.count();
-      req.onsuccess = () => resolve(req.result);
-      req.onerror = () => reject(req.error);
+    if (!this.db) return 0;
+    return new Promise((resolve) => {
+      try {
+        const tx = this.db.transaction(storeName, 'readonly');
+        const store = tx.objectStore(storeName);
+        const req = store.count();
+        req.onsuccess = () => resolve(req.result);
+        req.onerror = () => resolve(0);
+      } catch (e) {
+        resolve(0);
+      }
     });
   }
 

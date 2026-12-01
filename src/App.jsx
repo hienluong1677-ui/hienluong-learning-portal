@@ -23,11 +23,13 @@ export default function App() {
 
   const initApp = async () => {
     try {
-      await dbService.init();
+      const initPromise = dbService.init();
+      const timeoutPromise = new Promise(res => setTimeout(res, 800));
+      await Promise.race([initPromise, timeoutPromise]);
       const subs = await dbService.getSubjects();
       setSubjects(subs);
     } catch (err) {
-      console.error('App init error:', err);
+      console.warn('App init error, using fallback:', err);
     } finally {
       setIsLoading(false);
     }
